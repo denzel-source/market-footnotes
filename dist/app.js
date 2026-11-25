@@ -711,7 +711,9 @@ async function renderIndustrialComparison() {
 }
 
 async function renderBankingComparison() {
-  return renderSectorComparison(sectorComparisons.banking);
+  const companies = await Promise.all(['NCBA','EQTY','KCB'].map(loadCompany));
+  window.renderBankingReader(companies, () => renderSectorComparison(sectorComparisons.banking));
+  showView('banking');
 }
 
 function renderCards() {
