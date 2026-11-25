@@ -11,6 +11,7 @@
   const esc = value => String(value ?? 'Not recorded').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function personalize() {
     if (!company) return;
+    if (company.identity.ticker === 'NCBA') { window.renderNcbaReader(company, focus, horizon); return; }
     const page = document.getElementById('company-page');
     let panel = document.getElementById('personalized-overview');
     if (!panel) {panel=document.createElement('section');panel.id='personalized-overview';panel.className='panel';page.querySelector('.company-hero').after(panel);}
