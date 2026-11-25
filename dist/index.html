@@ -40,8 +40,8 @@
       <div class="hero">
         <div>
           <p class="eyebrow">Evidence before confidence</p>
-          <h1>See the company.<br><em>See the uncertainty.</em></h1>
-          <p class="hero-copy">NSE research that turns verified facts into questions, competing evidence and testable judgments—while keeping uncertainty visible.</p>
+          <h1>Understand the business.<br><em>Ask better investing questions.</em></h1>
+          <p class="hero-copy">Explore Kenyan listed companies: how they earn, what is changing, and what could challenge the investment case. Start with a story, then inspect the evidence. For students building confidence and analysts testing a view.</p>
         </div>
         <div class="hero-note">
           <span id="company-count" class="note-number">23</span>
@@ -54,6 +54,13 @@
         </div>
       </div>
 
+      <section class="journey panel" aria-labelledby="journey-title">
+        <p class="eyebrow">Start with your question</p><h2 id="journey-title">What are you trying to understand?</h2>
+        <p>Try a guided reading of NCBA, then explore the wider research set.</p>
+        <div class="journey-controls"><label>Research focus<select id="reading-focus"><option value="business">Business resilience</option><option value="income">Dividend durability</option><option value="value">Valuation assumptions</option></select></label><label>Time horizon<select id="reading-horizon"><option value="long">Longer term · 3+ years</option><option value="near">Next 12 months</option></select></label></div>
+        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#screener">Explore all companies</a><button id="reading-reset" type="button">Reset choices</button></div>
+        <small>These choices guide your reading, not a recommendation. They stay in this page’s memory and reset when you reload.</small>
+      </section>
       <section class="recommendation-snapshot" aria-labelledby="recommendation-heading">
         <div class="recommendation-heading">
           <div><p class="eyebrow">Current research views</p><h2 id="recommendation-heading">Valuation at a glance</h2></div>
@@ -206,5 +213,6 @@
     </div>
   </details>
   <script src="app.js" defer></script>
+<script src="journey.js"></script>
 </body>
 </html>
