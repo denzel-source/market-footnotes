@@ -915,6 +915,7 @@ async function renderCompany(ticker) {
   document.querySelectorAll('#company-page .company-disclosure, #company-page .decision-evidence-disclosure').forEach(disclosure => { disclosure.open = !mobileView; });
   bindDecisionInteractions();
   showView('company');
+  window.dispatchEvent(new CustomEvent('company-rendered', {detail:data}));
 }
 
 async function route() {
