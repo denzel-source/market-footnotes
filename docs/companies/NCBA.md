@@ -61,3 +61,11 @@ Additional leads: issuer investor-relations page lists board appointments and Oc
 - 2026-11-25: Expanded the pilot into three substantive lenses: business resilience, dividend durability and valuation. Each includes evidence or gaps, interpretation, near/long-term tests and conditions that change the view. Selected focus opens the corresponding disclosure. Dividend history remains unassessed and valuation remains provisional; no new financial figures asserted.
 
 - 2026-11-25: Replaced NCBA rendered view with five-step reader and full-page mode. Story first, four formatted figures, balanced evidence, consolidated gaps, and local focus/horizon controls. Used verified 3 November completion chronology; omitted unverified regulatory/sector benchmarks and annualisation claims. Model shown as provisional tangible-book multiples. No production merge.
+
+### 2026-11-25 dividend-history intake
+
+User supplied NCBA_dividend_history_verified.csv: 13 rows. Treat row verification labels as supplied provenance, not an independent review. Distribution: {'amount_verified_dates_secondary': 4, 'verified': 3, 'secondary_only': 6}. The 2019 zero-cash row concerns a proposed replacement by bonus shares and must not be counted as a paid cash dividend. Do not apply historical adjustments until the corporate action and effective dates are verified.
+
+Independently read issuer H1 release: declared 2026 interim KES 3.75 versus 2025 interim KES 2.50. Source: https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/ . No record/payment dates confirmed from that release. The annual-report web fetch exceeded the tool size limit; its contents were not independently reviewed.
+
+Reader status changed to partly reviewed. Historical event counts and return calculations remain unchanged pending field-level verification. Next checks: issuer payment notices, annual-report dividend note (including planned versus actual 2025 interim payment), older primary sources and bonus-action chronology. CSV note gives October transaction completion; retain the separately verified 3 November settlement date instead. No full attachment uploaded into the public site.
