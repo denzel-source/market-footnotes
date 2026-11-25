@@ -20,11 +20,19 @@
     const message=kind==='income' ? `Dividend coverage: ${(income.coverage_status || 'not assessed').replaceAll('_',' ')}. ${income.verified_cash_event_count || 0} verified cash events in this profile. An incomplete record cannot establish dividend reliability.` : kind==='value' ? `${r.valuation.label || r.valuation.state}. ${r.valuation.limitations || 'Review the model assumptions and dated sources.'}` : (layer.current_view?.conclusion || 'Read the operating evidence and its limitations before forming a view.');
     const lens=layer.investor_lenses?.[kind==='income'?'Income':kind==='value'?'Value':'Risk'];
     const next=kind==='income' ? (near?'Verify the latest declaration, eligibility and payment status.':'Build a multi-period payout record and compare distributions with recurring earnings and capital needs.') : kind==='value' ? (near?'Check input dates, approved assumptions and a comparable price before interpreting any gap.':'Test the range against sustainable returns, required returns and slower growth.') : (near?'Compare the next reporting period with like-for-like earnings, risk and funding measures.':'Look for evidence that returns and financial strength persist through a weaker cycle.');
-    panel.innerHTML=`<p class="eyebrow">Your research view · ${esc(company.identity.ticker)}</p><h2>${names[kind]} · ${near?'next 12 months':'3+ years'}</h2><p>${esc(message)}</p><p>${esc(lens || 'Company-specific guidance for this lens remains incomplete.')}</p><h3>Evidence to inspect first</h3><div class="metric-grid">${metrics.map(([key,value])=>`<div class="metric"><span>${esc(key.replaceAll('_',' '))}</span><strong>${esc(typeof value==='number'?value.toLocaleString():value)}</strong></div>`).join('') || '<p>No matching metrics recorded.</p>'}</div><small>Reported values in source units; percentage fields are percentages. Currency: ${esc(r.fundamentals.currency)}. Period: ${esc(r.fundamentals.period)}. These metrics alone do not settle the selected question.</small><h3>Your next check</h3><p>${next}</p><details><summary>Risks that still matter in every view</summary><ul>${(company.warnings || []).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><ul>${(layer.invalidation_tests || []).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details><button type="button" id="expand-research">Open full supporting research</button><p><a href="#home">Change focus or horizon</a></p>`;
-    const disclosures=[...page.querySelectorAll('.company-disclosure')];
-    disclosures.forEach(d=>{const title=d.querySelector('summary').textContent;d.open=kind==='income'?title.includes('Income return'):kind==='value'?title.includes('Valuation'):title.includes('Verified fundamentals');});
-    page.querySelectorAll('.decision-evidence-disclosure').forEach(d=>d.open=false);
-    panel.querySelector('#expand-research').addEventListener('click',()=>page.querySelectorAll('.company-disclosure,.decision-evidence-disclosure').forEach(d=>d.open=true));
+    const takeaway=kind==='income' ? (income.coverage_status==='not_assessed' ? 'Dividend reliability is not yet established in this profile.' : 'Use the verified payout record alongside earnings and capital needs.') : kind==='value' ? (r.valuation.label || 'Check the valuation assumptions before judging the price.') : (layer.current_view?.label || 'The business case needs further evidence.');
+    const question=kind==='income'?'Can the company keep paying without weakening its finances?':kind==='value'?'Which assumptions would have to hold for this value to make sense?':near?'Is the next update strengthening or weakening the business case?':'Can the business sustain its performance through harder conditions?';
+    panel.innerHTML=`<p class="eyebrow">${esc(names[kind])} · ${near?'next 12 months':'3+ years'}</p><h2>${esc(takeaway)}</h2><p><strong>Ask yourself</strong><br>${question}</p><p><strong>Next step</strong><br>${next}</p><details><summary>Why this matters</summary><p>${esc(message)}</p><p>${esc(lens || 'Company-specific guidance remains incomplete.')}</p></details><details><summary>See the key figures</summary><div class="metric-grid">${metrics.map(([key,value])=>`<div class="metric"><span>${esc(key.replaceAll('_',' '))}</span><strong>${esc(typeof value==='number'?value.toLocaleString():value)}</strong></div>`).join('') || '<p>No matching metrics recorded.</p>'}</div><small>Source units; percentage fields are percentages. Currency: ${esc(r.fundamentals.currency)}. Period: ${esc(r.fundamentals.period)}. Figures alone do not settle the question.</small></details><details><summary>Check risks and missing evidence</summary><ul>${(company.warnings || []).map(x=>`<li>${esc(x)}</li>`).join('')}</ul><ul>${(layer.invalidation_tests || []).map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details><p><a href="#home">Change my focus</a></p>`;
+    page.querySelectorAll('.company-disclosure,.decision-evidence-disclosure,.story-lens').forEach(d=>d.open=false);
+    [['.company-story','Explore the company story'],['.decision-layer','Review the full research case']].forEach(([selector,title])=>{
+      const section=page.querySelector(selector);
+      if(section && !section.parentElement.classList.contains('guided-detail')){
+        const wrapper=document.createElement('details');wrapper.className='guided-detail panel';
+        const summary=document.createElement('summary');summary.textContent=title;
+        section.before(wrapper);wrapper.append(summary,section);
+      }
+    });
+
   }
   window.addEventListener('company-rendered', e => {company=e.detail;update();});
   function update() {
@@ -33,7 +41,7 @@
     document.getElementById('reading-result').textContent = question;
     const target = document.getElementById('story-question');
     if (target) target.textContent = question;
-    document.querySelectorAll('.story-lens').forEach(panel => { panel.open = panel.dataset.lens === focus.value; });
+    document.querySelectorAll('.story-lens').forEach(panel => { panel.open = false; });
   }
   focus.addEventListener('change', update);
   horizon.addEventListener('change', update);

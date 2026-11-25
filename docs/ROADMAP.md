@@ -16,3 +16,5 @@ Updated 2026-11-25. Statuses describe implementation, not research clearance.
 For each proposed feature record the reader problem, evidence/feedback, hypothesis, scope, acceptance test, priority and decision. Append outcomes instead of erasing rejected ideas.
 
 - 2026-11-25: Replaced prompt-only personalisation with a company-wide overview for all profiles: focus/horizon-specific interpretation, selected reported metrics, evidence gaps and next checks. Relevant supporting disclosures open first; all warnings remain accessible and full research can be expanded. No scores or suitability recommendations. Visual and interaction QA remains required.
+
+- 2026-11-25: Simplified company entry to one takeaway, one judgement question and one next step. Figures, rationale, risks, company story and full research are now on-demand disclosures. Focus and horizon still drive the opening view; no evidence removed.
