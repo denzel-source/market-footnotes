@@ -48,7 +48,7 @@
         "unit": "%",
         "state": "pass",
         "sector_equivalent": "H1 return on equity / average equity",
-        "explanation": "Reviewed H1 ROE is 19.0% against the platform’s 15% banking guide. Reporting basis and period must be matched before ranking."
+        "explanation": "Reviewed H1 ROE is 19.0% against the platform\u2019s 15% banking guide. Reporting basis and period must be matched before ranking."
       },
       {
         "characteristic": "Asset quality",
@@ -86,16 +86,16 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-    "label": "Candidate range — assumptions pending",
+      "label": "Candidate range \u2014 assumptions pending",
       "method": "justified_ptbv",
-    "valuation_date": "2026-10-07",
+      "valuation_date": "2026-10-07",
       "currency": "KES",
-    "scenario": {
-      "low": 63.99,
-      "base": 84.79,
-      "high": 113.01
-    },
-    "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
+      "scenario": {
+        "low": 63.99,
+        "base": 84.79,
+        "high": 113.01
+      },
+      "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
       "market_price_withheld": true
     },
     "decision_layer": {
@@ -105,7 +105,7 @@
       "current_view": {
         "label": "Strong operating update; transaction and credit risk matter",
         "confidence": "medium_low",
-        "conclusion": "NCBA’s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the pending Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
+        "conclusion": "NCBA\u2019s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the pending Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
       },
       "evidence_for": [
         {
@@ -175,7 +175,7 @@
       "investor_lenses": {
         "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
         "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
-    "Value": "The KES 63.99–113.01 standalone P/TBV range is candidate-only; assumptions remain unapproved and the Nedbank transaction is excluded."
+        "Value": "The KES 63.99\u2013113.01 standalone P/TBV range is candidate-only; assumptions remain unapproved and the Nedbank transaction is excluded."
       },
       "judgement_prompt": {
         "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
@@ -186,7 +186,7 @@
           },
           {
             "label": "Earnings persistence",
-            "response": "Prioritize the next period’s income mix and provisioning trend."
+            "response": "Prioritize the next period\u2019s income mix and provisioning trend."
           },
           {
             "label": "Valuation clearance",
@@ -211,7 +211,21 @@
       "price_series_treatment": "no_adjustment_applied",
       "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
     },
-    "events": []
+    "events": [],
+    "declaration_review": {
+      "as_of": "2026-11-25",
+      "status": "partial_review",
+      "financial_year": 2026,
+      "dividend_type": "interim",
+      "declared_kes_per_share": 3.75,
+      "prior_year_interim_kes_per_share": 2.5,
+      "calculated_increase_pct": 50,
+      "amount_state": "issuer_verified",
+      "record_date_state": "primary_verification_pending",
+      "payment_state": "not_verified",
+      "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+      "note": "Declaration review only. Historical cash-event coverage and total-return eligibility are unchanged."
+    }
   },
   "capabilities": {
     "fundamentals": "available_h1_2026_with_caveats",
@@ -225,7 +239,7 @@
   },
   "warnings": [
     "H1 2026 results are unaudited.",
-    "The KES 63.99–113.01 standalone valuation range is candidate-only; common assumptions remain unapproved and no market price or upside is published.",
+    "The KES 63.99\u2013113.01 standalone valuation range is candidate-only; common assumptions remain unapproved and no market price or upside is published.",
     "Dividend-history and structural-action coverage have not been assessed.",
     "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
     "Market-price history, technical signals and upside are withheld pending publication-rights clearance."
