@@ -11,6 +11,7 @@
     document.getElementById('reading-result').textContent = question;
     const target = document.getElementById('story-question');
     if (target) target.textContent = question;
+    document.querySelectorAll('.story-lens').forEach(panel => { panel.open = panel.dataset.lens === focus.value; });
   }
   focus.addEventListener('change', update);
   horizon.addEventListener('change', update);
