@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-11-05",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "CARB",
+    "company": "Carbacid Investments PLC",
+    "sector": "Industrials & Materials",
+    "instrument_type": "Equity",
+    "security_master_status": "verified_present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "H1 2026",
+      "period_end": "2026-01-31",
+      "currency": "KES",
+      "verification_status": "H1 issuer-published unaudited; report is listed on issuer site, but direct PDF retrieval timed out; figures cross-checked to independent report summaries. FY2025 audited results verified.",
+      "metrics": {
+        "revenue": 976346000,
+        "profit_after_tax": 464963000,
+        "earnings_per_share": 1.82,
+        "revenue_growth_pct": 3.8,
+        "earnings_growth_pct": 6.9,
+        "gross_margin_pct": 64,
+        "net_margin_pct": 47.62,
+        "return_on_equity_pct": 20.65,
+        "operating_cash_flow": 291878000,
+        "prior_period_operating_cash_flow": 385270000,
+        "capital_expenditure": null,
+        "cash_after_capex": null,
+        "cash_conversion_pct": 159.3,
+        "operating_cash_flow_to_net_income_pct": 62.77,
+        "cash_or_investable_funds": 88131000,
+        "net_debt": null,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "fy2025_audited_primary_source_verified; h1_2026_issuer_filing_listed_pdf_retrieval_pending",
+        "approved_references": [
+          {
+            "title": "Carbacid H1 2026 unaudited results to 31 January 2026 (issuer filing)",
+            "url": "https://carbacid.com/documents/92/Unaudited_results_half_year_to_31_January_2026.pdf"
+          },
+          {
+            "title": "Carbacid investor information and report index",
+            "url": "https://carbacid.com/"
+          },
+          {
+            "title": "Carbacid FY2025 audited group results (Nairobi Securities Exchange PDF)",
+            "url": "https://www.nse.co.ke/wp-content/uploads/Carbacid-Investments-Plc-Audited-Group-Results-for-the-Year-Ended-31st-July-2025.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 3.8,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "H1 2026 turnover rose 3.8% year over year. Growth was supported by East African demand, while Southern African activity was weaker. This remains below the general 7% growth guide."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 6.9,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "H1 profit after tax rose 6.9%, but the result benefited from larger equity investment revaluation gains. Operating profit declined 2.2%, so reported earnings growth does not by itself show stronger core operations."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 20.65,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 PAT / average FY2024–FY2025 total equity",
+        "explanation": "Derived from audited FY2025 figures; this is an annual measure and is not an H1 annualized return."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 47.62,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 group profit after tax / turnover",
+        "explanation": "The high group margin includes finance income and equity revaluation effects; it should not be read as the operating margin of the CO₂ business."
+      },
+      {
+        "characteristic": "Operating cash flow to net income",
+        "value": 62.77,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 net cash generated from operating activities / profit after tax",
+        "explanation": "H1 operating cash flow covered 62.8% of profit after tax and declined 24.2% year over year. This remains below the general 90% cash-quality guide, and the direct interim PDF still needs to be checked."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in this first-pass profile; the investment holding structure needs to be separated from operating capital."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in this first-pass profile; borrowings, cash and investment assets require consistent treatment."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending_peer_multiple_review",
+      "label": "Candidate range — peer multiple review pending",
+      "method": "sum_of_parts_trading_earnings_plus_net_liquid_assets",
+      "display_method": "Trading earnings plus net liquid assets",
+      "valuation_date": "2026-10-13",
+      "currency": "KES",
+      "scenario": {
+        "low": 30.36,
+        "base": 35.2,
+        "high": 40.43
+      },
+      "reference_price": {
+        "price": 41.9,
+        "as_of": "2026-11-04",
+        "source": "Nairobi Securities Exchange end-of-day quote reported by MarketScreener",
+        "url": "https://www.marketscreener.com/quote/stock/CARBACID-INVESTMENTS-PLC-20702894/quotes/",
+        "delayed": true
+      },
+      "current_view": {
+        "label": "Asset-backed; valuation elevated",
+        "gap_to_base_fair_value_pct": -15.99,
+        "summary": "Carbacid remains profitable, dividend-paying and asset-backed, but the reference price exceeds our base value as core carbon-dioxide trading profit and operating cash flow weakened.",
+        "likely_explanations": "Asset backing, a consistent dividend, seven consecutive years of profit growth, listed-investment gains, recent index visibility and limited share supply."
+      },
+      "limitations": "Reviewed sum-of-the-parts scenario combining normalized trading earnings with net liquid assets. The base case uses a 10 times earnings multiple, with BOC FY2025 price-to-earnings as a reference; peer comparability, asset haircuts and the sustainability of investment gains remain important sensitivities. The delayed market quote can change after publication.",
+      "market_price_withheld": false
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-11-05",
+      "research_question": "Are Carbacid’s reported earnings supported by CO₂ operations and cash generation, or do investment gains mask softer operating momentum?",
+      "current_view": {
+        "label": "Headline profit rose; core trading weakened",
+        "confidence": "medium",
+        "conclusion": "Carbacid remains a profitable, asset-backed CO₂ producer, but its audited FY2026 profit growth was not driven by stronger core trading performance. Revenue increased only 0.6% despite 10% volume growth, while trading-segment profit before tax declined 6.1% under competitive pricing, market-mix and cost pressures. Group profit rose 12.2%, supported substantially by realised and unrealised equity-investment gains, while operating cash flow fell 14.2%. The balance sheet, liquid investments and unchanged KES 2.00 dividend provide resilience, but sustainable improvement depends on converting volume growth into revenue, restoring trading profitability and improving cash conversion. The sum-of-the-parts valuation remains a reviewed candidate range rather than an approved fair value."
+      },
+      "evidence_for": [
+        {
+          "title": "Turnover increased modestly",
+          "finding": "H1 turnover rose to KES 976.3m from KES 940.6m. The issuer attributed the increase mainly to demand growth in East Africa.",
+          "claim_type": "source_fact",
+          "evidence_state": "issuer_filing_listed; headline_cross_checked",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Carbacid H1 2026 unaudited results",
+              "url": "https://carbacid.com/documents/92/Unaudited_results_half_year_to_31_January_2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "FY2025 operating performance improved",
+          "finding": "Audited FY2025 turnover was KES 2.100bn; operating profit was KES 1.358bn and gross margin improved from 59% to 65%. The company cited efficiency gains, including lower power costs after solar investment.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Carbacid FY2025 audited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Carbacid-Investments-Plc-Audited-Group-Results-for-the-Year-Ended-31st-July-2025.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Core operating profit declined",
+          "finding": "H1 operating profit fell 2.2% to KES 379.2m and gross margin eased to 64% from 65%.",
+          "claim_type": "source_fact",
+          "evidence_state": "issuer_filing_listed; headline_cross_checked",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Carbacid H1 2026 unaudited results",
+              "url": "https://carbacid.com/documents/92/Unaudited_results_half_year_to_31_January_2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Cash flow fell while profit rose",
+          "finding": "Net cash generated from operations was KES 291.9m, down from KES 385.3m. H1 dividends paid exceeded operating cash generated, and cash at period end was KES 88.1m.",
+          "claim_type": "source_fact",
+          "evidence_state": "issuer_filing_listed; headline_cross_checked",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Carbacid H1 2026 unaudited results",
+              "url": "https://carbacid.com/documents/92/Unaudited_results_half_year_to_31_January_2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Investment gains contributed to H1 profit growth",
+          "finding": "Equity investment revaluation gains were materially higher than in H1 2025; profit growth therefore partly reflects non-operating valuation changes.",
+          "claim_type": "source_fact",
+          "evidence_state": "issuer_filing_listed; headline_cross_checked",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Carbacid H1 2026 unaudited results",
+              "url": "https://carbacid.com/documents/92/Unaudited_results_half_year_to_31_January_2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Valuation readiness remains incomplete",
+          "finding": "CARB is present in the Version 2 company registry. Public technical data and market price remain withheld pending publication-rights clearance, while the candidate SOTP range still needs peer-multiple review.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "identity.security_master_status"
+            },
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Check the H1 statements directly and reconcile operating cash, investing flows, dividends and the cash balance.",
+        "Separate recurring CO₂ operating earnings from finance income and equity revaluation gains.",
+        "Review whether the gross-margin decline and weaker Southern African demand persist in FY2026 results.",
+        "Complete the controlled security-master workflow before enabling technical data or showing current prices.",
+        "Review the candidate SOTP peer multiple and net-liquid-asset assumptions before treating the range as decision-ready."
+      ],
+      "invalidation_tests": [
+        "Operating cash flow remains below profit without a clear working-capital explanation.",
+        "CO₂ operating profit or gross margin continue to weaken while reported earnings rely on asset revaluations.",
+        "A reviewed peer multiple or asset-haircut range falls materially below the published candidate scenarios."
+      ],
+      "investor_lenses": {
+        "quality": "FY2025 ROE was strong, but H1 2026 sales growth was modest and operating cash weakened.",
+        "income": "No H1 interim dividend was recommended; the complete dividend-event history is not yet verified in this profile.",
+        "valuation": "A candidate KES 30.36–40.43 range is shown with peer-multiple and asset assumptions still under review; no market price or upside is shown."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence should be resolved before reading the H1 profit increase as durable?",
+        "options": [
+          {
+            "label": "Operating cash",
+            "response": "Reconcile the H1 fall in operating cash to working capital, investing outflows and dividends before concluding that earnings are cash-backed."
+          },
+          {
+            "label": "Recurring earnings",
+            "response": "Separate CO₂ operating profit from finance income and unrealized equity revaluation gains."
+          },
+          {
+            "label": "Valuation inputs",
+            "response": "Review the peer multiple and net-liquid-asset assumptions before using the candidate range."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "history_not_verified_complete",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 0,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": []
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_unaudited_source_file_check_pending",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "candidate_pending_peer_multiple_review",
+    "corporate_actions": "history_not_verified_complete",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "CARB is present in the Version 2 company registry; public price and technical data remain withheld pending publication-rights clearance.",
+    "H1 2026 results are unaudited; the original issuer PDF is listed on Carbacid’s site, but direct retrieval timed out during preparation.",
+    "The candidate KES 30.36–40.43 valuation range is not approved; peer multiple and asset assumptions remain under review.",
+    "No Industrials & Materials ranking is published; reporting periods and business models are not yet aligned."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 growth and ratios are calculations from issuer-published unaudited figures; direct PDF verification is pending.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "The valuation range is a candidate scenario, not an approved fair value; sector rankings and complete total-return history are not published."
+  ]
+}

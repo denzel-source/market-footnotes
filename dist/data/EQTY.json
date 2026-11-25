@@ -1,0 +1,324 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-23",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "EQTY",
+    "company": "Equity Group Holdings Plc",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "needs_review"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "source_verified",
+      "metrics": {
+        "return_on_equity_pct": 26.5,
+        "profit_attributable": 43798877000,
+        "common_equity": 332015141000,
+        "book_value_per_share": 87.9819,
+        "tangible_book_value_per_share": 82.5794,
+        "gross_npl_ratio_pct": 9.5
+      },
+      "source": {
+        "title": "Equity Group official H1 2026 financial statements/results release",
+        "url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
+        "document_date": "2026-08-19"
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": 26.5,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Return on equity",
+        "explanation": "Banking equivalent uses reported ROE; the general review threshold is 15.0%."
+      },
+      {
+        "characteristic": "Balance-sheet quality",
+        "value": 9.5,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross NPL ratio",
+        "explanation": "Gross NPL ratio is shown as an asset-quality measure; no universal pass threshold is imposed."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for a deposit-taking bank."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for a deposit-taking bank."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+      "label": "Candidate only — review pending",
+      "method": "justified_ptbv",
+      "valuation_date": "2026-09-30",
+      "currency": "KES",
+      "scenario": {
+        "low": 69.68,
+        "base": 106.68,
+        "high": 143.87
+      },
+      "limitations": "Candidate — blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-23",
+      "research_question": "Can Equity's strong reported profitability and disclosed asset quality justify attention before its valuation inputs are approved?",
+      "current_view": {
+        "label": "Operating evidence leads",
+        "conclusion": "The operating evidence is currently stronger than the valuation evidence. H1 2026 profitability and disclosed asset quality support a constructive operating view, but the candidate valuation range should not anchor a decision until its core assumptions are approved.",
+        "confidence": "medium"
+      },
+      "evidence_for": [
+        {
+          "title": "Strong reported profitability",
+          "finding": "H1 2026 return on equity was 26.5%, above the platform's 15% banking review threshold.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Equity Group official H1 2026 financial statements/results release",
+              "url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Asset-quality evidence is available",
+          "finding": "The published H1 2026 gross NPL ratio is 9.5%, giving readers a current asset-quality measure rather than an inferred proxy.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.gross_npl_ratio_pct"
+            }
+          ]
+        },
+        {
+          "title": "Income history is usable",
+          "finding": "Four ordinary cash dividends are verified across the current 2022–2026 coverage window, making historical income-return analysis eligible within that window.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "verified_complete_window",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            },
+            {
+              "kind": "record",
+              "path": "income_return.events"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Valuation is not approved",
+          "finding": "Beta, equity-risk premium, government-yield source, normalized ROE and terminal growth remain unapproved inputs.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation.limitations"
+            }
+          ]
+        },
+        {
+          "title": "Structural-event coverage is incomplete",
+          "finding": "No verified structural action is recorded, but the review is not complete enough to prove that none occurred.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.structural_actions"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Test whether profitability and the gross NPL ratio remain resilient in the next published results.",
+        "Approve or replace the valuation's market inputs before treating the range as decision-grade.",
+        "Complete the structural-action review before publishing adjusted price history."
+      ],
+      "invalidation_tests": [
+        "A material weakening in ROE without a corresponding reduction in risk.",
+        "A sustained deterioration in disclosed asset quality.",
+        "An approved valuation materially below the current candidate range."
+      ],
+      "investor_lenses": {
+        "quality": "Most informative lens today: verified profitability and asset-quality figures are available.",
+        "income": "Relevant within the verified 2022–2026 dividend window; future payments still require fresh evidence.",
+        "valuation": "Not decision-grade yet because key assumptions remain pending approval."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would carry the most weight in your assessment today?",
+        "options": [
+          {
+            "label": "Operating quality",
+            "response": "The current evidence is constructive, but the next results must show that profitability and asset quality persist."
+          },
+          {
+            "label": "Valuation confidence",
+            "response": "The appropriate conclusion is patience: the displayed range is visible for review, not approved as fair value."
+          },
+          {
+            "label": "Income record",
+            "response": "The verified dividend window is useful, but it should complement rather than replace operating and valuation analysis."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "verified_complete",
+    "coverage_start": "2022-10-10",
+    "coverage_end": "2026-10-22",
+    "expected_frequency": "annual",
+    "total_return_eligible": true,
+    "verified_event_count": 4,
+    "verified_cash_event_count": 4,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "EQTY-fy2022-first-and-final-dividend-2023-06-30",
+        "name": "FY2022 first and final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2023-03-28",
+        "book_closure_date": "2023-05-19",
+        "payment_date": "2023-06-30",
+        "effective_date": null,
+        "amount_per_share": 4,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Equity Group 19th AGM questions and answers",
+          "url": "https://equitygroupholdings.com/wp-content/uploads/2023/06/19TH-EGH-AGM-QnAs.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "EQTY-fy2023-first-and-final-dividend-2024-06-29",
+        "name": "FY2023 first and final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": null,
+        "book_closure_date": "2024-05-24",
+        "payment_date": "2024-06-29",
+        "effective_date": null,
+        "amount_per_share": 4,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Equity Group 20th AGM questions and answers",
+          "url": "https://equitygroupholdings.com/wp-content/uploads/2024/06/EGH-PLC-20TH-AGM-FAQs.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "EQTY-fy2024-first-and-final-dividend-2025-06-30",
+        "name": "FY2024 first and final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2025-03-27",
+        "book_closure_date": "2025-05-23",
+        "payment_date": "2025-06-30",
+        "effective_date": null,
+        "amount_per_share": 4.25,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Equity Group 21st AGM approval announcement",
+          "url": "https://www.equitygroupholdings.com/equity-group-holds-21st-annual-general-meeting-approves-dividend-directors-elections-governance-policies-and-uae-representative-office/"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "EQTY-fy2025-first-and-final-dividend-2026-06-30",
+        "name": "FY2025 first and final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-03-18",
+        "book_closure_date": "2026-05-22",
+        "payment_date": "2026-06-30",
+        "effective_date": null,
+        "amount_per_share": 5.75,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Equity 2026 AGM notice",
+          "url": "https://equitygroupholdings.com/wp-content/uploads/2026/05/Equity-Group-Holdings-Plc-Notice-of-the-22nd-Annual-General-Meeting.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available",
+    "quality_assessment": "available_with_explanations",
+    "valuation": "available",
+    "corporate_actions": "available",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "eligible",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Candidate only — review pending",
+    "Structural-action history is not verified complete",
+    "Some quality characteristics require review or use a sector equivalent"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "Market-price history and technical analysis are withheld pending publication-rights clearance.",
+    "Candidate valuations are scenarios, not approved fair values."
+  ]
+}

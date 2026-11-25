@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "TOTL",
+    "company": "TotalEnergies Marketing Kenya PLC",
+    "sector": "Energy & Utilities",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY2025",
+      "period_end": "2025-12-31",
+      "currency": "KES",
+      "verification_status": "source_verified",
+      "metrics": {
+        "revenue": 104020000000,
+        "profit_after_tax": 2170880000,
+        "earnings_per_share": 3.45,
+        "fy_total_dividend_per_share": 3.45,
+        "return_on_equity_pct": 6.5411,
+        "roic_pct": null,
+        "net_margin_pct": 2.087,
+        "operating_cash_flow": 7646745000,
+        "capital_expenditure": 2564691000,
+        "cash_after_capex": 5082054000,
+        "cash_conversion_pct": 28.3896,
+        "cash_or_investable_funds": 13441743000,
+        "net_debt": null,
+        "revenue_growth_pct": -8.925,
+        "earnings_growth_pct": 45.9481,
+        "operating_cash_flow_to_net_income_pct": 352.2417,
+        "net_debt_to_ebitda": null
+      },
+      "source": {
+        "status": "source_verified",
+        "approved_references": [
+          {
+            "title": "TotalEnergies Marketing Kenya FY2025 audited results",
+            "url": "https://www.nse.co.ke/wp-content/uploads/TotalEnergies-Marketing-Kenya-PLC-Audited-Financial-Results-for-the-Year-Ended-31-Dec-2025.pdf"
+          },
+          {
+            "title": "TotalEnergies Marketing Kenya financial statements archive",
+            "url": "https://totalenergies.ke/about-us/shareholder-information/financials"
+          },
+          {
+            "title": "TotalEnergies Marketing Kenya H1 2026 unaudited results",
+            "url": "https://evp-api-totalenergies-dam-prod-cdn.wedia-group.com/api/media/play.html?MediaUid=b676366b-d931-45b4-a0e2-53ed82301c36&PlayerUid=y60338b14d0a1d"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": -8.925,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "FY2025 audited net revenue declined 8.93% from KES 114.213bn to KES 104.019bn, below the general 7% growth guide."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 45.9481,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "FY2025 audited profit increased 45.95% from KES 1.487bn to KES 2.171bn, clearing the general 9% growth guide."
+      },
+      {
+        "characteristic": "Return on capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "A standardized ROIC is not yet verified. The previously displayed 45.95% value was earnings growth, not return on invested capital."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 2.087,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": "Net margin",
+        "explanation": "FY2025 net margin is below the general 10% review threshold."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 352.2417,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Operating cash flow / profit after tax",
+        "explanation": "FY2025 operating cash flow was 352.24% of profit after tax, clearing the 90% cash-coverage guide. Working-capital movements remain important for a fuel distributor."
+      },
+      {
+        "characteristic": "Leverage",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Net debt to EBITDA is unavailable; cash or investable funds are not a substitute for a reviewed debt measure."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+      "label": "Candidate only — operating assumptions pending",
+      "method": "five-year explicit FCFE operating margin and working capital",
+      "valuation_date": "2026-10-14",
+      "currency": "KES",
+      "scenario": {
+        "low": 13.4707,
+        "base": 25.0155,
+        "high": 47.8286
+      },
+      "limitations": "This is a reviewed candidate range, not approved fair value. The FCFE case uses annualized H1 2026 inputs while line definitions remain under review; operating margin, working-capital and discount assumptions still require approval. Residual-income and DDM cross-checks are KES 29.14 and KES 23.37.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-30",
+      "research_question": "Does TotalEnergies Marketing Kenya's operating cash and capital return evidence offset thin margins and unresolved working-capital inputs?",
+      "current_view": {
+        "label": "Cash generation, thin margins",
+        "conclusion": "FY2025 audited results show profit growth of 45.95%, operating cash flow equal to 352.24% of PAT and about KES 5.08bn after capex. Net revenue declined 8.93% and net margin was 2.09%. The candidate valuation range remains unapproved; H1 2026 line definitions and dividend-history coverage are still open. This fuel-marketing company is not directly ranked against electricity generators or distributors.",
+        "confidence": "medium_low"
+      },
+      "evidence_for": [
+        {
+          "title": "Cash remained positive after capex",
+          "finding": "FY2025 operating cash flow was 352.24% of PAT. Operating cash flow of KES 7.65bn less KES 2.56bn of capex leaves about KES 5.08bn before financing flows.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.operating_cash_flow"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.capital_expenditure"
+            }
+          ]
+        },
+        {
+          "title": "A recent ordinary dividend is verified",
+          "finding": "The FY2025 first and final ordinary dividend was KES 3.45 per share, paid on 31 July 2026.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_event_records",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.events"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Margins are thin",
+          "finding": "FY2025 net margin was 2.09%, below the general 10% review threshold, while net revenue declined 8.93%. Earnings increased 45.95%, partly helped by lower finance costs and the absence of the prior-year foreign-exchange pattern.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.net_margin_pct"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.revenue_growth_pct"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.earnings_growth_pct"
+            }
+          ]
+        },
+        {
+          "title": "Leverage still needs a comparable measure",
+          "finding": "Operating cash flow covered FY2025 profit strongly, but net debt to EBITDA is not available, so financing resilience remains an open question.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "missing_comparable_input",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.net_debt_to_ebitda"
+            }
+          ]
+        },
+        {
+          "title": "The valuation is not approved",
+          "finding": "The KES 13.47–47.83 range is a candidate scenario; H1 2026 inputs and operating-margin, working-capital and discount assumptions remain under review.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation.limitations"
+            }
+          ]
+        },
+        {
+          "title": "Coverage is incomplete",
+          "finding": "One verified FY2025 dividend event is recorded, but this does not establish a complete historical income-return window; H1 2026 line definitions also remain pending.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            },
+            {
+              "kind": "url",
+              "title": "TotalEnergies Marketing Kenya financial statements archive",
+              "url": "https://totalenergies.ke/about-us/shareholder-information/financials"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Reconcile H1 2026 statement lines to the audited FY2025 definitions before adding interim metrics.",
+        "Track gross margin, receivables, inventory and working-capital absorption through the next reporting period.",
+        "Keep the candidate range visible with its assumption gates until the FCFE inputs are approved.",
+        "Complete the ordinary-dividend history before enabling total-return comparisons."
+      ],
+      "invalidation_tests": [
+        "A sustained decline in operating cash after capex or a material increase in working-capital absorption.",
+        "Audited margins or operating-cash coverage weaken materially without a clear operating explanation.",
+        "An approved valuation moves materially below the candidate base after updated operating and working-capital evidence."
+      ],
+      "investor_lenses": {
+        "quality": "FY2025 earnings growth and operating-cash coverage are constructive, while revenue contracted and net margin remained thin. ROIC is withheld because the earlier 45.95% figure was earnings growth, not a valid capital-return measure.",
+        "income": "A KES 3.45 FY2025 ordinary dividend is verified; full historical coverage is incomplete.",
+        "valuation": "KES 13.47–47.83 is candidate-only. The base and cross-checks are evidence for review, not approval."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would most change your view of TotalEnergies Marketing Kenya?",
+        "options": [
+          {
+            "label": "Working capital",
+            "response": "Receivables and inventory movements would test whether operating cash can remain resilient as sales grow."
+          },
+          {
+            "label": "H1 definitions",
+            "response": "Reconciling H1 2026 line items to the audited basis would show whether recent trends can be compared cleanly."
+          },
+          {
+            "label": "Valuation inputs",
+            "response": "Approved margin, reinvestment and discount assumptions would determine whether the broad candidate range can narrow."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "TOTL-fy2025-first-and-final-dividend-2026-07-31",
+        "name": "FY2025 first and final ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-04-30",
+        "book_closure_date": "2026-06-24",
+        "payment_date": "2026-07-31",
+        "effective_date": null,
+        "amount_per_share": 3.45,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "TotalEnergies FY2025 audited results and NSE event schedule",
+          "url": "https://www.nse.co.ke/wp-content/uploads/TotalEnergies-Marketing-Kenya-PLC-Audited-Financial-Results-for-the-Year-Ended-31-Dec-2025.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available",
+    "quality_assessment": "audited_values_with_energy_distribution_equivalents",
+    "valuation": "available",
+    "corporate_actions": "available",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Candidate valuation remains under review",
+    "Dividend history is not verified complete",
+    "Structural-action history is not verified complete",
+    "H1 2026 line definitions remain under review; FY2025 audited figures are the published base",
+    "Some quality characteristics require review or use a sector equivalent"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "Market-price history and technical analysis are withheld pending publication-rights clearance.",
+    "Candidate valuations are scenarios, not approved fair values.",
+    "Fuel distribution and marketing economics are kept separate from the KEGN/KPLC electricity comparison."
+  ]
+}

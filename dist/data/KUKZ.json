@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-29",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "KUKZ",
+    "company": "Kakuzi Plc",
+    "sector": "Agriculture",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY",
+      "period_end": "2025-12-31",
+      "currency": "KES",
+      "verification_status": "FY2025 audited; H1 2026 primary update verified; 21 Oct 2026 profit-warning update verified",
+      "metrics": {
+        "revenue": 5368622000,
+        "profit_after_tax": 387573000,
+        "earnings_per_share": 19.77,
+        "dividend_per_share": 16,
+        "net_margin_pct": 7.22,
+        "return_on_equity_pct": 7.11,
+        "revenue_growth_pct": 12.04,
+        "earnings_growth_pct": -394.3,
+        "operating_cash_flow": 853151000,
+        "capital_expenditure": 208737000,
+        "cash_after_capex": 644414000,
+        "cash_conversion_pct": 45.43,
+        "operating_cash_flow_to_net_income_pct": 220.13,
+        "cash_or_investable_funds": 1593203000,
+        "net_debt": null,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "fy2025_audited_h1_2026_verified_latest_warning_2026-10-21",
+        "approved_references": [
+          {
+            "title": "Kakuzi Annual Report and Financial Statements 2025",
+            "url": "https://www.kakuzi.co.ke/pages/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6/articles/78b0c81c-9c8e-47cb-9bfb-4bfd56af94e6.pdf"
+          },
+          {
+            "title": "Kakuzi Interim Financial Statements, six months to 30 June 2026",
+            "url": "https://www.kakuzi.co.ke/pages/7b47e83b-23ed-4e94-9a83-847969a45090/articles/7b47e83b-23ed-4e94-9a83-847969a45090.pdf"
+          },
+          {
+            "title": "Kakuzi updated profit warning, 21 October 2026",
+            "url": "https://www.kakuzi.co.ke/pages/c04d8062-1138-4488-aec8-64a1ef853262/articles/c04d8062-1138-4488-aec8-64a1ef853262.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 12.04,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "FY2025 growth clears the general 7% guideline; the latest H1 2026 report shows a weaker operating period."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": -394.3,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "FY2025 comparison is distorted by the prior-period base; the H1 2026 result and October profit warning show material deterioration."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 7.11,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Below the 15% review guideline; agriculture assets and seasonal earnings need context."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 7.22,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Below the general 10% guideline; mix and biological-asset fair-value changes affect reported results."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 220.13,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY operating cash flow / FY profit after tax",
+        "explanation": "FY2025 operating cash flow of KES 853.151m was 220.13% of profit after tax of KES 387.573m, clearing the 90% cash-coverage guide. H1 2026 cash flow was negative, so harvest timing and working capital still require monitoring."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in the reviewed record."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in the reviewed record."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending_independent_land_and_bearer_plant_valuation",
+      "label": "Candidate only — asset valuation pending",
+      "method": "two_year_normalized_fcf_plus_audited_book_value_anchor",
+      "valuation_date": "2026-10-07",
+      "currency": "KES",
+      "scenario": {
+        "low": 118.84,
+        "base": 118.84,
+        "high": 284.08
+      },
+      "limitations": "Candidate range uses normalized cash flow and audited book value. Independent land and bearer-plant valuation is pending; H1 2026 results weakened and the 21 October profit-warning update expects FY2026 net earnings significantly below FY2025.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-27",
+      "research_question": "Can Kakuzi’s diversified agricultural assets and long-term cash generation absorb crop, shipping and commodity shocks?",
+      "current_view": {
+        "label": "Diversified assets, earnings under pressure",
+        "conclusion": "FY2025 audited results show positive operating cash after capex and modest revenue growth. The more recent H1 2026 filing shows sales and profit falling sharply, while Kakuzi’s 21 October update expects full-year net earnings significantly below FY2025 because of a continued macadamia downturn and a smaller crop. The candidate valuation remains sensitive to land and bearer-plant values.",
+        "confidence": "medium"
+      },
+      "evidence_for": [
+        {
+          "title": "FY2025 operating cash remained positive after capex",
+          "finding": "FY2025 operating cash flow of KES 853.2m less KES 208.7m capex leaves about KES 644.4m before financing flows.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.operating_cash_flow"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.capital_expenditure"
+            }
+          ]
+        },
+        {
+          "title": "The business spans several agricultural activities",
+          "finding": "Kakuzi reports avocado, macadamia, forestry, blueberry, tea and livestock operations; the mix creates different crop and market exposures.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kakuzi Interim Financial Statements, six months to 30 June 2026",
+              "url": "https://www.kakuzi.co.ke/pages/7b47e83b-23ed-4e94-9a83-847969a45090/articles/7b47e83b-23ed-4e94-9a83-847969a45090.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "H1 2026 earnings fell sharply",
+          "finding": "For the six months to 30 June 2026, sales were KES 1.118bn versus KES 1.511bn; profit after tax was KES 7.1m versus KES 295.5m and operating cash flow was negative KES 739.7m.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kakuzi Interim Financial Statements, six months to 30 June 2026",
+              "url": "https://www.kakuzi.co.ke/pages/7b47e83b-23ed-4e94-9a83-847969a45090/articles/7b47e83b-23ed-4e94-9a83-847969a45090.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The profit-warning update became more severe",
+          "finding": "On 21 October 2026 the board said it expects net earnings significantly below FY2025, citing continued weakness in macadamia and a lower macadamia crop.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kakuzi updated profit warning, 21 October 2026",
+              "url": "https://www.kakuzi.co.ke/pages/c04d8062-1138-4488-aec8-64a1ef853262/articles/c04d8062-1138-4488-aec8-64a1ef853262.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The candidate range depends on asset values",
+          "finding": "Independent land and bearer-plant valuation remains an open evidence gate; the range is not an approved fair value.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation.limitations"
+            }
+          ]
+        },
+        {
+          "title": "Income history is incomplete",
+          "finding": "One FY2025 final dividend event is verified in the public record; total-return use remains disabled.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Track the next audited FY2026 results against the October profit-warning update.",
+        "Separate crop-volume, price, shipping, fair-value and other operating effects.",
+        "Monitor working capital and cash generation through the next harvest cycle.",
+        "Complete independent support for land and bearer-plant values before revising the candidate range."
+      ],
+      "invalidation_tests": [
+        "FY2026 audited results materially contradict the October warning or reveal a different earnings driver.",
+        "Operating cash remains negative after the crop shock, without a credible recovery in working capital or volumes.",
+        "Independent asset evidence materially changes the candidate valuation anchor."
+      ],
+      "investor_lenses": {
+        "quality": "FY2025 operating cash flow was 220.13% of PAT and remained positive after capex. Low margins, the negative H1 2026 operating cash flow and the October profit warning still weaken the current quality case.",
+        "income": "A KES 16 FY2025 final dividend is recorded; one event does not establish a complete history or future capacity.",
+        "valuation": "The range remains candidate-only until land and bearer-plant values and updated FY2026 earnings are reconciled."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence should carry the most weight in reading Kakuzi now?",
+        "options": [
+          {
+            "label": "FY2025 base",
+            "response": "Treat the audited base as useful history, but do not carry it forward without the H1 2026 decline and the October warning."
+          },
+          {
+            "label": "Crop economics",
+            "response": "Separate price, crop volume, shipping and product mix before assuming the FY2026 fall is temporary."
+          },
+          {
+            "label": "Asset values",
+            "response": "Wait for independent land and bearer-plant evidence before treating book value or the candidate range as a dependable floor."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual_first_and_final",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "KUKZ-fy2025-first-and-final-dividend-2026-06-15",
+        "name": "FY2025 first and final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-03-25",
+        "book_closure_date": "2026-05-29",
+        "payment_date": "2026-06-15",
+        "effective_date": null,
+        "amount_per_share": 16,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": false,
+        "return_treatment": "Event record only; complete history not verified",
+        "source": {
+          "title": "NSE Daily Price List, 12 May 2026",
+          "url": "https://www.nse.co.ke/wp-content/uploads/12-MAY-26.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_with_period_warning",
+    "quality_assessment": "audited_values_with_agriculture_cash_coverage_equivalent",
+    "valuation": "candidate_pending_asset_evidence",
+    "corporate_actions": "event_record_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Latest H1 2026 results weakened sharply; 21 October 2026 profit-warning update expects net earnings significantly below FY2025",
+    "Candidate valuation depends on independent land and bearer-plant values",
+    "One verified dividend event only; total-return use is disabled",
+    "ROIC and net-debt/EBITDA are not standardized"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "Candidate valuation scenarios are not approved fair values."
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-27",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "COOP",
+    "company": "The Co-operative Bank of Kenya Limited",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "source_verified — Co-op Bank H1 2026 unaudited financial statements (12 August 2026), with ROAE, NPL, capital and liquidity measures cross-checked to the issuer investor presentation.",
+      "metrics": {
+        "revenue": null,
+        "profit_after_tax": 18023708000,
+        "profit_attributable": null,
+        "earnings_per_share": null,
+        "revenue_growth_pct": null,
+        "earnings_growth_pct": 28.0,
+        "return_on_equity_pct": 22.02,
+        "common_equity": 171011998000,
+        "book_value_per_share": 29.1472,
+        "tangible_book_value_per_share": 28.2533,
+        "gross_npl_ratio_pct": 13.9,
+        "customer_loans": 462211020000,
+        "customer_loan_growth_pct": 18.1,
+        "customer_deposits": 621271969000,
+        "customer_deposit_growth_pct": 13.4,
+        "total_assets": 869469695000,
+        "interest_expense": 12986014000,
+        "interest_expense_growth_pct": -8.3,
+        "operating_expenses": null,
+        "operating_expense_growth_pct": null,
+        "impairment_charges": 3727871000,
+        "impairment_charges_growth_pct": -17.5,
+        "net_interest_income": 33186962000,
+        "net_interest_income_growth_pct": 13.0,
+        "profit_before_tax": 23057396000,
+        "profit_before_tax_growth_pct": 17.3,
+        "liquidity_ratio_pct": 57.3,
+        "capital_adequacy_total_pct": 22.9,
+        "operating_income": 48938369000,
+        "operating_income_growth_pct": 12.5,
+        "gross_npl": 72558592000,
+        "npl_coverage_pct": 80.7
+      },
+      "source": {
+        "title": "Co-operative Bank of Kenya H1 2026 unaudited financial statements and investor presentation",
+        "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf",
+        "document_date": "2026-08-12",
+        "approved_references": [
+          {
+            "title": "Co-op Bank H1 2026 financial statements (pp. 1–2)",
+            "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
+          },
+          {
+            "title": "Co-op Bank H1 2026 investor presentation (ROAE, NPL coverage, capital and liquidity)",
+            "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": 22.02,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Return on equity",
+        "explanation": "Issuer-reported H1 2026 return on average equity (ROAE), verified in the H1 investor presentation. It clears the platform’s 15% banking review guide; the period is six months and is not ranked directly against FY2025."
+      },
+      {
+        "characteristic": "Balance-sheet quality",
+        "value": 13.9,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross NPL ratio",
+        "explanation": "Issuer-reported gross NPL ratio was 13.9%, down from 17.2% in H1 2025; the investor presentation reports 80.7% NPL coverage. Gross NPL amount is KES 72.56bn. Match denominator and coverage definitions across peers before ranking."
+      },
+      {
+        "characteristic": "Funding and growth",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Loan growth vs deposit growth",
+        "explanation": "H1 net customer loans grew 18.1% year over year and customer deposits grew 13.4%, calculated from the issuer statements. Loan growth exceeded deposit growth by 4.7 percentage points; check funding mix and marginal deposit costs."
+      },
+      {
+        "characteristic": "Capital and liquidity",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Regulatory capital and liquidity ratios",
+        "explanation": "The issuer presentation reports total capital adequacy of 22.9% and liquidity of 57.3%. These are primary-source figures; a matched peer and regulatory-threshold comparison remains to be completed."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for a deposit-taking bank."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for a deposit-taking bank."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+    "label": "Candidate range — assumptions pending",
+      "method": "justified_ptbv",
+    "valuation_date": "2026-10-07",
+      "currency": "KES",
+    "scenario": {
+      "low": 35.2,
+      "base": 46.01,
+      "high": 64.53
+    },
+    "limitations": "Candidate justified P/TBV range using verified H1 tangible book value per share of KES 28.2533. Normalized ROE, cost of equity, beta, ERP, risk-free-rate duration and terminal growth remain unapproved. This is not approved fair value; market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-27",
+      "research_question": "Can Co-op sustain its sharp H1 earnings and loan growth while improving asset quality without stretching funding or capital?",
+      "current_view": {
+        "label": "Strong H1 growth; verify the underlying risk mix",
+        "confidence": "medium_low",
+        "conclusion": "Co-op’s H1 2026 issuer statements show PAT of KES 18.02bn (+28.0%) and total operating income of KES 48.94bn (+12.5%). Issuer-reported ROAE was 22.02%; the gross NPL ratio was 13.9% with 80.7% coverage. Net loans grew 18.1%, ahead of deposits at 13.4% (both calculated from the statements). This is a strong operating update, but funding growth, matched asset-quality definitions, complete dividend history and valuation assumptions still need review."
+      },
+      "evidence_for": [
+        {
+          "title": "Profit grew faster than income",
+          "finding": "H1 PAT was KES 18.024bn (+28.0%); total operating income was KES 48.938bn (+12.5%).",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 unaudited financial statements",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
+            },
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 investor presentation",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Core lending income expanded",
+          "finding": "Net interest income was KES 33.187bn (+13.0%); net customer loans were KES 462.211bn (+18.1%).",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 unaudited financial statements",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
+            },
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 investor presentation",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Reported asset quality improved",
+          "finding": "Issuer-published gross NPL ratio was 13.9%, down from 17.2% in H1 2025; reported NPL coverage was 80.7%.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 unaudited financial statements",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf"
+            },
+            {
+              "kind": "url",
+              "title": "Co-op Bank H1 2026 investor presentation",
+              "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Lending outpaced deposit growth",
+          "finding": "Net-loan growth of 18.1% exceeded customer-deposit growth of 13.4% by 4.7 percentage points; the growth rates are calculated from issuer statement balances.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Co-operative Bank official financial statements archive: H1 2026 results listed",
+              "url": "https://www.co-opbank.co.ke/investor-relations/financial-statements/"
+            },
+            {
+              "kind": "url",
+              "title": "The Standard H1 2026 results coverage",
+              "url": "https://www.standardmedia.co.ke/business/business/article/2001555188/co-op-bank-records-sh18b-half-year-profit-on-subsidiaries-growth"
+            }
+          ]
+        },
+        {
+          "title": "Peer risk measures still need matching",
+          "finding": "The H1 figures are now transcribed from issuer sources. Gross-loan denominator and NPL-coverage definitions still need to be matched with other banks before ranking.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Co-operative Bank official financial statements archive: H1 2026 results listed",
+              "url": "https://www.co-opbank.co.ke/investor-relations/financial-statements/"
+            },
+            {
+              "kind": "url",
+              "title": "The Standard H1 2026 results coverage",
+              "url": "https://www.standardmedia.co.ke/business/business/article/2001555188/co-op-bank-records-sh18b-half-year-profit-on-subsidiaries-growth"
+            }
+          ]
+        },
+        {
+          "title": "Valuation remains pending",
+      "finding": "A KES 35.20–64.53 justified P/TBV candidate range is visible, with a KES 46.01 base. H1 TBVPS is verified at KES 28.2533, but normalized-return and market assumptions remain under review.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+          "title": "Dividend history is incomplete",
+          "finding": "The profile has not yet verified a complete ordinary-dividend and structural-action window for Co-op.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Check whether net-loan growth continues to exceed customer-deposit growth, and follow deposit pricing, funding mix and liquidity.",
+        "Track gross NPLs, the NPL ratio, coverage and credit-loss charges against the expanding loan book, using matched definitions across banks.",
+        "Complete Co-op’s primary-source ordinary dividend and structural-action history; the current saved action table contains no Co-op cash event.",
+        "Review normalized ROE and cost-of-equity assumptions before building a justified P/TBV candidate from the now-verified TBVPS."
+      ],
+      "invalidation_tests": [
+        "NPL ratio or credit-loss charges rise as the loan book expands.",
+        "Funding costs rise or liquidity weakens while loan growth continues to exceed deposits.",
+        "The next period fails to sustain earnings growth after separating subsidiary contributions and credit-cost effects."
+      ],
+      "investor_lenses": {
+        "quality": "H1 2026 ROAE of 22.02%, total capital adequacy of 22.9% and liquidity of 57.3% are issuer-sourced. Peer ranking still needs matched periods and risk definitions.",
+        "income": "Dividend-event coverage is not complete and no historical total-return claim is enabled.",
+    "valuation": "H1 TBVPS of KES 28.2533 is source-verified. The KES 35.20–64.53 P/TBV range is candidate-only and remains pending normalized ROE and reviewed market assumptions."
+      },
+      "judgement_prompt": {
+        "question": "What would best establish that Co-op’s H1 growth can continue safely?",
+        "options": [
+          {
+            "label": "Asset quality",
+            "response": "Track gross NPLs, coverage and credit costs against the rapidly growing loan book."
+          },
+          {
+            "label": "Funding resilience",
+            "response": "Compare loan and deposit growth, funding mix, liquidity and the marginal cost of deposits."
+          },
+          {
+            "label": "Earnings quality",
+            "response": "Separate core bank net interest income from subsidiaries and one-off credit-cost movements."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "not_assessed",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 0,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": []
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_with_secondary_cross_check_primary_transcription_pending",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "candidate_pending",
+    "corporate_actions": "not_assessed",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 results are unaudited; statement figures are source-verified, with ROAE, NPL coverage, capital and liquidity cross-checked to the issuer presentation.",
+    "Net-loan growth exceeded deposit growth by 4.7 percentage points; funding mix, marginal deposit costs and liquidity need follow-up.",
+    "The issuer reports a 13.9% gross NPL ratio and 80.7% coverage; gross-loan denominator and peer definitions should be matched before ranking.",
+    "The KES 35.20–64.53 justified P/TBV range remains candidate-only pending normalized ROE and reviewed cost-of-equity assumptions; no current price or upside is shown.",
+    "No Co-op cash dividend appears in the current canonical corporate-action file; dividend-history coverage is not assessed as complete.",
+    "Market-price history and technical analysis are withheld pending publication-rights clearance."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 unaudited figures are transcribed from Co-op Bank’s official financial statements and investor presentation. Loan and deposit growth rates are calculated from issuer-reported balances.",
+    "No valuation range, market price or upside calculation is published.",
+    "The saved corporate-action file contains no Co-op cash-dividend event; that is not evidence of a complete zero-dividend history. Total-return analysis is not enabled.",
+    "Market-price history and technical indicators are withheld pending publication-rights clearance."
+  ]
+}

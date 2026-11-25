@@ -1,0 +1,371 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-29",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "KAPC",
+    "company": "Kapchorua Tea Kenya Plc",
+    "sector": "Agriculture",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY",
+      "period_end": "2026-03-31",
+      "currency": "KES",
+      "verification_status": "FY2026 audited figures reconciled to the signed report approved 25 June 2026; the report confirms a 1:1 bonus issue during FY2026, but does not state its effective date.",
+      "metrics": {
+        "revenue": 1662674000,
+        "profit_after_tax": 196943000,
+        "earnings_per_share": 12.59,
+        "dividend_per_share": 30,
+        "net_margin_pct": 11.84,
+        "return_on_equity_pct": 6.97,
+        "revenue_growth_pct": -25.06,
+        "earnings_growth_pct": 8.7,
+        "operating_cash_flow": 421776000,
+        "capital_expenditure": 87403000,
+        "cash_after_capex": 334373000,
+        "cash_conversion_pct": 46.69,
+        "operating_cash_flow_to_net_income_pct": 214.16,
+        "cash_or_investable_funds": 809539000,
+        "net_debt": -809539000,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "verified_against_issuer_audited_annual_report; bonus_issue_effective_date_not_stated",
+        "approved_references": [
+          {
+            "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+            "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+          },
+          {
+            "title": "Kapchorua Tea 2026 AGM polling results",
+            "url": "https://www.williamsontea.com/wp-content/uploads/2026/08/Kapchorua-Tea-Kenya-PLC-2026-AGM-Poll-Results_.pdf"
+          },
+          {
+            "title": "Kapchorua Tea 2025 AGM polling results (bonus issue resolution)",
+            "url": "https://www.williamsontea.com/wp-content/uploads/2025/08/Kapchorua-Tea-Kenya-PLC-2025-Poll-Results-final_.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": -25.06,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "Verified from audited tea revenue: KES 1,662.674m in FY2026 versus KES 2,218.731m in FY2025, a 25.06% decline."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 8.7,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "Verified profit for the year increased from KES 181.177m to KES 196.943m (8.70%), below the current 9% review threshold."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 6.97,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Calculated as FY2026 profit of KES 196.943m divided by average FY2025/FY2026 equity; FY2026 equity includes a large land revaluation."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 11.84,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "Calculated from audited profit for the year of KES 196.943m divided by audited tea revenue of KES 1,662.674m."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 214.16,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Net cash from operating activities / profit for the year",
+        "explanation": "Audited operating cash flow of KES 421.776m was 214.16% of profit for the year of KES 196.943m. This clears the 90% cash-coverage guide; repeatability across harvest cycles still matters."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in the reviewed record; the audited report does not supply a ready-made ROIC measure."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "The audited report states no debt was outstanding and reports KES 809.539m net cash. Net debt/EBITDA remains unstandardized in the reviewed record."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending_asset_and_normalized_cash_review",
+      "label": "Candidate only — asset and normalized-cash review pending",
+      "method": "five_year_normalized_fcf_zero_growth_plus_book_value_anchor",
+      "valuation_date": "2026-10-07",
+      "currency": "KES",
+      "scenario": {
+        "low": 70.69,
+        "base": 70.69,
+        "high": 226.87
+      },
+      "limitations": "Candidate only. The FY2026 audited equity and KES 226.87 book value per share now reconcile, but reported equity includes a KES 1,442m net land revaluation gain. The book-value anchor is not a market value or a cash-earning measure; the normalized-cash method and asset basis remain under review.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-29",
+      "research_question": "Can Kapchorua sustain tea earnings and cash generation through lower production and a changing tea market?",
+      "current_view": {
+        "label": "Profit resilient, tea sales shrinking",
+        "conclusion": "FY2026 audited tea revenue fell 25.06% to KES 1,662.674m while profit rose 8.70% to KES 196.943m. Tea sold volume fell 26.22% to 6.945m kg, partly offset by a 5.00% rise in average gross sales price to KES 239.41/kg. Gross profit declined 10.38%, while distribution and administrative costs fell by KES 36.7m in total and the net finance line improved by KES 33.4m. Operating cash flow was KES 421.776m, or 2.14 times PAT. The results show cash generation and cost resilience alongside a smaller sales base; repeatability remains to be assessed.",
+        "confidence": "moderate"
+      },
+      "evidence_for": [
+        {
+          "title": "Audited profit increased despite lower tea sales",
+          "finding": "The signed report records tea revenue of KES 1,662.674m, down 25.06%, and profit for the year of KES 196.943m, up 8.70%.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Operating cash flow exceeded profit",
+          "finding": "Net cash from operating activities was KES 421.776m, 2.14 times profit for the year. After KES 87.403m of PPE purchases, cash after PPE capex was KES 334.373m; this excludes KES 6.034m of additions to biological assets.",
+          "claim_type": "derived_metric",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Tea price partly offset lower sales volume",
+          "finding": "Tea sold fell from 9.413m kg to 6.945m kg (-26.22%), while the average gross sales price rose from KES 228.02/kg to KES 239.41/kg (+5.00%).",
+          "claim_type": "derived_metric",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The auditor gave an unmodified opinion",
+          "finding": "The auditor concluded that the FY2026 statements give a true and fair view. Biological-asset fair valuation was identified as a key audit matter, so the assumptions behind those values remain worth monitoring.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "The tea sales base contracted materially",
+          "finding": "Audited tea revenue declined 25.06%; lower volume was only partly offset by a higher average gross sales price.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Return on equity remains modest",
+          "finding": "FY2026 ROE is approximately 6.97% using average equity. The denominator rose sharply after the land revaluation, so this should be read with the asset-revaluation context.",
+          "claim_type": "derived_metric",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The valuation remains assumption-sensitive",
+          "finding": "Audited equity reconciles to KES 3,549.678m and book value per share to about KES 226.87, but equity includes a KES 1,442m net land revaluation gain. The candidate book-value anchor needs a separate asset-basis assessment.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kapchorua Tea FY2026 Annual Report and Financial Statements",
+              "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Dividend-history coverage is incomplete",
+          "finding": "One KES 30 FY2026 first-and-final dividend event is verified; it does not establish a complete dividend history or repeatability.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Track tea production, volume sold and average realized price to see whether the smaller sales base stabilizes.",
+        "Check whether the lower distribution and administrative costs and improved finance line persist in later periods.",
+        "Track whether operating cash flow continues to cover profit after normal harvest-cycle and working-capital movements.",
+        "Verify dividend payment completion from the corporate-action record, and assess reinvestment needs including PPE capex and additions to biological assets against cash generation.",
+        "Keep the valuation candidate separate from the large non-cash land revaluation until the asset basis is assessed."
+      ],
+      "invalidation_tests": [
+        "Tea volume keeps falling and eventually weakens profit or operating cash flow.",
+        "The cost reductions or finance-line improvement reverse, reducing earnings despite stable sales prices.",
+        "A valuation method cannot support the book-value anchor after separating the land revaluation from operating cash generation."
+      ],
+      "investor_lenses": {
+        "quality": "Profit and operating cash generation were resilient in FY2026, with operating cash flow at 214.16% of PAT. Tea revenue fell 25.06%, volume sold fell 26.22%, and ROE was about 6.97%, so cash coverage does not remove the operating risks.",
+        "income": "The KES 30 final dividend was approved and scheduled for payment on 2 September 2026. The available issuer evidence confirms approval and the stated payment date, but not that payment completion was confirmed; one event also does not establish a complete history or repeatability.",
+        "valuation": "The audited book-value anchor reconciles, but it includes a large land revaluation. Keep the broad range as a candidate until asset value and normalized cash earning power are assessed."
+      },
+      "judgement_prompt": {
+        "question": "Which FY2026 signal would you investigate first before judging Kapchorua’s earnings quality?",
+        "options": [
+          {
+            "label": "Tea volumes",
+            "response": "Tea sold volume declined 26.22%; check whether this reflects temporary supply conditions or a persistent production and sales problem."
+          },
+          {
+            "label": "Cost changes",
+            "response": "Gross profit fell, but distribution and administrative costs declined and the finance line improved; test how repeatable those offsets are."
+          },
+          {
+            "label": "Land and cash",
+            "response": "Equity rose after a major land revaluation, while operating cash flow exceeded PAT; separate asset revaluation from recurring cash earning power."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual_first_and_final",
+    "total_return_eligible": false,
+    "verified_event_count": 2,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "one_verified_bonus_issue_date_pending",
+      "coverage_complete": false,
+      "verified_event_count": 1,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "The FY2026 audited report confirms a 1:1 bonus issue of 7,824,000 shares during the year, increasing issued shares from 7,824,000 to 15,648,000. The exact issue/record date is not stated in the report; no historical price-series adjustment has been applied."
+    },
+    "events": [
+      {
+        "event_id": "KAPC-fy2026-first-and-final-dividend-2026-09-02",
+        "name": "FY2026 first-and-final dividend approved; payable 2 September 2026",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-06-26",
+        "book_closure_date": "2026-07-31",
+        "payment_date": "2026-09-02",
+        "effective_date": null,
+        "amount_per_share": 30,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": false,
+        "return_treatment": "AGM poll approved KES 30 per share payable on 2 September 2026; payment completion is not confirmed by the available issuer evidence.",
+        "source": {
+          "title": "Kapchorua Tea Kenya PLC 2026 AGM polling results",
+          "url": "https://www.williamsontea.com/wp-content/uploads/2026/08/Kapchorua-Tea-Kenya-PLC-2026-AGM-Poll-Results_.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "KAPC-fy2025-agm-bonus-issue-issued-during-fy2026",
+        "name": "Shareholders approved a 1:1 bonus issue; issued during FY2026",
+        "event_type": "bonus_issue",
+        "subtype": "bonus_shares",
+        "security_class": "ordinary",
+        "announcement_date": "2025-08-28",
+        "effective_date": null,
+        "amount_per_share": null,
+        "pre_event_shares": 7824000,
+        "post_event_shares": 15648000,
+        "subscription_price": 0,
+        "currency": "KES",
+        "include_in_total_return": false,
+        "return_treatment": "The FY2025 AGM poll records approval and the FY2026 audited report confirms 7,824,000 bonus shares were issued during the year. The exact effective/record date is not stated, so no price-series adjustment is applied.",
+        "source": {
+          "title": "Kapchorua Tea FY2025 AGM polling results",
+          "url": "https://www.williamsontea.com/wp-content/uploads/2025/08/Kapchorua-Tea-Kenya-PLC-2025-Poll-Results-final_.pdf"
+        },
+        "verification_status": "verified_primary_source",
+        "supporting_source": {
+          "title": "Kapchorua Tea FY2026 Annual Report, Note 22",
+          "url": "https://www.williamsontea.com/wp-content/uploads/2026/06/Signed-KAP-Annual-Report-Finacial-Statements-2026.pdf"
+        }
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "verified_against_issuer_audited_annual_report",
+    "quality_assessment": "audited_values_with_agriculture_cash_coverage_equivalent",
+    "valuation": "candidate_pending_asset_and_normalized_cash_review",
+    "corporate_actions": "one_verified_bonus_issue_and_one_dividend_event",
+    "structural_adjustments": "bonus_issue_date_pending; no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "FY2026 audited figures are reconciled. Revenue is tea sales of KES 1,662.674m; operating income is KES 1,713.298m after biological-asset fair-value gains.",
+    "The report shows EPS of KES 12.58 on the main statement and KES 12.59 in Note 12; the reported profit and share count calculate to KES 12.5858, rounding to KES 12.59.",
+    "Operating cash flow was 214.16% of PAT, clearing the cash-coverage guide; sustainability across harvest cycles remains under review.",
+    "Book value includes a KES 1,442m net land revaluation gain; the candidate valuation is not an approved fair value.",
+    "The 1:1 bonus issue is verified, but its exact effective/record date is unavailable; no price-series adjustment has been applied.",
+    "One dividend event is verified as approved for payment, but payment completion and full dividend-history coverage remain unverified.",
+    "ROIC and net debt/EBITDA remain unstandardized. Cash after capex is CFO less PPE capex and excludes KES 6.034m of biological-asset additions."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "Candidate valuation scenarios are not approved fair values."
+  ]
+}

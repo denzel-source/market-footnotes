@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-28",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "FMLY",
+    "company": "Family Bank Limited",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "H1 2026 issuer announcement and financial statements; TBVPS and ROE measures are from the reviewed banking workbook. ROE calculation basis needs public peer reconciliation.",
+      "metrics": {
+        "profit_after_tax": 3700000000,
+        "earnings_growth_pct": 62.0,
+        "return_on_equity_pct": 22.5,
+        "tangible_book_value_per_share": 19.5004,
+        "net_interest_income": 9700000000,
+        "net_interest_income_growth_pct": 41.0,
+        "operating_expenses": 7400000000,
+        "customer_deposits": 180200000000,
+        "customer_deposit_growth_pct": 20.0,
+        "total_assets": 238900000000,
+        "total_assets_growth_pct": 24.0
+      },
+      "source": {
+        "title": "Family Bank H1 2026 results announcement",
+        "url": "https://familybank.co.ke/?p=10994",
+        "approved_references": [
+          {
+            "title": "Family Bank H1 2026 results announcement",
+            "url": "https://familybank.co.ke/?p=10994"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": 22.5,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "H1 return on equity / average equity",
+        "explanation": "Reviewed H1 ROE is 22.5% against the platform’s 15% banking guide. Reporting basis and period must be matched before ranking."
+      },
+      {
+        "characteristic": "Asset quality",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross non-performing loans / gross loans",
+        "explanation": "Shown only where an issuer source supports a value. NPL definitions, coverage and gross-loan denominators need to be matched across banks before ranking."
+      },
+      {
+        "characteristic": "Capital and funding",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Capital adequacy, liquidity and deposit funding",
+        "explanation": "These measures are not yet transcribed on a comparable basis for this first public profile; blank values are not treated as a fail."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for deposit-taking banks."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for deposit-taking banks."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+    "label": "Candidate range — assumptions pending",
+      "method": "justified_ptbv",
+    "valuation_date": "2026-10-07",
+      "currency": "KES",
+    "scenario": {
+      "low": 16.99,
+      "base": 21.4,
+      "high": 25.81
+    },
+    "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. Accounting inputs are source-checked, but the short post-listing price history cannot support a robust beta; beta, ERP, risk-free-rate source and terminal growth remain unapproved. Market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-28",
+      "research_question": "Does Family Bank Limited's H1 2026 operating evidence support a durable banking case once asset quality, funding and valuation limitations are considered?",
+      "current_view": {
+        "label": "Fast H1 expansion; short listed history",
+        "confidence": "medium_low",
+        "conclusion": "Family Bank reported H1 2026 profit after tax of KES 3.7bn, up 62%, with net interest income up 41%, deposits up 20% and total assets up 24%. The rapid growth is a useful starting point, but the bank was newly listed in 2026 and has a short market history. Its ROE basis and peer risk measures need reconciliation before comparison."
+      },
+      "evidence_for": [
+        {
+          "title": "Profitability accelerated",
+          "finding": "The issuer reported H1 profit after tax of KES 3.7bn, 62% above H1 2025.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Family Bank H1 2026 results announcement",
+              "url": "https://familybank.co.ke/?p=10994"
+            }
+          ]
+        },
+        {
+          "title": "Funding and balance sheet expanded",
+          "finding": "Customer deposits rose 20% to KES 180.2bn and total assets rose 24% to KES 238.9bn.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Family Bank H1 2026 results announcement",
+              "url": "https://familybank.co.ke/?p=10994"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Credit and capital detail is incomplete here",
+          "finding": "This first public profile does not yet show a matched NPL, coverage, capital or liquidity series.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Family Bank H1 2026 results announcement",
+              "url": "https://familybank.co.ke/?p=10994"
+            }
+          ]
+        },
+        {
+          "title": "Short market history",
+          "finding": "The issuer describes its NSE listing as recent; trading-history-dependent valuation inputs remain provisional.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Family Bank H1 2026 results announcement",
+              "url": "https://familybank.co.ke/?p=10994"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Reconcile the reviewed ROE calculation to the issuer statement and peer definitions.",
+        "Add source-matched asset-quality, capital and liquidity metrics.",
+        "Build a longer dividend and corporate-action record before assessing total return."
+      ],
+      "invalidation_tests": [
+        "If loan growth is not supported by deposits, capital and stable asset quality, the H1 expansion thesis weakens.",
+        "A material deterioration in provisions or liquidity would require a fresh review."
+      ],
+      "investor_lenses": {
+        "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
+        "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
+    "Value": "The KES 16.99–25.81 P/TBV range is candidate-only; its market assumptions remain unapproved and the short listed history limits beta evidence."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
+        "options": [
+          {
+            "label": "Matched risk measures",
+            "response": "Prioritize source-matched NPL, coverage, capital and liquidity measures before ranking."
+          },
+          {
+            "label": "Earnings persistence",
+            "response": "Prioritize the next period’s income mix and provisioning trend."
+          },
+          {
+            "label": "Valuation clearance",
+            "response": "Keep the valuation pending until beta and common assumptions are approved."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "not_assessed",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 0,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "not_assessed",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
+    },
+    "events": []
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_with_caveats",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "working_output_not_published_pending_approval",
+    "corporate_actions": "not_assessed",
+    "structural_adjustments": "not_assessed",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 figures are unaudited.",
+    "Family Bank’s KES 16.99–25.81 P/TBV range is candidate-only; its short post-listing price history is insufficient for a robust beta estimate.",
+    "Dividend and structural-action history is not assessed as complete.",
+    "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
+    "Market-price history, technical signals and upside are withheld pending publication-rights clearance."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 issuer announcement and financial statements; TBVPS and ROE measures are from the reviewed banking workbook. ROE calculation basis needs public peer reconciliation.",
+    "The reviewed common-assumption valuation outputs remain unapproved and are not presented as fair value.",
+    "Dividend and structural-action history is not assessed as complete; no total-return analysis is enabled.",
+    "Market-price history, technical indicators and upside are withheld pending publication-rights clearance."
+  ]
+}

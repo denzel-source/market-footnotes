@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "CRWN",
+    "company": "Crown Paints Kenya PLC",
+    "sector": "Industrials & Materials",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "issuer_published_unaudited; source verified; derived ratios labelled",
+      "metrics": {
+        "revenue": 8381000000,
+        "profit_after_tax": 486000000,
+        "earnings_per_share": 3.41,
+        "revenue_growth_pct": 13.08,
+        "earnings_growth_pct": 11.21,
+        "earnings_per_share_growth_pct": 11.07,
+        "net_margin_pct": 5.8,
+        "return_on_equity_pct": 24.55,
+        "operating_cash_flow": 681000000,
+        "prior_period_operating_cash_flow": 1153000000,
+        "capital_expenditure": null,
+        "cash_after_capex": null,
+        "cash_conversion_pct": 71.37,
+        "operating_cash_flow_to_net_income_pct": 140.12,
+        "cash_or_investable_funds": 1076000000,
+        "net_debt": null,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "verified_against_issuer_h1_2026_unaudited_results",
+        "approved_references": [
+          {
+            "title": "Crown Paints H1 2026 unaudited results and investor reports",
+            "url": "https://www.nse.co.ke/wp-content/uploads/Crown-Paints-Kenya-Plc-%E2%80%93-Unaudited-Financial-Results-for-the-Six-Months-Ended-30-June-2026.pdf"
+          },
+          {
+            "title": "Crown Paints 2025 Annual Report and Financial Statements",
+            "url": "https://www.crownpaints.co.ke/public/storage/page-uploads/reports/2025-annual-report-and-financial-statements.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 13.08,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "H1 2026 revenue rose 13.1% against H1 2025; this is a six-month comparison, not a full-year growth rate."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 11.21,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "H1 2026 profit after tax rose 11.2% against H1 2025; the result is unaudited and should be checked against the full-year filing."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 24.55,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 audited profit after tax / average FY2024–FY2025 total equity",
+        "explanation": "Derived from audited FY2025 profit and average opening and closing equity. The 24.55% result clears the general return guide; it is used as an audited annual anchor rather than annualizing the H1 2026 result."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 5.8,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Group profit after tax / group revenue",
+        "explanation": "H1 group net margin is below the general 10% review guide; paint manufacturing and distribution economics need sector context."
+      },
+      {
+        "characteristic": "Operating cash flow to net income",
+        "value": 140.12,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "H1 net cash generated from operating activities / profit after tax",
+        "explanation": "H1 operating cash flow covered 140.1% of profit after tax, above the general 90% cash-quality guide. However, operating cash flow fell 40.9% year over year, so the direction of cash generation remains a separate review point."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not calculated in this first-pass profile; a consistent invested-capital definition and full-period data are needed."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not calculated in this first-pass profile; debt and lease treatment need to be reconciled to the full statements."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "reviewed_range_deep_review_complete_assumption_approval_pending",
+      "label": "Reviewed range — assumptions pending",
+      "method": "five_year_fcff_explicit_capex_and_working_capital",
+      "valuation_date": "2026-10-13",
+      "currency": "KES",
+      "scenario": {
+        "low": 36.971546,
+        "base": 41.807624,
+        "high": 54.081029
+      },
+      "limitations": "Reviewed range, not approved fair value. The five-year FCFF uses audited FY2025 operating inputs, explicit capex, normalized operating working capital at 13% of revenue and a lease-adjusted net-debt bridge. FY2025 cash generation included a KES 922m collection of related-party balances, so that cash benefit is not treated as recurring. The base uses 4% growth, 18.78% WACC and 3% terminal growth; the range remains subject to cost-of-capital, growth, working-capital and H2 evidence review. H1 2026 is monitoring evidence and does not drive the range.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-29",
+      "research_question": "Can Crown Paints turn H1 sales and earnings growth into recurring cash flow strong enough to support the reviewed FCFF range?",
+      "current_view": {
+        "label": "Growth improved; cash and valuation inputs need proof",
+        "confidence": "medium",
+        "conclusion": "For the six months to 30 June 2026, revenue rose 13.1% and profit after tax rose 11.2%, while operating cash fell to KES 681m from KES 1.153bn. A deep review now supports a KES 36.97–54.08 FCFF range with a KES 41.81 base, but the model normalizes working capital and excludes the recurring benefit of a KES 922m related-party balance collection in FY2025. The range is useful for testing assumptions, not an approved fair value."
+      },
+      "evidence_for": [
+        {
+          "title": "Sales and earnings increased year over year",
+          "finding": "Issuer-published unaudited H1 revenue was KES 8.381bn versus KES 7.412bn; profit after tax was KES 486m versus KES 437m.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Crown Paints H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Crown-Paints-Kenya-Plc-%E2%80%93-Unaudited-Financial-Results-for-the-Six-Months-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Management attributed growth to higher volumes",
+          "finding": "The company cited stronger customer demand and increased sales volumes in its H1 commentary.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Crown Paints H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Crown-Paints-Kenya-Plc-%E2%80%93-Unaudited-Financial-Results-for-the-Six-Months-Ended-30-June-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Net operating cash flow declined",
+          "finding": "Net cash generated from operating activities was KES 681m, down from KES 1.153bn in H1 2025, despite higher reported profit.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Crown Paints H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Crown-Paints-Kenya-Plc-%E2%80%93-Unaudited-Financial-Results-for-the-Six-Months-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "No interim dividend was recommended",
+          "finding": "The board did not recommend an interim dividend for H1 2026; this does not determine the full-year distribution.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Crown Paints H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Crown-Paints-Kenya-Plc-%E2%80%93-Unaudited-Financial-Results-for-the-Six-Months-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "FY2025 cash included a non-recurring collection",
+          "finding": "FY2025 cash generation benefited from a KES 922m collection of related-party balances. The reviewed FCFF therefore normalizes operating working capital instead of capitalizing the full reported cash benefit.",
+          "claim_type": "model_assessment",
+          "evidence_state": "reviewed_deep_model",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Crown Paints 2025 Annual Report and Financial Statements",
+              "url": "https://www.crownpaints.co.ke/public/storage/page-uploads/reports/2025-annual-report-and-financial-statements.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The reviewed range remains assumption-sensitive",
+          "finding": "The KES 36.97–54.08 FCFF range depends on growth, WACC, terminal growth, working-capital and capex assumptions. A KES 27.91 residual-income result remains a conservative cross-check rather than the primary method.",
+          "claim_type": "model_assessment",
+          "evidence_state": "assumption_approval_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Compare FY2026 audited revenue, profit and cash flow with the H1 trend.",
+        "Check whether the H1 cash-flow decline reverses as working capital moves through the second half.",
+        "Review regional subsidiary performance and cash requirements alongside group growth.",
+        "Test the reviewed FCFF range against actual H2 margins, capex and working-capital conversion before approving its assumptions."
+      ],
+      "invalidation_tests": [
+        "Full-year operating cash flow remains materially below profit without a clear working-capital explanation.",
+        "Full-year revenue or earnings fail to sustain the H1 improvement.",
+        "A peer comparison shows that the apparent growth advantage depends on unmatched periods or different accounting bases."
+      ],
+      "investor_lenses": {
+        "quality": "Revenue and profit improved in H1, while the fall in net operating cash flow and sub-10% net margin remain review points.",
+        "income": "No interim dividend was recommended. The full-year dividend history is not yet verified complete in this profile.",
+        "valuation": "A reviewed KES 36.97–54.08 FCFF range is visible, with a KES 41.81 base and a KES 27.91 residual-income cross-check. Assumptions remain pending and no current-price comparison is shown."
+      },
+      "judgement_prompt": {
+        "question": "Which signal would you want resolved before treating the H1 improvement as durable?",
+        "options": [
+          {
+            "label": "Cash recovery",
+            "response": "Prioritize the full-year cash-flow statement and working-capital movement before extrapolating earnings."
+          },
+          {
+            "label": "Earnings persistence",
+            "response": "Check whether H2 sales volumes and margins sustain the H1 growth."
+          },
+          {
+            "label": "Valuation assumptions",
+            "response": "Test H2 margin, working capital and capex against the reviewed FCFF inputs before treating the range as decision-grade."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "CRWN-fy2025-first-and-final-dividend-2026-08-31",
+        "name": "FY2025 first and final ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-05-25",
+        "book_closure_date": "2026-06-26",
+        "payment_date": "2026-08-31",
+        "effective_date": null,
+        "amount_per_share": 3.0,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Crown Paints FY2025 annual report and financial statements",
+          "url": "https://www.crownpaints.co.ke/public/storage/page-uploads/reports/2025-annual-report-and-financial-statements.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_unaudited",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "available_reviewed_range_assumptions_pending",
+    "corporate_actions": "history_not_verified_complete",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 figures are issuer-published and unaudited; derived growth and cash-conversion figures are labelled.",
+    "Net cash generated from operating activities fell year over year; reconcile working-capital effects in the full-year results.",
+    "The reviewed FCFF range remains assumption-sensitive and is not an approved fair value; no current-price comparison is shown.",
+    "Industrials & Materials comparisons are contextual because business models and reporting periods differ; no sector ranking is implied.",
+    "A verified FY2025 first-and-final ordinary dividend is recorded; full dividend-history coverage and total-return eligibility are not established."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 financials are unaudited; growth and ratio fields are calculations from issuer-reported figures.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "The displayed valuation range is a reviewed scenario with pending assumptions, not an approved fair value or sector ranking."
+  ]
+}

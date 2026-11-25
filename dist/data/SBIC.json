@@ -1,0 +1,239 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-28",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "SBIC",
+    "company": "Stanbic Holdings PLC",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "H1 2026 issuer results and investor presentation; gross loans and ROE are issuer-reported. TBVPS is from the reviewed banking workbook.",
+      "metrics": {
+        "profit_after_tax": 6607374000,
+        "return_on_equity_pct": 16.1,
+        "tangible_book_value_per_share": 174.7407,
+        "total_assets": 602180000000,
+        "gross_loans_and_advances": 308000000000,
+        "profit_before_tax": 9313339000,
+        "net_interest_income": 12310448000
+      },
+      "source": {
+        "title": "Stanbic Holdings PLC H1 2026 results and presentation",
+        "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results.pdf",
+        "approved_references": [
+          {
+            "title": "Stanbic Holdings PLC H1 2026 results",
+            "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results.pdf"
+          },
+          {
+            "title": "Stanbic Holdings PLC H1 2026 results presentation",
+            "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results%20Presentation.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": 16.1,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "H1 return on equity / average equity",
+        "explanation": "Reviewed H1 ROE is 16.1% against the platform’s 15% banking guide. Reporting basis and period must be matched before ranking."
+      },
+      {
+        "characteristic": "Asset quality",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross non-performing loans / gross loans",
+        "explanation": "Shown only where an issuer source supports a value. NPL definitions, coverage and gross-loan denominators need to be matched across banks before ranking."
+      },
+      {
+        "characteristic": "Capital and funding",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Capital adequacy, liquidity and deposit funding",
+        "explanation": "These measures are not yet transcribed on a comparable basis for this first public profile; blank values are not treated as a fail."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for deposit-taking banks."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for deposit-taking banks."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+    "label": "Candidate range — assumptions pending",
+      "method": "justified_ptbv",
+    "valuation_date": "2026-10-07",
+      "currency": "KES",
+    "scenario": {
+      "low": 144.36,
+      "base": 198.02,
+      "high": 261.83
+    },
+    "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. Reported accounting inputs are corrected, but low correlation weakens the internal beta proxy; beta, ERP, risk-free-rate source and terminal growth remain unapproved. Market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-28",
+      "research_question": "Does Stanbic Holdings PLC's H1 2026 operating evidence support a durable banking case once asset quality, funding and valuation limitations are considered?",
+      "current_view": {
+        "label": "Balance-sheet growth; earnings resilience to test",
+        "confidence": "medium_low",
+        "conclusion": "Stanbic’s H1 2026 issuer presentation reports KES 6.6bn profit after tax, KES 308bn gross loans and advances, KES 602.18bn total assets and 16.1% ROE. Earnings were broadly flat year over year; asset quality and funding should be reviewed alongside the growth."
+      },
+      "evidence_for": [
+        {
+          "title": "Profit remained positive",
+          "finding": "The issuer’s H1 results provide a current reporting point for profitability and balance-sheet review.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Stanbic Holdings PLC H1 2026 results presentation",
+              "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results%20Presentation.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Balance-sheet scale is visible",
+          "finding": "The issuer presentation reports KES 308bn in gross loans and advances and KES 602.18bn in total assets.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Stanbic Holdings PLC H1 2026 results presentation",
+              "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results%20Presentation.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Earnings growth is modest",
+          "finding": "The reviewed H1 result shows only a small year-over-year change in profit after tax.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Stanbic Holdings PLC H1 2026 results presentation",
+              "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results%20Presentation.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Beta evidence is weak",
+      "finding": "The KES 144.36–261.83 candidate range is visible, but the banking review flags low correlation for the internal beta proxy and the assumptions remain unapproved.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Stanbic Holdings PLC H1 2026 results presentation",
+              "url": "https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results%20Presentation.pdf"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Track profitability and operating income in the next issuer report.",
+        "Monitor asset quality, capital and funding measures on matched definitions.",
+        "Replace the low-correlation beta proxy before a valuation is considered."
+      ],
+      "invalidation_tests": [
+        "A sustained fall in profitability or deterioration in asset quality would weaken the current view.",
+        "Weak risk-adjusted returns alongside increasing balance-sheet exposure would require reassessment."
+      ],
+      "investor_lenses": {
+        "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
+        "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
+    "Value": "The KES 144.36–261.83 P/TBV range is candidate-only; low correlation weakens beta evidence and assumptions remain unapproved."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
+        "options": [
+          {
+            "label": "Matched risk measures",
+            "response": "Prioritize source-matched NPL, coverage, capital and liquidity measures before ranking."
+          },
+          {
+            "label": "Earnings persistence",
+            "response": "Prioritize the next period’s income mix and provisioning trend."
+          },
+          {
+            "label": "Valuation clearance",
+            "response": "Keep the valuation pending until beta and common assumptions are approved."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "not_assessed",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 0,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "not_assessed",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
+    },
+    "events": []
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_with_caveats",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "working_output_not_published_pending_approval",
+    "corporate_actions": "not_assessed",
+    "structural_adjustments": "not_assessed",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 results are unaudited.",
+    "Dividend and structural-action history has not been assessed.",
+    "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
+    "Market-price history, technical signals and upside are withheld pending publication-rights clearance.",
+    "The KES 144.36–261.83 candidate range uses uncleared common assumptions; no market price or upside is published."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 issuer results and presentation; TBVPS is from the reviewed banking workbook.",
+    "The reviewed common-assumption valuation outputs remain unapproved and are not presented as fair value.",
+    "Dividend and structural-action history is not assessed as complete; no total-return analysis is enabled.",
+    "Market-price history, technical indicators and upside are withheld pending publication-rights clearance."
+  ]
+}

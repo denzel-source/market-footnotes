@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-28",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "SCBK",
+    "company": "Standard Chartered Bank Kenya Limited",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "H1 2026 issuer financial statements; peer-comparable ROE and TBVPS are withheld pending reconciliation to issuer definitions.",
+      "metrics": {
+        "profit_after_tax": 6730000000,
+        "profit_before_tax": 9580000000,
+        "operating_income": 20140000000,
+        "net_interest_income": 12270000000,
+        "earnings_growth_pct": -16.8
+      },
+      "source": {
+        "title": "Standard Chartered Kenya investor relations — H1 2026 results",
+        "url": "https://www.sc.com/ke/investor-relations/",
+        "approved_references": [
+          {
+            "title": "Standard Chartered Kenya investor relations — H1 2026 results",
+            "url": "https://www.sc.com/ke/investor-relations/"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 return on equity / average equity",
+        "explanation": "Peer-comparable ROE is withheld until the reviewed calculation is reconciled to issuer definitions and preference-equity treatment."
+      },
+      {
+        "characteristic": "Asset quality",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross non-performing loans / gross loans",
+        "explanation": "Shown only where an issuer source supports a value. NPL definitions, coverage and gross-loan denominators need to be matched across banks before ranking."
+      },
+      {
+        "characteristic": "Capital and funding",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Capital adequacy, liquidity and deposit funding",
+        "explanation": "These measures are not yet transcribed on a comparable basis for this first public profile; blank values are not treated as a fail."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for deposit-taking banks."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for deposit-taking banks."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+    "label": "Candidate range — assumptions pending",
+      "method": "justified_ptbv",
+    "valuation_date": "2026-10-07",
+      "currency": "KES",
+    "scenario": {
+      "low": 166.18,
+      "base": 203.52,
+      "high": 240.67
+    },
+    "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. Reported accounting inputs are corrected, but peer-comparable ROE and TBVPS definitions still need issuer reconciliation; beta, ERP, risk-free-rate source and terminal growth remain unapproved. Market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-28",
+      "research_question": "Does Standard Chartered Bank Kenya Limited's H1 2026 operating evidence support a durable banking case once asset quality, funding and valuation limitations are considered?",
+      "current_view": {
+        "label": "Strong returns; income pressure to monitor",
+        "confidence": "medium_low",
+        "conclusion": "Standard Chartered Kenya’s H1 2026 statement shows lower profit after tax and operating income year over year. Net interest income pressure merits monitoring. The reviewed ROE calculation and tangible book value per share are withheld until their bases are reconciled to the issuer disclosures."
+      },
+      "evidence_for": [
+        {
+          "title": "Non-interest income can provide a buffer",
+          "finding": "The H1 results include operating-income components beyond net interest income; their sustainability should be assessed from the full issuer statement.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Standard Chartered Kenya investor relations — H1 2026 results",
+              "url": "https://www.sc.com/ke/investor-relations/"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Profit declined",
+          "finding": "H1 profit after tax fell year over year, and net interest income was lower in the issuer results.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Standard Chartered Kenya investor relations — H1 2026 results",
+              "url": "https://www.sc.com/ke/investor-relations/"
+            }
+          ]
+        },
+        {
+          "title": "Peer ratios need reconciliation",
+          "finding": "ROE and tangible book value per share are withheld until definitions are reconciled with issuer disclosures.",
+          "claim_type": "review_note",
+          "evidence_state": "review_required",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Standard Chartered Kenya H1 2026 financial statements",
+              "url": "https://av.sc.com/ke/content/docs/ke-unaudited-financial-statements.pdf"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Separate net interest and non-interest income trends.",
+        "Reconcile reported ROE and preference-equity treatment with peer definitions.",
+        "Keep the provisional beta and valuation limitations visible."
+      ],
+      "invalidation_tests": [
+        "Further earnings decline without an offsetting improvement in margins or credit quality would weaken the current view.",
+        "A materially lower matched ROE would change the profitability interpretation."
+      ],
+      "investor_lenses": {
+        "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
+        "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
+    "Value": "The KES 166.18–240.67 P/TBV range is candidate-only; ROE, TBVPS and market assumptions still need reconciliation and approval."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
+        "options": [
+          {
+            "label": "Matched risk measures",
+            "response": "Prioritize source-matched NPL, coverage, capital and liquidity measures before ranking."
+          },
+          {
+            "label": "Earnings persistence",
+            "response": "Prioritize the next period’s income mix and provisioning trend."
+          },
+          {
+            "label": "Valuation clearance",
+            "response": "Keep the valuation pending until beta and common assumptions are approved."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "not_assessed",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 0,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "not_assessed",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
+    },
+    "events": []
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_with_caveats",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "working_output_not_published_pending_approval",
+    "corporate_actions": "not_assessed",
+    "structural_adjustments": "not_assessed",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 results are unaudited.",
+    "The KES 166.18–240.67 candidate range uses provisional beta and market assumptions; no market price or upside is published.",
+    "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
+    "Market-price history, technical signals and upside are withheld pending publication-rights clearance.",
+    "Peer-comparable ROE and tangible book value per share are withheld pending reconciliation to issuer definitions."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 issuer financial statements; ROE and tangible book value per share are withheld pending definition reconciliation.",
+    "The reviewed common-assumption valuation outputs remain unapproved and are not presented as fair value.",
+    "Dividend and structural-action history is not assessed as complete; no total-return analysis is enabled.",
+    "Market-price history, technical indicators and upside are withheld pending publication-rights clearance."
+  ]
+}

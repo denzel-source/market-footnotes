@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "CGEN",
+    "company": "Car & General (Kenya) PLC",
+    "sector": "Industrials & Materials",
+    "instrument_type": "Equity",
+    "security_master_status": "verified_present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY2025 audited",
+      "period_end": "2025-12-31",
+      "currency": "KES",
+      "verification_status": "FY2025 figures verified against the CMA-hosted audited annual report. The issuer H1 2026 release commentary reports updated headline results, but its statement table is labeled with an earlier period and requires reconciliation; H1 figures are not used in the metrics below.",
+      "metrics": {
+        "revenue": 25338614000,
+        "profit_after_tax": 2447736000,
+        "earnings_per_share": 30.5,
+        "revenue_growth_pct": 20.98,
+        "earnings_growth_pct": 365.3,
+        "gross_margin_pct": 18.4,
+        "net_margin_pct": 9.66,
+        "return_on_equity_pct": 36.15,
+        "operating_cash_flow": 1186341000,
+        "prior_period_operating_cash_flow": null,
+        "capital_expenditure": 788115000,
+        "cash_after_capex": 398226000,
+        "cash_conversion_pct": 206.35,
+        "operating_cash_flow_to_net_income_pct": 48.46,
+        "cash_or_investable_funds": 792629000,
+        "net_debt": 6273508000,
+        "net_debt_to_ebitda": 1.64,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "fy2025_audited_primary_source_verified; h1_2026_issuer_release_table_reconciliation_pending",
+        "approved_references": [
+          {
+            "title": "Car & General (Kenya) PLC 2025 Annual Report and Financial Statements (CMA-hosted audited report)",
+            "url": "https://annualreport.cma.or.ke/media/AUTOMOBILES%20AND%20ACCESSORIES/Car%20and%20General/documents/2025.pdf"
+          },
+          {
+            "title": "Car & General (Kenya) PLC unaudited half-year results for the period ended 30 June 2026 (NSE filing)",
+            "url": "https://www.nse.co.ke/wp-content/uploads/Car-General-Kenya-Plc-%E2%80%93-Unaudited-Half-Year-Financial-Results-for-the-Period-Ended-30-June-2026.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 20.98,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 audited consolidated revenue growth year over year",
+        "explanation": "Audited FY2025 revenue rose 21.0% to KES 25.34bn. This is group growth across distribution, manufacturing, poultry and property-related activities."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 365.3,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "FY2025 audited group profit after tax growth year over year",
+        "explanation": "Profit after tax rose to KES 2.45bn, but KES 1.694bn of share of associate profit was recognized in FY2025 versus KES 220m in FY2024. The jump is not a clean measure of core distribution earnings growth."
+      },
+      {
+        "characteristic": "Gross margin",
+        "value": 18.4,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 audited gross profit / revenue",
+        "explanation": "Gross margin was 18.4%, up from 15.3% in FY2024. Product mix and the contribution of the group’s different businesses should be checked in later periods."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 36.15,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 profit attributable to owners / average FY2024–FY2025 equity attributable to owners",
+        "explanation": "Derived from audited FY2025 owner earnings and average owner equity. The 36.15% reported ROE clears the general return guide, but a large equity-accounted associate contribution boosted earnings; it is not a clean operating-business ROIC measure."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 9.66,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "FY2025 audited group profit after tax / revenue",
+        "explanation": "The 9.7% group net margin sits just below the general 10% review guide and includes material equity-accounted associate earnings."
+      },
+      {
+        "characteristic": "Operating cash flow to net income",
+        "value": 48.46,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "FY2025 audited net cash generated from operating activities / group profit after tax",
+        "explanation": "Net operating cash flow covered 48.5% of profit after tax. Equity-accounted associate profit is a major reason reported profit and operating cash flow do not move together."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized across the distribution, property, poultry and associate businesses in this first-pass profile."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": 1.64,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": "FY2025 reported net debt / reported group EBITDA",
+        "explanation": "The 1.64x ratio uses reported group EBITDA, which includes a large share of associate profit. The notebook’s operating-business SOTP treats associate earnings separately, so this headline leverage ratio is not directly comparable with a pure operating EBITDA denominator."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "reviewed_range_deep_review_complete_assumption_approval_pending",
+      "label": "Candidate range — peer multiples and H1 reconciliation pending",
+      "method": "two_part_sotp_operating_businesses_ev_ebitda_plus_watu_associate_earnings",
+      "valuation_date": "2026-10-13",
+      "currency": "KES",
+      "scenario": {
+        "low": 155.67,
+        "base": 224.43,
+        "high": 293.18
+      },
+      "limitations": "Candidate scenarios use audited FY2025 inputs and separate operating businesses from the Watu associate. The operating cases use 4x–6x EV/EBITDA and Watu uses 6x–10x earnings; these are analyst-selected assumptions, not approved market-comparable conclusions. All reported group net debt is allocated to operating businesses. Reconcile the H1 2026 issuer filing and establish a dated peer set before treating this as decision-grade. This is not an approved fair value or upside conclusion. Market price is withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-27",
+      "research_question": "How much of Car & General’s reported earnings growth comes from its operating businesses, and how much depends on the Watu associate?",
+      "current_view": {
+        "label": "Growth is strong; earnings mix matters",
+        "confidence": "medium",
+        "conclusion": "Audited FY2025 revenue increased 21.0% and profit after tax rose to KES 2.45bn. However, KES 1.694bn of associate profit was recognized, so reported earnings growth substantially reflects the associate contribution rather than only distribution and manufacturing operations. The company’s H1 2026 release commentary reports further growth, but its attached statement table is labeled with an earlier period; those H1 figures remain outside the verified metrics until the issuer reconciles the filing."
+      },
+      "evidence_for": [
+        {
+          "title": "Audited revenue expanded",
+          "finding": "FY2025 audited revenue was KES 25.34bn, up 21.0% from FY2024. Gross profit rose to KES 4.66bn and gross margin improved to 18.4%.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "CMA-hosted Car & General 2025 audited annual report",
+              "url": "https://annualreport.cma.or.ke/media/AUTOMOBILES%20AND%20ACCESSORIES/Car%20and%20General/documents/2025.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Regional demand and product activity strengthened",
+          "finding": "In its H1 2026 commentary, the issuer reported sales growth across Kenya, Uganda and Tanzania, and said average Kenyan motorcycle sales rose to about 12,000 units per month from 7,000 in 2025. These are issuer commentary claims, not included in the audited metrics above.",
+          "claim_type": "source_fact",
+          "evidence_state": "issuer_commentary_period_reconciliation_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Car & General H1 2026 unaudited release",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Car-General-Kenya-Plc-%E2%80%93-Unaudited-Half-Year-Financial-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The business has several operating engines",
+          "finding": "The annual report and interim commentary cover equipment and vehicle distribution, workshop, manufacturing, poultry, property and an equity-accounted financial-services associate. This mix can diversify revenue but makes consolidated profit quality and segment returns harder to interpret.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "CMA-hosted Car & General 2025 audited annual report",
+              "url": "https://annualreport.cma.or.ke/media/AUTOMOBILES%20AND%20ACCESSORIES/Car%20and%20General/documents/2025.pdf"
+            },
+            {
+              "kind": "url",
+              "title": "Car & General H1 2026 unaudited release",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Car-General-Kenya-Plc-%E2%80%93-Unaudited-Half-Year-Financial-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Associate earnings drove much of the FY2025 profit jump",
+          "finding": "The audited report records KES 1.694bn share of profit in associates in FY2025 versus KES 219.8m in FY2024. That contribution is material compared with KES 2.448bn total group profit after tax.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "CMA-hosted Car & General 2025 audited annual report",
+              "url": "https://annualreport.cma.or.ke/media/AUTOMOBILES%20AND%20ACCESSORIES/Car%20and%20General/documents/2025.pdf"
+            }
+          ]
+        },
+        {
+          "title": "H1 2026 statement period needs correction",
+          "finding": "The NSE-hosted H1 2026 release has commentary stating H1 2026 results, but its attached statement table is headed as a six-month period ended 30 June 2024 and shows older figures. The 2026 commentary headlines are therefore not used as verified H1 metrics in this page.",
+          "claim_type": "source_fact",
+          "evidence_state": "primary_filing_internally_inconsistent",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Car & General H1 2026 unaudited release",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Car-General-Kenya-Plc-%E2%80%93-Unaudited-Half-Year-Financial-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Candidate valuation depends on unapproved multiples",
+          "finding": "The candidate SOTP separates operating earnings from Watu-related earnings, but its EV/EBITDA and P/E assumptions are analyst-selected; the group net debt allocation and a dated peer set also need review.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "assumptions_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+          "title": "Cash conversion and returns need more work",
+          "finding": "FY2025 profit after tax exceeded net operating cash flow. Reported owner ROE is 36.15%, but standardized operating-business ROIC is not published, and the 1.64x net debt/EBITDA ratio includes associate earnings in its EBITDA denominator.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "review_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Obtain a corrected H1 2026 statement or written issuer clarification before updating interim ratios.",
+        "Separate recurring operating-business earnings from Watu and other associate contributions.",
+        "Track operating cash flow, capex and working capital against revenue and profit growth.",
+        "Review operating-business net debt allocation and the effect of associates on EBITDA and coverage ratios.",
+        "Review the candidate operating EV/EBITDA and Watu earnings multiples against a dated, comparable peer set.",
+        "Check whether the increase in Kenyan motorcycle sales persists into H2 and supports cash generation."
+      ],
+      "invalidation_tests": [
+        "Associate profit falls materially while operating-business margins and cash conversion do not improve.",
+        "Reported revenue growth fails to translate into operating cash after working-capital and capex needs.",
+        "The H1 issuer statement is not corrected or reconciled, leaving the most recent earnings trajectory unverifiable."
+      ],
+      "investor_lenses": {
+        "quality": "FY2025 revenue and gross margin improved, while reported profit growth depended heavily on associate earnings and operating cash lagged profit.",
+        "income": "The issuer announced a KES 1.00 interim dividend payable around 10 September 2026, but payment and complete dividend-history coverage are not independently verified here.",
+        "valuation": "A KES 155.67–293.18 candidate SOTP range is shown with analyst-selected multiples and peer review pending; it is not approved fair value."
+      },
+      "judgement_prompt": {
+        "question": "Which evidence would most change your view of the quality of Car & General’s earnings?",
+        "options": [
+          {
+            "label": "Watu contribution",
+            "response": "Separate Watu associate earnings from operating-business revenue, EBITDA, cash flow and valuation."
+          },
+          {
+            "label": "Cash conversion",
+            "response": "Trace operating cash, working capital and capex against the reported profit increase."
+          },
+          {
+            "label": "H1 statement",
+            "response": "Wait for the issuer to reconcile the H1 2026 commentary with the statement table before updating the latest-period view."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 2,
+    "verified_cash_event_count": 2,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "CGEN-fy2025-final-dividend-2026-06-30",
+        "name": "FY2025 final ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-04-30",
+        "book_closure_date": "2026-06-24",
+        "payment_date": "2026-06-30",
+        "effective_date": null,
+        "amount_per_share": 3.12,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "NSE Daily Price List, 7 May 2026",
+          "url": "https://www.nse.co.ke/wp-content/uploads/07-MAY-26.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "CGEN-h1-2026-interim-dividend-2026-09-10",
+        "name": "H1 2026 interim ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2026-08-13",
+        "book_closure_date": "2026-09-03",
+        "payment_date": "2026-09-10",
+        "effective_date": null,
+        "amount_per_share": 1.0,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Car & General Kenya H1 2026 unaudited results",
+          "url": "https://www.nse.co.ke/wp-content/uploads/Car-General-Kenya-Plc-%E2%80%93-Unaudited-Half-Year-Financial-Results-for-the-Period-Ended-30-June-2026.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_fy2025_audited; h1_2026_reconciliation_pending",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "candidate_range_assumptions_pending_peer_review",
+    "corporate_actions": "event_records_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "The FY2025 audited report is the quantitative base; the latest H1 2026 filing has an internal statement-period mismatch and its headline results are not incorporated as verified interim metrics.",
+    "FY2025 profit included KES 1.694bn share of profit in associates; reported earnings growth should not be read as operating-business growth alone.",
+    "The KES 155.67–293.18 candidate SOTP range is not approved; its operating and Watu multiples and debt allocation require dated peer review.",
+    "FY2025 owner ROE is derived at 36.15%; operating-business ROIC, cash coverage and the leverage denominator still need associate-aware interpretation.",
+    "No Industrials & Materials ranking is published; business models and reporting periods are not fully matched.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "FY2025 final and H1 2026 interim ordinary dividends are verified event-level records; complete dividend-history coverage and total-return eligibility are not established."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "FY2025 values are from issuer audited statements hosted by the Capital Markets Authority.",
+    "The 2026 interim announcement contains a mismatch between its commentary and printed financial-statement period; the H1 headlines are not treated as verified metrics.",
+    "The candidate range is an analyst scenario, not an approved fair value; no current price or upside is shown.",
+    "Market-price history, current prices and technical indicators are withheld pending publication-rights clearance.",
+    "Complete dividend-event coverage and total-return eligibility are not established."
+  ]
+}

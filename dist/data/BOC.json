@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "BOC",
+    "company": "BOC Kenya PLC",
+    "sector": "Industrials & Materials",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "H1 2026 headline figures cross-checked across accessible reports; primary statement file still pending",
+      "metrics": {
+        "revenue": 600010000,
+        "profit_after_tax": 100380000,
+        "earnings_per_share": 5.14,
+        "revenue_growth_pct": -17.23,
+        "earnings_growth_pct": -39.8,
+        "return_on_equity_pct": 15.16,
+        "gross_margin_pct": 55.09,
+        "prior_period_gross_margin_pct": 54.12,
+        "operating_cash_flow": 236320000,
+        "prior_period_operating_cash_flow": 168500000,
+        "capital_expenditure": null,
+        "cash_after_capex": null,
+        "cash_conversion_pct": 42.47,
+        "operating_cash_flow_to_net_income_pct": 235.42,
+        "cash_or_investable_funds": 1290000000,
+        "net_debt": null,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "fy2025_audited_primary_source_verified; h1_2026_headlines_cross_checked_in_accessible_reports; h1_primary_pdf_access_pending",
+        "approved_references": [
+          {
+            "title": "BOC Kenya FY2025 audited group results (Nairobi Securities Exchange PDF)",
+            "url": "https://www.nse.co.ke/wp-content/uploads/BOC-Kenya-Plc-Audited-Group-Results-for-the-Year-Ended-31-Dec-2025.pdf"
+          },
+          {
+            "title": "Accessible report reproducing BOC Kenya H1 2026 headline figures (primary statement still pending)",
+            "url": "https://business.co.ke/boc-kenya-h1-2026-profit-falls-39-8-to-ksh-100-4-million/"
+          },
+          {
+            "title": "BOC Kenya investor relations and annual reports",
+            "url": "https://www.boc.co.ke/our-business/investor-relations"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": -17.23,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "H1 2026 revenue fell 17.2% year over year. Management attributed the decline mainly to customer engineering projects in the prior-year period that did not recur."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": -39.8,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "H1 2026 profit after tax fell 39.8%. This is a six-month, unaudited comparison after an unusually strong project-led 2025 first half."
+      },
+      {
+        "characteristic": "Gross margin",
+        "value": 55.09,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "H1 gross profit / H1 revenue",
+        "explanation": "Gross margin increased from 54.1% to 55.1% despite lower revenue. The improved margin did not prevent a fall in total gross profit."
+      },
+      {
+        "characteristic": "Operating cash flow to net income",
+        "value": 235.42,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "H1 net cash from operating activities / profit after tax",
+        "explanation": "H1 operating cash flow was 235.4% of profit after tax and rose 40.3% to KES 236.3m while profit fell. This is a six-month cash-quality ratio, not a full-year free-cash-flow measure, and it excludes capex."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 15.16,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "FY2025 profit after tax / average FY2024–FY2025 total equity",
+        "explanation": "Derived from the audited FY2025 annual report using average opening and closing equity. The 15.16% result clears the general 15% return guide narrowly, but it is an equity return rather than standardized ROIC and should not be extrapolated from the weaker H1 2026 earnings period."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not calculated; operating, project and investment-capital definitions need to be aligned to the full statements."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not calculated; debt, lease treatment and cash netting need to be reconciled to the full statements."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending_operating_cash_requirement_and_forecast_review",
+      "label": "Candidate range — operating assumptions pending",
+      "method": "residual_income_from_audited_fy2025_equity",
+      "valuation_date": "2026-10-07",
+      "currency": "KES",
+      "scenario": {
+        "low": 64.67593,
+        "base": 80.041791,
+        "high": 101.976643
+      },
+      "limitations": "Candidate scenario only; not an approved fair value. The residual-income model uses audited FY2025 equity and is cross-checked against a KES 83.88 constant-growth dividend result, a difference of about 4.8% from the KES 80.04 base. Normalized ROE, cost of equity, growth, operating-cash requirements and the H1 2026 primary statement still require review. No current-price comparison is shown.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-29",
+      "research_question": "Can BOC replace lumpy project revenue with recurring medical and industrial gas demand while protecting cash generation?",
+      "current_view": {
+        "label": "Cash held up; earnings quality is under test",
+        "confidence": "medium",
+        "conclusion": "For H1 2026, revenue and profit fell after customer engineering projects in the prior-year comparison did not recur. Operating cash flow rose 40.3% and gross margin edged higher, but higher overheads and lower sales leave the shift toward steadier core-gas demand unproven. A KES 64.68–101.98 candidate range is now visible because its residual-income base and dividend cross-check are close, but the H1 primary statement and operating assumptions remain open."
+      },
+      "evidence_for": [
+        {
+          "title": "Operating cash increased despite lower reported profit",
+          "finding": "Net cash from operating activities rose to KES 236.3m from KES 168.5m in H1 2025.",
+          "claim_type": "source_fact",
+          "evidence_state": "secondary_reports_cross_checked_primary_statement_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Accessible BOC Kenya H1 2026 results report",
+              "url": "https://business.co.ke/boc-kenya-h1-2026-profit-falls-39-8-to-ksh-100-4-million/"
+            }
+          ]
+        },
+        {
+          "title": "Gross margin improved slightly",
+          "finding": "H1 gross margin was reported at 55.1%, compared with 54.1% in H1 2025.",
+          "claim_type": "source_fact",
+          "evidence_state": "secondary_reports_cross_checked_primary_statement_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Accessible BOC Kenya H1 2026 results report",
+              "url": "https://business.co.ke/boc-kenya-h1-2026-profit-falls-39-8-to-ksh-100-4-million/"
+            }
+          ]
+        },
+        {
+          "title": "FY2025 audited results showed strong demand and cash generation",
+          "finding": "FY2025 revenue was KES 1.427bn, profit after tax KES 314.0m and net operating cash flow KES 491.1m. The issuer cited customer engineering projects and increased demand for medical and industrial gases.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "BOC Kenya FY2025 audited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/BOC-Kenya-Plc-Audited-Group-Results-for-the-Year-Ended-31-Dec-2025.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Project revenue did not repeat",
+          "finding": "H1 revenue declined 17.2% to KES 600.0m; the issuer attributed the drop mainly to one-off engineering projects in the prior-year period.",
+          "claim_type": "source_fact",
+          "evidence_state": "secondary_reports_cross_checked_primary_statement_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Accessible BOC Kenya H1 2026 results report",
+              "url": "https://business.co.ke/boc-kenya-h1-2026-profit-falls-39-8-to-ksh-100-4-million/"
+            }
+          ]
+        },
+        {
+          "title": "Profit fell while overheads increased",
+          "finding": "H1 profit after tax fell 39.8% to KES 100.4m; distribution, selling and administrative expenses rose 17.3% as fuel, energy and inflation costs increased.",
+          "claim_type": "source_fact",
+          "evidence_state": "secondary_reports_cross_checked_primary_statement_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Accessible BOC Kenya H1 2026 results report",
+              "url": "https://business.co.ke/boc-kenya-h1-2026-profit-falls-39-8-to-ksh-100-4-million/"
+            }
+          ]
+        },
+        {
+          "title": "Sector comparison remains contextual, not a direct peer ranking",
+          "finding": "Crown Paints and BOC now have H1 periods ending 30 June 2026, but paint manufacturing and gas supply plus project engineering have different economics. A comparison needs matched definitions and explicit business-model limits.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "identity.sector"
+            }
+          ]
+        },
+        {
+          "title": "Valuation inputs remain provisional",
+          "finding": "The KES 80.04 residual-income base is close to the KES 83.88 dividend cross-check, but normalized ROE, cost of equity, growth and operating-cash requirements have not been approved.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Verify the original H1 2026 filing directly and reconcile the headline values to the statements.",
+        "Track H2 sales excluding customer engineering projects, especially medical, manufacturing, agriculture and fabrication gas demand.",
+        "Check whether overhead growth moderates and operating cash remains stronger than earnings.",
+        "Complete standardized ROIC, net-debt-to-EBITDA and capex measures from the full statements.",
+        "Approve normalized ROE, cost of equity, growth and operating-cash requirements before treating the candidate range as decision-grade."
+      ],
+      "invalidation_tests": [
+        "Core gas revenue fails to recover after engineering projects roll off.",
+        "Higher fuel, energy and distribution costs erode the gross-margin improvement.",
+        "Operating cash growth reverses or requires material working-capital support."
+      ],
+      "investor_lenses": {
+        "quality": "Gross margin and operating cash improved, while revenue, earnings and overhead trends remain mixed.",
+        "income": "H1 2026 interim dividend events are not included in the public return history until the full corporate-action record is verified.",
+        "valuation": "A KES 64.68–101.98 candidate range is visible, with a KES 80.04 residual-income base and KES 83.88 dividend cross-check. Assumptions remain pending and no current-price comparison is shown."
+      },
+      "judgement_prompt": {
+        "question": "Which signal would you prioritize before treating the 2026 downturn as temporary?",
+        "options": [
+          {
+            "label": "Core-gas demand",
+            "response": "Look for revenue growth outside one-off engineering projects before calling the business mix more resilient."
+          },
+          {
+            "label": "Cash quality",
+            "response": "Check the complete cash-flow statement and working-capital movements against reported profit."
+          },
+          {
+            "label": "Cost recovery",
+            "response": "Track whether the gross-margin gain can offset higher distribution, fuel and energy costs."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "BOC-fy2025-final-dividend-2026-07-21",
+        "name": "FY2025 final ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-04-15",
+        "book_closure_date": "2026-05-31",
+        "payment_date": "2026-07-21",
+        "effective_date": null,
+        "amount_per_share": 10.35,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "BOC audited FY2025 results",
+          "url": "https://www.nse.co.ke/wp-content/uploads/BOC-Kenya-Plc-Audited-Group-Results-for-the-Year-Ended-31-Dec-2025.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_unaudited_with_source_file_check_pending",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "available_candidate_only",
+    "corporate_actions": "history_not_verified_complete",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 figures are unaudited and sourced from the NSE issuer announcement; direct access to the results PDF remains pending.",
+    "H1 revenue fell 17.2% and profit after tax fell 39.8%; the prior-year period included customer engineering projects that did not recur.",
+    "Operating cash flow rose 40.3%, but this six-month comparison is not a full-year cash-conversion measure and excludes capital expenditure.",
+    "A candidate valuation range is visible, but operating assumptions and the H1 primary statement remain under review; complete corporate-action history is not established.",
+    "Industrials & Materials has multiple profiles, but no ranking is implied; business models differ and comparison metrics still need review.",
+    "A verified FY2025 ordinary dividend is recorded; full dividend-history coverage and total-return eligibility are not established."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 figures are unaudited; growth and ratios are calculations from reported headline figures. Direct source-PDF verification is pending.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "The displayed valuation range is candidate-only; no approved fair value, complete total-return history or sector ranking is published."
+  ]
+}

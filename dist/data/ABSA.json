@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-27",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "ABSA",
+    "company": "Absa Bank Kenya PLC",
+    "sector": "Banking",
+    "instrument_type": "Equity",
+    "security_master_status": "present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "banking",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "Issuer-published unaudited group results; headline financial and operating figures verified from the NSE-hosted issuer filing. The profile uses the issuer’s rounded H1 summary figures and does not reconstruct unverified ratios.",
+      "metrics": {
+        "revenue": 29300000000,
+        "profit_after_tax": 10500000000,
+        "profit_attributable": null,
+        "earnings_per_share": null,
+        "revenue_growth_pct": null,
+        "earnings_growth_pct": null,
+        "return_on_equity_pct": 21.7,
+        "common_equity": null,
+        "book_value_per_share": null,
+        "tangible_book_value_per_share": null,
+        "gross_npl_ratio_pct": null,
+        "customer_loans": 329900000000,
+        "customer_loan_growth_pct": 8.0,
+        "customer_deposits": 380700000000,
+        "customer_deposit_growth_pct": 5.0,
+        "total_assets": 558100000000,
+        "interest_expense": 6200000000,
+        "interest_expense_growth_pct": -18.0,
+        "operating_expenses": 12100000000,
+        "operating_expense_growth_pct": 6.0,
+        "impairment_charges": 3100000000,
+        "impairment_charges_growth_pct": -4.0,
+        "capital_adequacy_ratio_pct": null,
+        "liquidity_ratio_pct": null
+      },
+      "source": {
+        "title": "Absa Bank Kenya PLC unaudited group results for the period ended 30 June 2026",
+        "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf",
+        "document_date": "2026-08-18"
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Return on capital",
+        "value": 21.7,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Issuer-reported H1 2026 return on equity",
+        "explanation": "The issuer reports 21.7% ROE for H1 2026, above the platform’s 15% banking review guide. It is a half-year measure and is not ranked against full-year bank ratios."
+      },
+      {
+        "characteristic": "Revenue resilience",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "H1 2026 revenue trend and net interest income",
+        "explanation": "The issuer says revenue was slightly lower year over year as asset yields compressed. The profile does not derive a growth percentage from the rounded commentary."
+      },
+      {
+        "characteristic": "Asset quality",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Gross non-performing loans / gross loans",
+        "explanation": "The issuer reports impairment charges down 4% to KES 3.1bn and says coverage ratios remain adequate. A matched gross NPL ratio is not published in this first-pass profile."
+      },
+      {
+        "characteristic": "Capital and funding",
+        "value": null,
+        "unit": "",
+        "state": "review",
+        "sector_equivalent": "Capital adequacy, liquidity and deposit funding",
+        "explanation": "Loans grew 8% and deposits 5% in H1. Capital adequacy and liquidity ratios still need a source-matched transcription before assessment."
+      },
+      {
+        "characteristic": "Cash conversion",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Asset quality and funding resilience",
+        "explanation": "Industrial cash-conversion ratios are not decision-useful for a deposit-taking bank."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "",
+        "state": "not_applicable",
+        "sector_equivalent": "Capital adequacy, liquidity and funding",
+        "explanation": "Corporate net-debt leverage is not comparable for a deposit-taking bank."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+    "label": "Candidate range — assumptions pending",
+      "method": "justified_ptbv",
+    "valuation_date": "2026-10-07",
+      "currency": "KES",
+    "scenario": {
+      "low": 28.38,
+      "base": 34.69,
+      "high": 40.93
+    },
+    "limitations": "Candidate justified P/TBV range from the reviewed banking valuation snapshot. Reported accounting inputs are corrected, but normalized ROE, cost of equity, beta, ERP, risk-free-rate duration and terminal growth remain unapproved. This is not approved fair value; market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-27",
+      "research_question": "Can Absa sustain strong returns as falling asset yields pressure revenue, while maintaining asset quality and funding strength?",
+      "current_view": {
+        "label": "Profitability holds; yield pressure remains",
+        "confidence": "medium",
+        "conclusion": "For H1 2026, Absa reported KES 10.5bn profit after tax and 21.7% ROE. The issuer says revenue was slightly lower as asset yields compressed, while interest expense fell 18% through funding-cost management. Loans grew 8%, deposits 5%, operating expenses 6%, and impairment charges declined 4%. This supports a resilient half-year, but matched asset-quality and capital ratios, exact revenue trends and the valuation inputs still need review."
+      },
+      "evidence_for": [
+        {
+          "title": "Strong reported H1 profitability",
+          "finding": "The issuer reported KES 10.5bn profit after tax and 21.7% ROE for the six months ended 30 June 2026.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Absa Bank Kenya PLC H1 2026 unaudited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Customer lending and deposits expanded",
+          "finding": "Customer loans and advances grew 8% to KES 329.9bn; customer deposits grew 5% to KES 380.7bn.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Absa Bank Kenya PLC H1 2026 unaudited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Funding costs and impairment charges eased",
+          "finding": "The issuer reported interest expense down 18% to KES 6.2bn and impairment charges down 4% to KES 3.1bn.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Absa Bank Kenya PLC H1 2026 unaudited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Revenue faced yield pressure",
+          "finding": "The issuer said revenue closed at KES 29.3bn, slightly lower than a year earlier, as asset yields compressed across the industry.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Absa Bank Kenya PLC H1 2026 unaudited group results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Asset-quality and capital comparisons are incomplete",
+          "finding": "The current profile does not publish a matched gross NPL ratio, capital-adequacy ratio or liquidity ratio. Lower impairment charges alone do not establish a sustained improvement in portfolio quality.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics"
+            }
+          ]
+        },
+        {
+          "title": "Valuation is not decision-grade",
+        "finding": "A KES 28.38–40.93 justified P/TBV candidate range is visible, with a KES 34.69 base. Normalized-return and market assumptions remain pending.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+          "title": "Dividend history is event-level only",
+          "finding": "The issuer announced a KES 0.50 interim dividend, scheduled for payment around 15 October 2026; payment confirmation and complete event history are not verified in this profile.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Reconcile revenue and net interest income to the detailed H1 statements and compare with H1 2025 on a consistent group basis.",
+        "Track loan growth against deposit growth, funding mix and cost of funds.",
+        "Review the gross NPL ratio, coverage, write-offs and credit migration in the next filing.",
+        "Transcribe capital adequacy and liquidity ratios from the issuer disclosure before making a resilience assessment.",
+        "Complete source and assumption review for the justified P/TBV valuation before publishing a candidate range.",
+        "Verify payment of the H1 interim dividend and build a complete ordinary-dividend window."
+      ],
+      "invalidation_tests": [
+        "Revenue and net interest income continue weakening despite lower funding costs and loan growth.",
+        "Impairment charges rise again or asset-quality ratios deteriorate as the loan book expands.",
+        "Capital or liquidity buffers weaken materially while distributions and lending increase."
+      ],
+      "investor_lenses": {
+        "quality": "H1 ROE was strong and impairments eased, but revenue was slightly lower and matched asset-quality evidence is still needed.",
+        "income": "A KES 0.50 interim dividend was announced; payment confirmation and complete dividend history are not established here.",
+    "valuation": "A KES 28.38–40.93 justified P/TBV candidate range is visible; the KES 34.69 base and its assumptions remain unapproved."
+      },
+      "judgement_prompt": {
+        "question": "What evidence would best distinguish resilient banking performance from temporary funding-cost relief?",
+        "options": [
+          {
+            "label": "Revenue and margins",
+            "response": "Compare net interest income, asset yields and funding costs over matched periods."
+          },
+          {
+            "label": "Asset quality",
+            "response": "Review gross NPLs, coverage and impairment trends alongside loan growth."
+          },
+          {
+            "label": "Capital and liquidity",
+            "response": "Confirm capital adequacy and liquidity buffers before judging how safely the bank can keep expanding."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 0,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "ABSA-h1-2026-interim-dividend-2026-10-15",
+        "name": "H1 2026 interim dividend announced",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2026-08-18",
+        "book_closure_date": "2026-09-18",
+        "payment_date": "2026-10-15",
+        "effective_date": null,
+        "amount_per_share": 0.5,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": false,
+        "return_treatment": "Issuer announced payment date; payment occurrence not independently confirmed in this profile.",
+        "source": {
+          "title": "Absa Bank Kenya PLC H1 2026 unaudited group results",
+          "url": "https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf"
+        },
+        "verification_status": "issuer_announced_payment_not_independently_confirmed"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_unaudited_primary_source_verified",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "candidate_pending",
+    "corporate_actions": "event_records_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 financial results are unaudited; issuer-reported rounded figures are used where shown.",
+    "Revenue was slightly lower year over year as asset yields compressed; the profile does not infer an exact revenue growth rate from rounded commentary.",
+    "Matched gross NPL, capital-adequacy and liquidity ratios are not yet published in this first-pass profile.",
+    "The KES 28.38–40.93 justified P/TBV range is candidate-only; normalized ROE and market assumptions remain unapproved.",
+    "The interim dividend payment is issuer-announced but not independently confirmed; complete dividend history is not verified.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 results are unaudited and sourced from the NSE-hosted issuer group-results release.",
+    "Rounded narrative figures are shown without inferring exact growth or risk ratios.",
+    "No valuation range or current market price is published; the candidate P/TBV method requires review.",
+    "Market-price history, current prices and technical indicators are withheld pending publication-rights clearance.",
+    "Dividend-event coverage is incomplete and total-return analysis is not enabled."
+  ]
+}

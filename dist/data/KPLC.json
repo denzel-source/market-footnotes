@@ -1,0 +1,330 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "KPLC",
+    "company": "The Kenya Power and Lighting Company PLC",
+    "sector": "Energy & Utilities",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "source_verified",
+      "metrics": {
+        "revenue": 238240000000,
+        "profit_after_tax": 24989000000,
+        "earnings_per_share": 12.81,
+        "fy_total_dividend_per_share": 1.5,
+        "return_on_equity_pct": 20.7261,
+        "net_margin_pct": 10.489,
+        "operating_cash_flow": 38220000000,
+        "capital_expenditure": 28000000000,
+        "cash_after_capex": 10220000000,
+        "net_debt": 72860000000,
+        "net_debt_to_operating_cash_flow_proxy": 1.9079,
+        "earnings_growth_pct": 2.13,
+        "revenue_growth_pct": 8.6465,
+        "operating_cash_flow_to_net_income_pct": 152.9473
+      },
+      "source": {
+        "status": "source_verified",
+        "approved_references": [
+          {
+            "title": "Kenya Power FY2026 results release",
+            "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+          },
+          {
+            "title": "Kenya Power investor relations and annual reports",
+            "url": "https://kplc.co.ke/investor-relations"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 8.6465,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "FY2026 electricity revenue increased by KES 18.96bn from approximately KES 219.28bn to KES 238.24bn, an 8.65% increase above the general 7% guide."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 2.13,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "FY2026 issuer-reported PAT growth, below the platform’s general 9% review threshold."
+      },
+      {
+        "characteristic": "Return on capital",
+        "value": 20.7261,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Return on equity",
+        "explanation": "FY2026 ROE is used as a sector-visible return measure; this is not industrial ROIC."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 10.489,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Net margin",
+        "explanation": "Profit after tax divided by revenue; marginally above the general 10% review threshold."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 152.9473,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Operating cash flow / profit after tax",
+        "explanation": "FY2026 operating cash flow was 152.95% of profit after tax, clearing the 90% cash-coverage guide. Investment expenditure and receivables still absorb substantial cash."
+      },
+      {
+        "characteristic": "Leverage",
+        "value": 1.9079,
+        "unit": "x",
+        "state": "pass",
+        "sector_equivalent": "Net debt / operating cash flow proxy",
+        "explanation": "Medium-confidence operating-cash-flow proxy, not net debt / EBITDA."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending",
+      "label": "Candidate only — tariff and receivables review pending",
+      "method": "two-stage cash-flow proxy / cross-check",
+      "valuation_date": "2026-10-14",
+      "currency": "KES",
+      "scenario": {
+        "low": 26.8775,
+        "base": 42.0624,
+        "high": 55.1592
+      },
+      "limitations": "The range is provisional, not approved fair value. Tariff recovery, receivables ageing and capex funding remain evidence gates; the residual-income cross-check is materially above the guarded cash-flow base.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-30",
+      "research_question": "Can Kenya Power convert its higher reported ROE and distribution role into durable cash generation despite tariff and receivables uncertainty?",
+      "current_view": {
+        "label": "Higher ROE; cash and tariff proof still needed",
+        "conclusion": "Kenya Power reported higher FY2026 ROE and a KES 1.50 total dividend, but its net margin and cash remaining after investment expenditure are below KenGen’s on the reviewed figures. Tariff recovery, receivables and capex funding are material open questions, so the dividend and valuation evidence do not settle the broader judgment.",
+        "confidence": "medium_low"
+      },
+      "evidence_for": [
+        {
+          "title": "Higher reported return on equity",
+          "finding": "FY2026 return on equity was approximately 20.73%, compared with KenGen’s approximately 3.60%, using average FY2025/FY2026 equity for each company.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            }
+          ]
+        },
+        {
+          "title": "Operating cash covers the reported debt proxy",
+          "finding": "Net debt of KES 72.86bn divided by operating cash flow of KES 38.22bn gives a 1.91x proxy, below the 3x review threshold.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            }
+          ]
+        },
+        {
+          "title": "Dividend recommendation is explicit",
+          "finding": "Kenya Power recommended KES 1.20 final per ordinary share, bringing FY2025/26 total distribution to KES 1.50 per share.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Lower net margin",
+          "finding": "FY2026 net margin was approximately 10.49%, versus KenGen’s approximately 17.34%; distribution economics differ from generation economics.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            }
+          ]
+        },
+        {
+          "title": "Cash is absorbed by investment and working capital",
+          "finding": "KES 38.22bn operating cash flow less KES 28.00bn investment expenditure leaves about KES 10.22bn before financing flows; tariff recovery and receivables ageing remain unresolved.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            }
+          ]
+        },
+        {
+          "title": "Candidate valuation remains gated",
+          "finding": "The provisional KES 26.88–55.16 range still requires audited receivables ageing, tariff-recovery and capex-funding evidence; the residual-income cross-check is materially higher than the guarded base.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Kenya Power FY2026 results release",
+              "url": "https://newsroom.kplc.co.ke/articles/kenya-power-posts-kshs2499-billion-profit-after-tax-on-the-back-of-higher-electricity-revenue-and-reduction-in-finance-costs"
+            },
+            {
+              "kind": "url",
+              "title": "Kenya Power investor relations and annual reports",
+              "url": "https://kplc.co.ke/investor-relations"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Review receivables ageing and cash collection against reported revenue.",
+        "Track tariff pass-through and recovery of fuel and power-purchase costs.",
+        "Compare capex funding with operating cash flow and debt as network investment proceeds."
+      ],
+      "invalidation_tests": [
+        "Receivable growth or delayed tariff recovery that continues to consume operating cash.",
+        "A material reduction in the total ordinary dividend without a transparent cash-funding explanation.",
+        "An approved valuation that falls below the guarded range after tariff, receivables and capex evidence is incorporated."
+      ],
+      "investor_lenses": {
+        "quality": "ROE, revenue growth and operating-cash coverage are constructive. Net margin and cash after investment spending remain below KenGen’s, while tariff and collection evidence remains important.",
+        "income": "The KES 1.20 final recommendation and KES 1.50 FY total are verified. Dividend-history coverage is incomplete.",
+        "valuation": "KES 26.88–55.16 is a provisional scenario range. Receivables, tariff recovery and capex funding still block approval."
+      },
+      "judgement_prompt": {
+        "question": "What would you need before treating the higher ROE as a durable strength?",
+        "options": [
+          {
+            "label": "Cash collection",
+            "response": "Receivables ageing and subsequent collections would test whether reported earnings are turning into cash."
+          },
+          {
+            "label": "Tariff recovery",
+            "response": "Evidence that tariffs recover power-purchase and fuel costs would clarify the resilience of operating margins."
+          },
+          {
+            "label": "Investment funding",
+            "response": "Capex funding and debt trends would show whether the network investment plan can proceed without stressing cash."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 2,
+    "verified_cash_event_count": 2,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "KPLC-fy2025-26-interim-dividend-2026-03-27",
+        "name": "FY2025/26 interim ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2026-02-02",
+        "book_closure_date": "2026-02-23",
+        "payment_date": "2026-03-27",
+        "effective_date": null,
+        "amount_per_share": 0.3,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Verified ordinary cash dividend",
+        "source": {
+          "title": "Kenya Power half-year results for period ended 31 December 2025",
+          "url": "https://www.kplc.co.ke/storage/01KHJP92EVHC80TDV13MAYBAJP.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "KPLC-fy2026-final-dividend-2026-12-31",
+        "name": "FY2025/26 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": null,
+        "book_closure_date": "2026-11-27",
+        "payment_date": "2026-12-31",
+        "effective_date": null,
+        "amount_per_share": 1.2,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Verified event; complete history is not established",
+        "source": {
+          "title": "NSE corporate-actions notice",
+          "url": "https://www.nse.co.ke/corporate-actions/"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_source_verified",
+    "quality_assessment": "audited_values_with_utility_cash_coverage_equivalent",
+    "valuation": "candidate_only",
+    "corporate_actions": "verified_event_record_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Candidate valuation only; assumptions remain unapproved",
+    "Dividend history is not verified complete",
+    "Net debt to operating cash flow is a proxy, not net debt to EBITDA",
+    "Market-price history and technical analysis withheld pending publication-rights clearance"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "The leverage measure is net debt divided by operating cash flow; it is not net debt to EBITDA or a debt-service ratio.",
+    "Candidate valuation ranges are not approved fair values.",
+    "Market-price history and technical analysis are withheld pending publication-rights clearance."
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-29",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "EABL",
+    "company": "East African Breweries PLC",
+    "sector": "Consumer Staples",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "verified_against_issuer_fy2026_integrated_annual_report; valuation_assumptions_pending",
+      "metrics": {
+        "revenue": 145958387000,
+        "profit_after_tax": 18227688000,
+        "profit_attributable_to_owners": 15016509000,
+        "earnings_per_share": 18.99,
+        "dividend_per_share": 12.7,
+        "net_margin_pct": 12.49,
+        "return_on_equity_pct": 48.84,
+        "revenue_growth_pct": 13.0,
+        "earnings_growth_pct": 59.0,
+        "operating_cash_flow": 28064592000,
+        "capital_expenditure": 6565542000,
+        "cash_after_capex": 21499050000,
+        "cash_conversion_pct": 64.95,
+        "operating_cash_flow_to_net_income_pct": 153.97,
+        "net_debt": 17997067000,
+        "net_debt_to_operating_profit_proxy": 0.56,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "verified_against_issuer_fy2026_integrated_annual_report",
+        "approved_references": [
+          {
+            "title": "EABL 2026 Integrated Annual Report",
+            "url": "https://www.eabl.com/~/media/Files/e/eabl/documents/investor/agm/2026/eabl-2026-integrated-annual-report-web-version.pdf"
+          },
+          {
+            "title": "EABL FY2026 results presentation and cash bridge",
+            "url": "https://www.eabl.com/~/media/Files/e/eabl/documents/investor/financial-result/2026/eabl-full-year-2026-financial-results-presentation.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 13.0,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "FY2026 reported revenue growth clears the general 7% review guideline."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 59.0,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "FY2026 EPS growth clears the general 9% guideline; the increase partly reflects lower finance costs."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 48.84,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "High reported ROE is constructive but must be read with leverage, debt repayment and non-controlling interests."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 12.49,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Group profit after tax / group revenue",
+        "explanation": "Group-consistent margin clears the general 10% guideline."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 153.97,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Group operating cash flow / group profit after tax",
+        "explanation": "FY2026 group operating cash flow of KES 28.065bn was 153.97% of group profit after tax of KES 18.228bn, clearing the 90% cash-coverage guide. Debt and lease repayments still reduce cash attributable to owners."
+      },
+      {
+        "characteristic": "Leverage",
+        "value": 0.56,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": "Net debt / operating profit proxy",
+        "explanation": "Workbook-reviewed proxy; this is not net debt / EBITDA. The reviewed coverage register flags leverage monitoring."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "ROIC is not standardized in the reviewed source; do not infer it from ROE."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "deep_review_complete_assumption_approval_pending",
+      "label": "Reviewed range — assumptions pending",
+      "method": "five_year_owner_fcfe_after_declining_debt_repayment",
+      "valuation_date": "2026-10-14",
+      "currency": "KES",
+      "scenario": {
+        "low": 111.51,
+        "base": 159.14,
+        "high": 246.82
+      },
+      "limitations": "Reviewed owner-FCFE range deducts declining debt and lease repayment, then attributes cash using the 82.4% owner share. Owner-earnings cross-check is KES 143.99; residual income and dividend cross-checks are more conservative. Cost of equity and long-run growth still require approval.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-29",
+      "research_question": "Can EABL sustain its FY2026 growth and returns while converting group earnings into owner cash and reducing debt?",
+      "current_view": {
+        "label": "Growth and cash coverage; debt still matters",
+        "conclusion": "FY2026 audited results show strong revenue and earnings growth, high reported ROE and operating cash flow equal to 153.97% of group PAT. Net debt remains material, 17.6% of group profit belongs to non-controlling interests, and earnings growth partly benefits from lower finance costs. The reviewed owner-FCFE range remains assumption-pending, and the recorded dividend history is incomplete.",
+        "confidence": "medium"
+      },
+      "evidence_for": [
+        {
+          "title": "FY2026 revenue and earnings grew",
+          "finding": "Reported revenue growth was 13% and EPS growth was 59%; the earnings increase partly reflects lower finance costs.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.revenue_growth_pct"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.earnings_growth_pct"
+            }
+          ]
+        },
+        {
+          "title": "Operating cash covered profit and remained positive after capex",
+          "finding": "FY2026 operating cash flow was 153.97% of group PAT. Operating cash flow of KES 28.06bn less KES 6.57bn capex leaves about KES 21.50bn before debt and lease repayment.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.cash_after_capex"
+            }
+          ]
+        },
+        {
+          "title": "The valuation bridge reflects ownership and debt",
+          "finding": "The reviewed owner-FCFE method explicitly deducts declining debt repayment and applies the 82.4% owner share; its KES 143.99 owner-earnings cross-check is close to the KES 159.14 base.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Leverage and minority interests matter",
+          "finding": "Net debt is KES 18.00bn and 17.6% of group profit is attributable to non-controlling interests; repayment needs monitoring before owner cash is treated as durable.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "EABL FY2026 results presentation and cash bridge",
+              "url": "https://www.eabl.com/~/media/Files/e/eabl/documents/investor/financial-result/2026/eabl-full-year-2026-financial-results-presentation.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The valuation assumptions are not approved",
+          "finding": "The KES 111.51–246.82 reviewed range still depends on cost-of-equity and long-run growth assumptions that require approval.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+          "title": "Income-history coverage is incomplete",
+          "finding": "One FY2026 interim dividend event is verified in the current public record; this is not a complete ordinary-dividend window and does not enable total-return claims.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Track whether revenue and EPS growth persist when finance-cost benefits normalize.",
+        "Monitor working capital, debt and lease repayments, and the owner/non-controlling-interest split despite strong group cash coverage.",
+        "Approve cost of equity and long-run cash growth before treating the reviewed value range as decision-grade.",
+        "Complete the ordinary-dividend event window."
+      ],
+      "invalidation_tests": [
+        "Cash after capex weakens materially or debt and lease repayments absorb an increasing share of owner cash.",
+        "Revenue or earnings momentum reverses without a sustainable explanation.",
+        "Approved valuation assumptions materially reduce the owner-FCFE range or require a higher debt burden."
+      ],
+      "investor_lenses": {
+        "quality": "FY2026 growth, ROE and cash coverage are strong, but debt, non-controlling interests and missing standardized ROIC complicate the quality conclusion.",
+        "income": "The reported FY2026 distribution is visible, but only one dividend event is verified in this public record; sustainability needs cash and debt context.",
+        "valuation": "The owner-FCFE bridge is more explicit about debt repayment and non-controlling interests, but cost-of-equity and long-run growth assumptions remain unapproved."
+      },
+      "judgement_prompt": {
+        "question": "Which unresolved issue most affects your reading of EABL?",
+        "options": [
+          {
+            "label": "Cash after debt",
+            "response": "Group operating cash covered profit, but debt, lease repayments and non-controlling interests determine how much is attributable to EABL owners."
+          },
+          {
+            "label": "Debt and ownership",
+            "response": "Track repayment schedules and the non-controlling-interest share before treating group cash as fully attributable to EABL shareholders."
+          },
+          {
+            "label": "Valuation assumptions",
+            "response": "Keep the reviewed range as a sensitivity aid until cost of equity and long-run cash growth are approved."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "interim_and_final",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "EABL-h1-2026-interim-dividend-2026-04-30",
+        "name": "H1 2026 interim dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2026-01-29",
+        "book_closure_date": "2026-02-20",
+        "payment_date": "2026-04-30",
+        "effective_date": null,
+        "amount_per_share": 4,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": false,
+        "return_treatment": "Event record only; full history not verified",
+        "source": {
+          "title": "EABL half-year 2026 financial results press ad",
+          "url": "https://www.eabl.com/~/media/Files/e/eabl/documents/investor/financial-result/2026/eabl-half-year-2026-financial-results-press-ad.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available",
+    "quality_assessment": "audited_values_with_consumer_staples_cash_coverage_equivalent",
+    "valuation": "available_with_assumption_warning",
+    "corporate_actions": "event_record_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Reviewed valuation range; cost of equity and long-run growth still require approval",
+    "Dividend-history coverage is incomplete; total-return use is disabled",
+    "ROIC and net-debt/EBITDA are not standardized; leverage is shown only as a labelled proxy"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "Valuation scenarios are reviewed sensitivities, not approved fair values."
+  ]
+}

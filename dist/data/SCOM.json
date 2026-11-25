@@ -1,0 +1,518 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-11-05",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "SCOM",
+    "company": "Safaricom PLC",
+    "sector": "Telecommunication",
+    "instrument_type": "Equity",
+    "security_master_status": "verified_present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY",
+      "period_end": "2026-03-31",
+      "currency": "KES",
+      "verification_status": "fundamentals_verified_valuation_reviewed_scenario",
+      "metrics": {
+        "revenue": 427559100000,
+        "profit_after_tax": 95608600000,
+        "earnings_per_share": 2.39,
+        "dividend_per_share": 2,
+      "revenue_growth_pct": 10,
+      "earnings_growth_pct": 36.98,
+        "net_margin_pct": 22.36,
+      "return_on_equity_pct": 50.49,
+        "operating_cash_flow": 169907800000,
+        "capital_expenditure": 91824400000,
+      "cash_conversion_pct": 56.27,
+      "operating_cash_flow_to_net_income_pct": 177.71,
+      "ebitda": 220262000000,
+      "net_debt": 139810200000,
+      "net_debt_to_ebitda": 0.63
+      },
+      "source": {
+        "status": "fundamentals_verified_valuation_reviewed_scenario",
+        "approved_references": [
+          {
+            "title": "Safaricom FY26 Earnings Booklet",
+            "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf"
+          },
+          {
+            "title": "Safaricom financial-results archive",
+            "url": "https://www.safaricom.co.ke/investor-relations-landing/reports/financial-report/financial-results"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+      "value": 10,
+        "unit": "%",
+      "state": "pass",
+      "sector_equivalent": "FY2026 audited total revenue growth year over year",
+      "explanation": "Audited total revenue increased from KES 388.69bn to KES 427.56bn, a 10.0% increase that clears the general 7% growth guide. Service revenue grew 11.5%, while Ethiopia contributed to the group growth profile."
+      },
+      {
+        "characteristic": "Earnings growth",
+      "value": 36.98,
+        "unit": "%",
+      "state": "pass",
+      "sector_equivalent": "FY2026 profit attributable to equity holders growth year over year",
+      "explanation": "Profit attributable to equity holders rose from KES 69.80bn to KES 95.61bn, or 37.0%. This differs from statutory consolidated profit because non-controlling interests absorbed part of Ethiopia's losses."
+    },
+    {
+      "characteristic": "Return on equity",
+      "value": 50.49,
+      "unit": "%",
+      "state": "review",
+      "sector_equivalent": "FY2026 profit attributable to owners / average FY2025–FY2026 equity attributable to owners",
+      "explanation": "Derived owner ROE is 50.49%. It is reported separately from ROIC because Ethiopia losses allocated to non-controlling interests increase owner-attributable profit relative to consolidated profit."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "The reviewed source does not yet provide a reliable value or approved equivalent."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 22.36,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": null,
+        "explanation": "Observed value is tested against the general at least 10.0% guideline."
+      },
+      {
+      "characteristic": "Operating cash flow to net income",
+      "value": 177.71,
+        "unit": "%",
+      "state": "pass",
+      "sector_equivalent": "FY2026 net cash generated from operating activities / profit attributable to owners",
+      "explanation": "Operating cash flow was 177.71% of owner-attributable profit, clearing the general 90% guide. Capital expenditure and Ethiopia funding needs remain separate tests of cash available to shareholders."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+      "value": 0.63,
+        "unit": "x",
+      "state": "pass",
+      "sector_equivalent": "FY2026 net debt including leases / group EBITDA",
+      "explanation": "Net debt including leases was approximately 0.63 times group EBITDA, below the general 3x leverage guide. The ratio does not remove the need to track Ethiopia's continuing investment requirements."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "reviewed_sum_of_parts_scenario",
+      "label": "Reviewed Kenya and Ethiopia sum-of-the-parts range",
+      "method": "kenya_equity_cash_flow_plus_ethiopia_scenario_cash_flow",
+      "display_method": "Kenya cash-flow value plus Ethiopia scenario value",
+      "valuation_date": "2026-11-05",
+      "currency": "KES",
+      "scenario": {
+        "low": 17.97,
+        "base": 24.43,
+        "high": 35.47
+      },
+      "model_components": {
+        "shares_outstanding_bn": 40.0654,
+        "kenya": {
+          "starting_free_cash_flow_bn": 112.549,
+          "low_equity_value_bn": 751.852,
+          "base_equity_value_bn": 994.28,
+          "high_equity_value_bn": 1400.892,
+          "base_five_year_growth_pct": [8, 7, 6, 5, 5],
+          "base_cost_of_equity_pct": 18.17,
+          "base_terminal_growth_pct": 6
+        },
+        "ethiopia": {
+          "annualised_hy2027_service_revenue_bn": 21.24,
+          "low_enterprise_value_bn": 2.524,
+          "base_enterprise_value_bn": 32.803,
+          "high_enterprise_value_bn": 98.736,
+          "debt_usd_mn": 474,
+          "debt_conversion_kes_per_usd": 129,
+          "attributable_ownership_pct": 54.17,
+          "base_attributable_equity_value_bn": -15.353,
+          "base_five_year_revenue_growth_pct": [50, 35, 25, 20, 15],
+          "base_free_cash_flow_margin_pct": [-10, 0, 8, 12, 15],
+          "base_discount_rate_pct": 22,
+          "base_terminal_growth_pct": 5
+        },
+        "base_total_equity_value_bn": 978.927
+      },
+      "reference_price": {
+        "price": 35.9,
+        "as_of": "2026-11-05T11:01:00+03:00",
+        "source": "MyStocks Africa / TradingView delayed quote",
+        "url": "https://partners.mystocks.africa/stocks/safaricom",
+        "delayed": true
+      },
+      "current_view": {
+        "label": "Strong operations; valuation stretched",
+        "gap_to_base_fair_value_pct": -31.94,
+        "summary": "Kenya and M-PESA remain strong and Ethiopia is improving, but KES 35.90 already reflects an outcome close to our optimistic case.",
+        "likely_explanations": "Strong M-PESA growth, reliable dividends, Kenya's cash generation, faster Ethiopia breakeven, large-cap liquidity and a lower market discount rate."
+      },
+      "limitations": "Reviewed scenario, not a precise price target. Kenya is valued from FY2026 free cash flow to equity of KES 112.55bn using explicit five-year growth and cost-of-equity assumptions. Ethiopia is valued separately from annualised HY2027 service revenue, scenario cash-flow margins and discount rates, then adjusted for approximately USD 474m of debt and Safaricom's 54.17% attributable ownership. The base case is especially sensitive to Kenya's 18.17% cost of equity, long-run growth, the KES/USD conversion used for Ethiopia debt, birr depreciation and future Ethiopia funding. The delayed market quote can change after publication.",
+      "market_price_withheld": false
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-11-05",
+      "research_question": "Does Safaricom Ethiopia's near-EBITDA breakeven reflect durable operating progress, or could foreign-exchange losses and continuing cash needs still delay the Group's expected value creation?",
+      "current_view": {
+      "label": "Strong operations; price reflects an optimistic case",
+      "conclusion": "Safaricom's HY2027 results strengthen the operating thesis. Group service revenue rose 13.1%, profit attributable to shareholders increased 35.9%, Kenya EBIT grew 13.7%, and M-PESA revenue rose 13.6% to KES 100.1bn. Ethiopia service revenue increased 71.6% and its reported EBITDA loss narrowed to KES 0.43bn. Excluding approximately KES 1.1bn of foreign-exchange losses, Ethiopia generated about KES 0.6bn of EBITDA, indicating that it now covers operating costs before currency effects. Our reviewed Kenya-and-Ethiopia sum-of-the-parts model gives a KES 17.97–35.47 range and KES 24.43 base. Against the delayed KES 35.90 quote on 5 November 2026, the shares are about 32% above the base value and close to the optimistic case. Our current view is therefore that operations are strengthening while valuation appears stretched; a lower required return or faster Ethiopia cash generation would justify a higher value.",
+        "confidence": "medium"
+      },
+      "evidence_for": [
+        {
+          "title": "Profitability clears the general test",
+          "finding": "FY2026 net margin was 22.36%, above the platform's general 10% review threshold.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "Safaricom FY26 Earnings Booklet",
+              "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "The business produced substantial operating cash flow",
+          "finding": "The governed FY2026 export records KES 169.91 billion of operating cash flow alongside KES 95.61 billion of profit after tax.",
+          "claim_type": "source_fact",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.operating_cash_flow"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.profit_after_tax"
+            }
+          ]
+        },
+        {
+          "title": "Income-return history is usable",
+          "finding": "Eight interim and final ordinary-share dividends are verified across the current 2022–2026 coverage window.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "verified_complete_window",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return.coverage_status"
+            },
+            {
+              "kind": "record",
+              "path": "income_return.events"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+        "title": "The valuation remains assumption-sensitive",
+        "finding": "The KES 17.97–35.47 sum-of-the-parts range separates Kenya cash generation from Ethiopia's growth and funding burden, but the result remains sensitive to discount rates, terminal growth, birr depreciation and Ethiopia's path to positive free cash flow.",
+          "claim_type": "model_assessment",
+          "evidence_state": "reviewed_scenario",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+        "title": "ROIC remains unresolved",
+        "finding": "Growth, owner ROE, operating-cash coverage and leverage are now derived from audited FY2026 figures. Standardized telecom ROIC remains unresolved because spectrum, leases, mobile-money infrastructure and Ethiopia investment require a consistent capital definition.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "missing_comparable_input",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.quality_assessment"
+            }
+          ]
+        },
+        {
+        "title": "Cash coverage does not equal distributable cash",
+        "finding": "Operating cash flow was 177.71% of owner-attributable profit, but FY2026 purchases of property, equipment and intangibles totalled KES 91.82bn and Ethiopia remains investment-intensive.",
+          "claim_type": "research_interpretation",
+          "evidence_state": "missing_comparable_input",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.cash_conversion_pct"
+            },
+            {
+              "kind": "record",
+              "path": "research.fundamentals.metrics.capital_expenditure"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+      "Standardize telecom ROIC across spectrum, leases, mobile-money infrastructure and Ethiopia investment.",
+      "Track operating cash after capex, debt service, dividends and continuing Ethiopia funding.",
+      "Recalculate the Kenya and Ethiopia sum-of-the-parts model after FY2027 results and whenever Ethiopia debt, ownership or the birr changes materially."
+      ],
+      "invalidation_tests": [
+        "A sustained decline in profit margin without offsetting growth or cash-flow improvement.",
+        "A break in the established interim-and-final dividend pattern that is not explained by reinvestment with measurable returns.",
+        "A completed valuation showing that strong operating evidence is already more than reflected in the valuation assumptions."
+      ],
+      "investor_lenses": {
+      "quality": "Growth, profitability, owner ROE, cash coverage and leverage are now visible; standardized telecom ROIC and Ethiopia capital efficiency remain open.",
+        "income": "The verified dividend window is the strongest complete evidence set currently available.",
+      "valuation": "The reviewed KES 17.97–35.47 Kenya-and-Ethiopia sum-of-the-parts range has a KES 24.43 base. The delayed KES 35.90 quote is close to the optimistic case, supporting a cautious current valuation view rather than an action recommendation."
+      },
+      "judgement_prompt": {
+        "question": "Which missing piece most limits your judgment on Safaricom?",
+        "options": [
+          {
+            "label": "Capital efficiency",
+            "response": "ROIC and a telecom-specific capital-intensity measure are needed to establish whether the asset base is producing sufficiently attractive returns."
+          },
+          {
+            "label": "Valuation",
+            "response": "Verified profitability does not reveal whether the security is attractively valued; a reviewed scenario range remains necessary."
+          },
+          {
+            "label": "Growth evidence",
+            "response": "Reliable comparable growth measures would show whether current profitability represents a durable trajectory or only a strong single-period snapshot."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "verified_complete",
+    "coverage_start": "2022-10-10",
+    "coverage_end": "2026-10-22",
+    "expected_frequency": "interim_and_final",
+    "total_return_eligible": true,
+    "verified_event_count": 8,
+    "verified_cash_event_count": 8,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "SCOM-fy2023-interim-dividend-2023-03-31",
+        "name": "FY2023 interim dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2023-02-28",
+        "book_closure_date": "2023-03-15",
+        "payment_date": "2023-03-31",
+        "effective_date": null,
+        "amount_per_share": 0.58,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "NSE Daily Price List, 16 Mar 2023",
+          "url": "https://www.nse.co.ke/wp-content/uploads/16-MAR-23.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2023-final-dividend-2023-08-31",
+        "name": "FY2023 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2023-05-11",
+        "book_closure_date": "2023-07-28",
+        "payment_date": "2023-08-31",
+        "effective_date": null,
+        "amount_per_share": 0.62,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "NSE Daily Price List, 20 Jul 2023",
+          "url": "https://www.nse.co.ke/wp-content/uploads/20-JUL-23.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2024-interim-dividend-2024-03-31",
+        "name": "FY2024 interim dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2024-02-23",
+        "book_closure_date": "2024-03-15",
+        "payment_date": "2024-03-31",
+        "effective_date": null,
+        "amount_per_share": 0.55,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Safaricom interim dividend announcement",
+          "url": "https://www.nse.co.ke/wp-content/uploads/Safaricom-PLC-Announcement-of-an-Interim-Dividend.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2024-final-dividend-2024-08-31",
+        "name": "FY2024 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2024-05-09",
+        "book_closure_date": "2024-07-31",
+        "payment_date": "2024-08-31",
+        "effective_date": null,
+        "amount_per_share": 0.65,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Safaricom FY2024 final dividend approval",
+          "url": "https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-shareholders-approve-kes-26-04-billion-final-dividend-at-16th-annual-general-meeting"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2025-interim-dividend-2025-03-31",
+        "name": "FY2025 interim dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2025-02-13",
+        "book_closure_date": "2025-03-03",
+        "payment_date": "2025-03-31",
+        "effective_date": null,
+        "amount_per_share": 0.55,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "NSE Daily Price List, 28 Feb 2025",
+          "url": "https://www.nse.co.ke/wp-content/uploads/28-FEB-25.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2025-final-dividend-2025-08-31",
+        "name": "FY2025 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2025-05-09",
+        "book_closure_date": "2025-07-31",
+        "payment_date": "2025-08-31",
+        "effective_date": null,
+        "amount_per_share": 0.65,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Safaricom FY2025 final dividend announcement",
+          "url": "https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-plc-maintains-kes-48-08-billion-dividend-payout-for-fy25"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2026-interim-dividend-2026-03-31",
+        "name": "FY2026 interim dividend",
+        "event_type": "cash_dividend",
+        "subtype": "interim",
+        "security_class": "ordinary",
+        "announcement_date": "2026-02-05",
+        "book_closure_date": "2026-02-25",
+        "payment_date": "2026-03-31",
+        "effective_date": null,
+        "amount_per_share": 0.85,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Safaricom FY2026 results booklet",
+          "url": "https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      },
+      {
+        "event_id": "SCOM-fy2026-final-dividend-2026-09-04",
+        "name": "FY2026 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": "2026-05-07",
+        "book_closure_date": "2026-08-04",
+        "payment_date": "2026-09-04",
+        "effective_date": null,
+        "amount_per_share": 1.15,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return",
+        "source": {
+          "title": "Safaricom FY2026 audited results",
+          "url": "https://www.nse.co.ke/wp-content/uploads/Safaricom-Plc-%E2%80%93Audited-Results-for-the-Year-Ended-31-March-2026.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available",
+    "quality_assessment": "available_with_explanations",
+    "valuation": "available_with_scenario_warning",
+    "corporate_actions": "available",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "eligible",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "The KES 17.97–35.47 sum-of-the-parts range is highly sensitive to discount rates, terminal growth, birr depreciation and Ethiopia's funding needs.",
+    "Structural-action history is not verified complete",
+    "Some quality characteristics require review or use a sector equivalent"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "The displayed KES 35.90 reference price is a delayed point-in-time quote, not a live market feed; market-price history and technical analysis remain withheld.",
+    "The displayed current view summarizes the research evidence and valuation context; it is not a buy, hold or sell recommendation."
+  ]
+}

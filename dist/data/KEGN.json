@@ -1,0 +1,302 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "KEGN",
+    "company": "Kenya Electricity Generating Company PLC (KenGen)",
+    "sector": "Energy & Utilities",
+    "instrument_type": "Equity",
+    "security_master_status": "verified"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "FY2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "source_verified",
+      "metrics": {
+        "revenue": 59712000000,
+        "profit_after_tax": 10353000000,
+        "earnings_per_share": 1.57,
+        "fy_total_dividend_per_share": 0.75,
+        "return_on_equity_pct": 3.603,
+        "net_margin_pct": 17.3382,
+        "operating_cash_flow": 30032000000,
+        "capital_expenditure": 15542000000,
+        "cash_after_capex": 14490000000,
+        "net_debt": 70408000000,
+        "net_debt_to_operating_cash_flow_proxy": 2.3447,
+        "revenue_growth_pct": 6.4029,
+        "earnings_growth_pct": -1.2213,
+        "operating_cash_flow_to_net_income_pct": 290.0802
+      },
+      "source": {
+        "status": "source_verified",
+        "approved_references": [
+          {
+            "title": "KenGen FY2026 audited results",
+            "url": "https://www.kengen.co.ke/download/kengen-full-year-financial-results-2026/"
+          },
+          {
+            "title": "KenGen FY2026 results and operating pipeline",
+            "url": "https://www.kengen.co.ke/kengen-revenue-rises-6-4-as-record-electricity-demand-drives-growth/"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 6.4029,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "FY2026 issuer-reported growth, below the platform’s general 7% review threshold."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": -1.2213,
+        "unit": "%",
+        "state": "fail",
+        "sector_equivalent": null,
+        "explanation": "FY2026 audited profit after tax declined 1.22% from KES 10.481bn to KES 10.353bn, below the general 9% growth guide."
+      },
+      {
+        "characteristic": "Return on capital",
+        "value": 3.603,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Return on equity",
+        "explanation": "FY2026 profit divided by average FY2025/FY2026 equity gives approximately 3.60%. This is a sector-visible ROE measure, not industrial ROIC."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 17.3382,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Net margin",
+        "explanation": "Profit after tax divided by revenue; above the general 10% review threshold."
+      },
+      {
+        "characteristic": "Operating cash flow / net income",
+        "value": 290.0802,
+        "unit": "%",
+        "state": "pass",
+        "sector_equivalent": "Operating cash flow / profit after tax",
+        "explanation": "FY2026 operating cash flow was 290.08% of profit after tax, clearing the 90% cash-coverage guide. Capital expenditure absorbed about half of operating cash flow."
+      },
+      {
+        "characteristic": "Leverage",
+        "value": 2.3447,
+        "unit": "x",
+        "state": "pass",
+        "sector_equivalent": "Net debt / operating cash flow proxy",
+        "explanation": "Medium-confidence operating-cash-flow proxy, not net debt / EBITDA."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "reviewed_range_project_assumptions_pending",
+      "label": "Reviewed range — project assumptions pending",
+      "method": "two-stage cash-flow proxy / cross-check",
+      "valuation_date": "2026-10-14",
+      "currency": "KES",
+      "scenario": {
+        "low": 13.1876,
+        "base": 16.1875,
+        "high": 21.253
+      },
+      "limitations": "The reviewed range is not an approved fair value. KenGen’s cash proxy and residual-income cross-check differ by about 4.8%, but project-level commissioning and return forecasts, cost of equity and terminal assumptions remain unapproved.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-30",
+      "research_question": "Does KenGen’s cash generation and project pipeline compensate for slower growth and unresolved project-return assumptions?",
+      "current_view": {
+        "label": "Cash generation leads; project returns need proof",
+        "conclusion": "KenGen’s FY2026 evidence combines a higher net margin and more cash after investment spending than Kenya Power, while its reported return on equity is lower. That supports a focused operating-strength view, not a conclusion about relative investment attractiveness: project-level returns, valuation assumptions and complete dividend history remain open.",
+        "confidence": "medium"
+      },
+      "evidence_for": [
+        {
+          "title": "Audited earnings and margin",
+          "finding": "FY2026 revenue was KES 59.71bn and profit after tax KES 10.35bn; the net margin was approximately 17.34%.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "KenGen FY2026 audited results",
+              "url": "https://www.kengen.co.ke/download/kengen-full-year-financial-results-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Cash after capital expenditure",
+          "finding": "Operating cash flow of KES 30.03bn less KES 15.54bn of investment expenditure leaves about KES 14.49bn before financing flows.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "KenGen FY2026 audited results",
+              "url": "https://www.kengen.co.ke/download/kengen-full-year-financial-results-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Reviewed methods are close",
+          "finding": "The KES 16.19 cash-proxy base and KES 16.96 residual-income cross-check differ by about 4.8%; project and discount assumptions still require approval.",
+          "claim_type": "model_assessment",
+          "evidence_state": "reviewed_assumptions_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "KenGen FY2026 audited results",
+              "url": "https://www.kengen.co.ke/download/kengen-full-year-financial-results-2026/"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "Revenue growth was modest and profit declined",
+          "finding": "FY2026 revenue growth was 6.4%, below the platform’s general 7% guide, while profit after tax declined 1.22% as finance income fell.",
+          "claim_type": "derived_metric",
+          "evidence_state": "source_verified",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "KenGen FY2026 results and operating pipeline",
+              "url": "https://www.kengen.co.ke/kengen-revenue-rises-6-4-as-record-electricity-demand-drives-growth/"
+            }
+          ]
+        },
+        {
+          "title": "Project returns remain unresolved",
+          "finding": "The reviewed range still needs project-level commissioning and return forecasts, plus approval of cost of equity and terminal assumptions.",
+          "claim_type": "model_assessment",
+          "evidence_state": "candidate_pending",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "KenGen FY2026 audited results",
+              "url": "https://www.kengen.co.ke/download/kengen-full-year-financial-results-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Return history is incomplete",
+          "finding": "One FY2026 final-dividend event is verified, but the historical dividend window is not verified complete and cannot support a full total-return claim.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "event_records_only",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE corporate actions",
+              "url": "https://www.nse.co.ke/corporate-actions/"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Track whether the 252 MW near-term project pipeline is commissioned on schedule and earns disclosed returns.",
+        "Review operating cash flow after capital expenditure as new generation projects enter service.",
+        "Complete the historical ordinary-dividend window before any total-return comparison."
+      ],
+      "invalidation_tests": [
+        "Commissioning delays or cost overruns without evidence of future project returns.",
+        "A sustained fall in operating cash after capital expenditure or margin below the current FY2026 level.",
+        "A weaker approved valuation after project cash flows and discount assumptions are incorporated."
+      ],
+      "investor_lenses": {
+        "quality": "FY2026 margin and cash after investment spending are relative strengths; revenue growth was 6.4%, and project-level returns need monitoring.",
+        "income": "A KES 0.75 FY2026 final dividend is verified; historical dividend coverage remains incomplete.",
+        "valuation": "The KES 13.19–21.25 reviewed range has close model cross-checks, but project and discount assumptions remain unapproved."
+      },
+      "judgement_prompt": {
+        "question": "Which proof would most change your view of KenGen?",
+        "options": [
+          {
+            "label": "Project returns",
+            "response": "Commissioning and project-level return evidence would test whether the pipeline converts into value rather than only capacity."
+          },
+          {
+            "label": "Cash after capex",
+            "response": "A stable cash-after-capex record would show whether expansion can be funded without weakening financial resilience."
+          },
+          {
+            "label": "Valuation assumptions",
+            "response": "The reviewed range remains provisional until project cash flows and discount assumptions are approved."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "not_assessed",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "KEGN-fy2026-final-dividend-2027-01-21",
+        "name": "FY2026 final dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final",
+        "security_class": "ordinary",
+        "announcement_date": null,
+        "book_closure_date": "2026-10-29",
+        "payment_date": "2027-01-21",
+        "effective_date": null,
+        "amount_per_share": 0.75,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Verified event; complete history is not established",
+        "source": {
+          "title": "NSE corporate-actions notice",
+          "url": "https://www.nse.co.ke/corporate-actions/"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_source_verified",
+    "quality_assessment": "audited_values_with_generation_cash_and_leverage_equivalents",
+    "valuation": "available_with_project_assumption_warning",
+    "corporate_actions": "verified_event_record_only",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights",
+    "decision_support": "available"
+  },
+  "warnings": [
+    "Reviewed valuation range; project and discount assumptions remain unapproved",
+    "Dividend history is not verified complete",
+    "Net debt to operating cash flow is a proxy, not net debt to EBITDA",
+    "Market-price history and technical analysis withheld pending publication-rights clearance"
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "The leverage measure is net debt divided by operating cash flow; it is not net debt to EBITDA or a debt-service ratio.",
+    "Reviewed valuation ranges are not approved fair values.",
+    "Market-price history and technical analysis are withheld pending publication-rights clearance."
+  ]
+}

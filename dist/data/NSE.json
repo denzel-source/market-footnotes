@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.1",
+  "publication_as_of": "2026-10-30",
+  "publication_state": "publish_with_warning",
+  "identity": {
+    "ticker": "NSE",
+    "company": "Nairobi Securities Exchange PLC",
+    "sector": "Financial Infrastructure",
+    "instrument_type": "Equity",
+    "security_master_status": "verified_present"
+  },
+  "research": {
+    "fundamentals": {
+      "type": "nonbank",
+      "period": "H1 2026",
+      "period_end": "2026-06-30",
+      "currency": "KES",
+      "verification_status": "Issuer-published unaudited H1 2026 summary statements verified from the official NSE filing; figures are in KES thousands in the filing and converted to KES.",
+      "metrics": {
+        "revenue": 1210292000,
+        "profit_after_tax": 736872000,
+        "earnings_per_share": 2.82,
+        "revenue_growth_pct": 136.6,
+        "earnings_growth_pct": 386.1,
+        "gross_margin_pct": null,
+        "net_margin_pct": 60.88,
+        "return_on_equity_pct": 51.5,
+        "operating_cash_flow": 161017000,
+        "prior_period_operating_cash_flow": 100830000,
+        "capital_expenditure": null,
+        "cash_after_capex": null,
+        "cash_conversion_pct": 457.65,
+      "operating_cash_flow_to_net_income_pct": 21.85,
+        "cash_or_investable_funds": 1218912000,
+        "net_debt": null,
+        "net_debt_to_ebitda": null,
+        "roic_pct": null
+      },
+      "source": {
+        "status": "h1_2026_unaudited_issuer_filing_primary_source_verified",
+        "approved_references": [
+          {
+            "title": "NSE PLC unaudited financial statements for the six months ended 30 June 2026",
+            "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+          }
+        ]
+      }
+    },
+    "quality_assessment": [
+      {
+        "characteristic": "Revenue growth",
+        "value": 136.6,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 total income growth year over year",
+        "explanation": "Total income increased to KES 1,210.3m. Growth was led by equity transaction levy income, which included a material Safaricom block trade; one unusually active half-year is not a normalized growth rate."
+      },
+      {
+        "characteristic": "Earnings growth",
+        "value": 386.1,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 profit after tax growth year over year",
+        "explanation": "Profit after tax rose to KES 736.9m from KES 151.6m. The comparison is strongly affected by a Safaricom block-trade levy and the rebound in market activity; durability needs later-period evidence."
+      },
+      {
+        "characteristic": "Return on equity",
+        "value": 51.5,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "Issuer-reported annualized H1 2026 ROE",
+        "explanation": "The issuer reports annualized ROE of 51.5%, up from 14.8%. This is a half-year annualized ratio during an unusually strong trading period and is not treated as a normalized return."
+      },
+      {
+        "characteristic": "Profit margin",
+        "value": 60.88,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": "H1 group profit after tax / total income",
+        "explanation": "The ratio reflects this period’s unusually high market activity and includes the share of associate gain. It should not be extrapolated as a steady-state margin."
+      },
+      {
+      "characteristic": "Operating cash flow to net income",
+      "value": 21.85,
+        "unit": "%",
+        "state": "review",
+      "sector_equivalent": "H1 net cash generated from operating activities / profit after tax",
+      "explanation": "Operating cash flow covered 21.85% of reported profit. The filing notes KES 490m of equity levy fees receivable from the Safaricom block trade, so collection of that balance and full-year working-capital conversion need follow-up."
+      },
+      {
+        "characteristic": "Return on invested capital",
+        "value": null,
+        "unit": "%",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized for this exchange infrastructure business in this first-pass profile."
+      },
+      {
+        "characteristic": "Net debt to EBITDA",
+        "value": null,
+        "unit": "x",
+        "state": "review",
+        "sector_equivalent": null,
+        "explanation": "Not standardized in this first-pass profile; the balance sheet includes customer and levy-related balances that require careful classification."
+      }
+    ],
+    "valuation": {
+      "publication_state": "publish_with_warning",
+      "state": "candidate_pending_h2_normalization_and_dated_peer_set",
+      "label": "Candidate range — normalization pending",
+      "method": "justified_price_to_book_using_block_adjusted_h1_roe",
+      "valuation_date": "2026-10-07",
+      "currency": "KES",
+      "scenario": {
+        "low": 13.78,
+        "base": 18.56,
+        "high": 25.75
+      },
+      "limitations": "Candidate justified P/B sensitivity from the reviewed NSE valuation workbook. It applies H1 2026 book value per share of KES 10.97, a 19.93% candidate cost of equity and sustainable-ROE/growth combinations of 24%/4% (low), 29.56%/6% (base) and 36%/8% (high). The base ROE conservatively removes the disclosed KES 490m Safaricom block-trade fee after assumed 30% tax and annualizes the remainder. These are analytical assumptions, not issuer guidance or approved fair value; H2/FY2026 normalization, beta and a dated peer set remain pending. Market price and upside are withheld.",
+      "market_price_withheld": true
+    },
+    "decision_layer": {
+      "status": "active",
+      "as_of": "2026-10-27",
+      "research_question": "How much of NSE PLC’s sharp H1 2026 earnings increase can persist after the unusually large Safaricom block trade and elevated market activity?",
+      "current_view": {
+        "label": "Strong H1; durability to test",
+        "confidence": "medium",
+        "conclusion": "For the six months to 30 June 2026, total income increased 136.6% and profit after tax increased 386.1%. Equity levy income rose sharply during a very active market and included a KES 204.3bn Safaricom block trade. Excluding that block, equity turnover still rose 111%, while bond turnover rose 22% and data income 29%. The performance is broadening beyond one transaction, but the magnitude of the earnings jump and the KES 490m related receivable mean H2 collections and normalized profitability remain key tests. The statements are unaudited."
+      },
+      "evidence_for": [
+        {
+          "title": "Activity strengthened across market segments",
+          "finding": "Equity turnover rose 476% to KES 322bn, including a KES 204.3bn Safaricom block trade; excluding that transaction, equity turnover was up 111%. Bond turnover rose 22% to KES 1.703tn, and derivatives turnover rose 1,774% from a small base.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Income rose across several recurring lines",
+          "finding": "Equity transaction levy income was KES 770.5m, bond transaction levy income KES 187.3m, and data income KES 75.2m. The issuer reported year-on-year growth of 476%, 22%, and 29%, respectively.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Operating cash flow improved",
+          "finding": "Net cash generated from operating activities rose to KES 161.0m from KES 100.8m in H1 2025.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Infrastructure investment may expand capacity",
+          "finding": "The issuer says it is implementing an integrated market infrastructure system intended to improve efficiency, resilience, risk management, and product support. Project cost, timing, and realized returns need monitoring.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        }
+      ],
+      "evidence_against": [
+        {
+          "title": "A single transaction materially lifted activity",
+          "finding": "The KES 204.3bn Safaricom block trade was a major contributor to turnover and equity levy income. The issuer also reports KES 490m of block-trade equity levy fees receivable at period end.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Cash conversion lagged reported profit",
+          "finding": "H1 profit after tax was KES 736.9m against KES 161.0m net cash generated from operating activities. The block-trade receivable is a specific collection risk to track.",
+          "claim_type": "source_fact",
+          "evidence_state": "verified_primary_source",
+          "source_refs": [
+            {
+              "kind": "url",
+              "title": "NSE PLC H1 2026 unaudited results",
+              "url": "https://www.nse.co.ke/wp-content/uploads/Nairobi-Securities-Exchange-Plc-Unaudited-Financial-Statements-for-the-6-months-ended-30-June-2026.pdf"
+            }
+          ]
+        },
+        {
+          "title": "Candidate valuation depends on normalized returns",
+          "finding": "The KES 13.78–25.75 candidate range uses a block-adjusted base ROE rather than the reported annualized H1 ROE of 51.5%. H2/FY2026 evidence is still required to test the sustainable-ROE assumptions.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "review_pending",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "research.valuation"
+            }
+          ]
+        },
+        {
+          "title": "Dividend and long-term return coverage remain incomplete",
+          "finding": "No interim dividend was declared for H1 2026. This profile does not yet contain a complete verified dividend-event history, so total return is not enabled.",
+          "claim_type": "coverage_assessment",
+          "evidence_state": "coverage_incomplete",
+          "source_refs": [
+            {
+              "kind": "record",
+              "path": "income_return"
+            }
+          ]
+        }
+      ],
+      "watch_items": [
+        "Check H2/FY2026 market activity and revenue mix after the Safaricom block-trade effect.",
+        "Track collection of the KES 490m block-trade equity levy receivable.",
+        "Reconcile profit and operating cash conversion across a full year.",
+        "Review the cost, implementation timing, and realized benefits of the integrated market infrastructure system.",
+        "Test the candidate range's normalized ROE assumptions against H2/FY2026 and build a dated comparable peer set before approving fair value.",
+        "Verify a complete dividend-event history before enabling total-return analysis."
+      ],
+      "invalidation_tests": [
+        "Core equity, bond, and data revenue weaken materially after H1 despite continued market participation.",
+        "The block-trade receivable is not collected or similar receivables drive persistent cash conversion weakness.",
+        "Normalized returns after H2 fall well below the level needed to support a justified price-to-book valuation."
+      ],
+      "investor_lenses": {
+      "quality": "H1 activity and earnings were strong, but a major block trade, elevated annualized ROE, and operating cash coverage of only 21.85% require normalization.",
+        "income": "No interim dividend was declared for H1 2026; complete dividend-event coverage is not yet verified.",
+        "valuation": "A KES 13.78–25.75 justified P/B candidate range is visible; the KES 18.56 base and all normalization assumptions remain unapproved."
+      },
+      "judgement_prompt": {
+        "question": "What should be resolved before treating H1 2026 as a sustainable earnings level?",
+        "options": [
+          {
+            "label": "Block-trade collection",
+            "response": "Track collection of the KES 490m receivable and confirm it converts to cash."
+          },
+          {
+            "label": "Normalized activity",
+            "response": "Compare H2 activity and revenue mix with the unusually active H1, including results excluding the block trade."
+          },
+          {
+            "label": "Valuation inputs",
+            "response": "Test the KES 18.56 base case against H2/FY2026 returns and a dated peer set before approving fair value."
+          }
+        ]
+      }
+    }
+  },
+  "income_return": {
+    "coverage_status": "event_records_only",
+    "coverage_start": null,
+    "coverage_end": null,
+    "expected_frequency": "annual",
+    "total_return_eligible": false,
+    "verified_event_count": 1,
+    "verified_cash_event_count": 1,
+    "structural_actions": {
+      "coverage_status": "no_verified_events_recorded",
+      "coverage_complete": false,
+      "verified_event_count": 0,
+      "price_series_treatment": "no_adjustment_applied",
+      "note": "No verified structural events are recorded; this does not prove that none occurred."
+    },
+    "events": [
+      {
+        "event_id": "NSE-fy2025-final-and-special-dividend-2026-07-31",
+        "name": "FY2025 final and special ordinary dividend",
+        "event_type": "cash_dividend",
+        "subtype": "final_and_special",
+        "security_class": "ordinary",
+        "announcement_date": "2026-03-26",
+        "book_closure_date": "2026-05-21",
+        "payment_date": "2026-07-31",
+        "effective_date": null,
+        "amount_per_share": 1.0,
+        "pre_event_shares": null,
+        "post_event_shares": null,
+        "subscription_price": null,
+        "currency": "KES",
+        "include_in_total_return": true,
+        "return_treatment": "Historical cash return; KES 0.73 ordinary and KES 0.27 special",
+        "source": {
+          "title": "NSE 72nd AGM shareholder resolutions",
+          "url": "https://www.nse.co.ke/wp-content/uploads/RESOLUTIONS-PASSED-BY-THE-SHAREHOLDERS-DURING-72ND-NSE-AGM-copy.pdf"
+        },
+        "verification_status": "verified_primary_source"
+      }
+    ]
+  },
+  "capabilities": {
+    "fundamentals": "available_h1_2026_unaudited_primary_source_verified",
+    "quality_assessment": "first_pass_with_explanations",
+    "valuation": "candidate_range_available_pending_h2_normalization_and_dated_peer_set",
+    "corporate_actions": "history_not_verified_complete",
+    "structural_adjustments": "no_adjustment_applied",
+    "total_return": "not_eligible_incomplete_history",
+    "technical_analysis": "withheld_pending_publication_rights_review",
+    "decision_support": "available_with_caveats"
+  },
+  "warnings": [
+    "H1 2026 results are unaudited.",
+    "The unusually large Safaricom block trade materially contributed to H1 equity turnover and levy income; H1 growth and annualized ROE are not normalized.",
+    "KES 490m of block-trade equity levy fees were receivable at 30 June 2026; cash collection needs follow-up.",
+    "The KES 13.78–25.75 candidate valuation range is a sensitivity, not approved fair value; H2/FY2026 normalization, beta and a dated peer set remain pending.",
+    "No Financial Infrastructure sector comparison is published; NSE is currently the only company in this sector profile.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "A verified FY2025 KES 1.00 ordinary dividend event is recorded (KES 0.73 ordinary plus KES 0.27 special); full history is not established."
+  ],
+  "disclosures": [
+    "Research information, not investment advice.",
+    "H1 2026 figures are from issuer-published unaudited summary statements for the six months ended 30 June 2026.",
+    "The H1 activity surge includes a KES 204.3bn Safaricom block trade; full-year results are needed to assess persistence.",
+    "Market-price history, current prices and upside calculations are withheld pending publication-rights clearance.",
+    "A candidate valuation sensitivity is published; no sector ranking or complete total-return history is published."
+  ]
+}
