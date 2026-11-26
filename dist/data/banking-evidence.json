@@ -129,8 +129,8 @@
     }
   ],
   "income": {
-    "NCBA": "KES 3.75 interim declared for 2026 versus KES 2.50 previously. Amount confirmed; dates and historical coverage remain incomplete.",
-    "EQTY": "Recorded FY2022\u2013FY2025 annual dividends: KES 4.00, 4.00, 4.25 and 5.75 per share. Coverage window: 10 October 2022\u201322 October 2026. This describes history, not future safety.",
+    "NCBA": "FY2023\u201325 calculated payout rose from about 37% to 41% to 50%. The issuer confirms the FY2025 interim payment; full historical dates remain incomplete.",
+    "EQTY": "FY2022\u201325 dividends are matched to reported EPS. Calculated payout: about 34%, 36%, 34% and 30%. Recurring earnings and retained capital still need review.",
     "KCB": "Ordinary dividends rose from KES 3.00 in FY2024 to KES 4.00 in FY2025. The additional KES 3.00 special payout was linked to the NBK sale. Using rounded reported EPS, ordinary payouts were about 16% and 19% of earnings respectively; including specials, FY2025 was about 34%. These are reported-earnings comparisons, not proof of future sustainability."
   },
   "value": {
@@ -140,7 +140,7 @@
   },
   "findings": {
     "business": "KCB\u2019s H1 gross bad-loan ratio fell to 15.1%, with regulatory coverage of 61.9%, but remains above Equity and NCBA in this snapshot. Equity reports the highest ROE and lowest gross bad-loan ratio; matched provisioning and capital definitions are still needed before judging relative safety. KCB Q3 filings are available but are not mixed into this H1 comparison.",
-    "income": "Equity offers the clearest multi-year payout sequence in the existing records. NCBA provides a confirmed increase in its interim declaration; KCB combines ordinary and special events. These records support different follow-up questions, not an income ranking.",
+    "income": "The payout stories differ: Equity\u2019s FY2025 dividend grew more slowly than reported EPS; NCBA distributed a larger share of earnings; KCB\u2019s special dividends must be separated from ordinary payouts. These observations do not rank dividend safety.",
     "value": "None of the three candidate models supports a dependable relative-value ranking yet. KCB\u2019s book-value basis and input period differ; comparing raw per-share ranges would be misleading."
   },
   "next_actions": [
@@ -208,16 +208,16 @@
       "long": "Compare ordinary payouts with recurring earnings and capital retained over several years.",
       "companies": {
         "NCBA": [
-          "A larger interim dividend has been declared.",
-          "A larger declaration alone does not establish a dependable income stream.",
-          "Verified historical payment dates and a matched earnings record.",
+          "FY2023\u201325 calculated payout rose from about 37% to 41% to 50%. The issuer confirms the FY2025 interim payment; full historical dates remain incomplete.",
+          "A rising share of earnings is being distributed; future earnings and capital needs matter.",
+          "Recurring earnings, retained capital and remaining payment-date checks; annual earnings matching is now available.",
           "Ordinary payouts remain supported by earnings and capital.",
           "Credit costs squeeze earnings available for distributions."
         ],
         "EQTY": [
-          "The existing profile provides a starting payout record.",
-          "The earnings and dividend records still need to be matched.",
-          "Dividends, attributable earnings and share counts for the same years.",
+          "FY2022\u201325 dividends are matched to reported EPS. Calculated payout: about 34%, 36%, 34% and 30%. Recurring earnings and retained capital still need review.",
+          "Reported earnings coverage is useful, but may change as credit costs and investment needs change.",
+          "Recurring earnings, retained capital and remaining payment-date checks; annual earnings matching is now available.",
           "A matched record shows ordinary payouts supported through weaker years.",
           "Payouts rise while recurring earnings or capital weaken."
         ],

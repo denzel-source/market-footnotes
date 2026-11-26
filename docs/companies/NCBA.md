@@ -73,3 +73,26 @@ Reader status changed to partly reviewed. Historical event counts and return cal
 - 2026-11-25: Integrated confirmed dividend declaration into the five-step story. Key tension is larger declared income alongside rising expected credit costs. Added calculated 50% interim increase and clearly conditional 1,000-share gross illustration. Persisted a separate declaration_review object; did not count declaration as a verified paid event, change total-return eligibility, or publish supplied secondary dates.
 
 - 2026-11-25: Restored the low/base/high scenario chart inside the valuation discussion (step 5). Values and tangible-book multiples come directly from profile data; selecting valuation opens it automatically. Uses a shared zero baseline, explicit draft warning, and no unsupported current-price comparison.
+
+## Consolidated review — 26 November 2026
+
+Status meanings: resolved = specified evidence question answered; usable with caveats = bounded evidence available; open = dependency remains. A company pass is not a claim of complete verification.
+
+| Area | Status | Finding | Next requirement |
+| --- | --- | --- | --- |
+| Dividends | usable_with_caveats | FY2023–25 annual amounts matched to reported EPS; FY2022 and full event dates remain open. | Verify payment status separately from declared annual amounts. |
+| Earnings | usable_with_caveats | Reported earnings coverage calculated; recurring earnings not normalized. | Separate exceptional items and credit-cost movements before a sustainability conclusion. |
+| Capital and funding | open | Existing H1 metrics retained; group, bank and insurance capital ratios must not be mixed. | Match regulatory scope, date and requirements across peers. |
+| Valuation | open | BVPS selected for future scenarios; existing TBVPS-based amounts retain their labels. Beta deferred. | Recalculate from the reviewed model with BVPS and preserve input assumptions. |
+| Material developments | usable_with_caveats | Formal notice confirms 66% Nedbank ownership, settlement and resumed trading on 3 November 2026; NCBA remains listed. | Track actual changes to strategy, distributions and trading liquidity; do not assume benefits. |
+| Structural-action history | open | A complete historical corporate-action audit is not established. | Reconcile all relevant actions before treating the history as exhaustive. |
+
+### Payout calculations
+
+- FY2023: DPS 4.75 / reported EPS 13.0 = 36.5%. Source: https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf
+- FY2024: DPS 5.5 / reported EPS 13.28 = 41.4%. Source: https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf
+- FY2025: DPS 7.1 / reported EPS 14.2 = 50.0%. Source: https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf
+
+Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.
+
+Payment evidence: annual-report AGM notice says FY2025 interim KES 2.50 paid 2 October 2025. Completion evidence: https://ncbagroup.com/wp-content/uploads/2026/11/Partial-Pro-Rata-Offer-by-Nedbank-Group-Limited-to-Acquire-Circa-66-of-NCBA-Group-PLCs-Issued-Share-Capital-.pdf . Prefer formal 4 November notice specifying settlement 3 November over promotional October completion language. Economic effects remain hypotheses.

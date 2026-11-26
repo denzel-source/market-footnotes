@@ -9,7 +9,7 @@ Framework: question → required evidence → source → comparison impact → a
 | KCB-01 | KCB income | Resolve interim payment status | Issuer/exchange evidence distinguishes declaration, scheduled date and actual payment; do not infer payment from elapsed date | 1 | Partly resolved: issuer date verified; settlement unconfirmed |
 | KCB-02 | KCB income | Complete ordinary vs special history | FY2022–FY2025 amounts tagged by financial year and payout type, with sources and coverage gaps | 1 | Amounts reviewed; payment/coverage caveats retained |
 | NCBA-01 | NCBA income | Verify historical dividend dates | Reconcile supplied CSV against issuer notices; preserve amount/date verification separately | 1 | Partly reviewed |
-| EQTY-01 | Equity income | Match payout record to earnings | FY2022–FY2025 dividends aligned with attributable earnings/EPS and share basis | 1 | Open |
+| EQTY-01 | Equity income | Match payout record to earnings | FY2022–FY2025 dividends aligned with attributable earnings/EPS and share basis | 1 | FY2022–25 reported EPS matched; recurring earnings/capital open |
 | BANK-01 | Three-bank income comparison | Assess payout sustainability | Matched ordinary dividends, attributable earnings, payout ratios and retained capital; specials excluded from recurring baseline | 1 | Blocked by company evidence |
 | BANK-02 | Three-bank resilience | Align return and loan-risk definitions | ROE annualisation, equity basis, group scope, problem-loan classification and provision coverage reconciled | 1 | Open |
 | BANK-03 | Three-bank capital | Fill comparable capital and funding measures | Same reporting dates and group/bank scope; no missing value treated as zero | 2 | Open |
@@ -32,3 +32,7 @@ For each resolved item append the source, reporting period, date reviewed, affec
 ## BVPS scenario decision — 26 November 2026
 
 User selected BVPS as the default book-value basis for scenario work. TBVPS reconciliation is optional future research, not a prerequisite for these scenarios. Label P/B and BVPS accurately; retain source date, common-equity scope and share-count checks. Do not relabel existing TBVPS calculations as BVPS without recalculating. Beta verification is deferred and remains pending; existing proxy inputs are illustrative, not newly verified. KCB already uses BVPS, so its scenario amounts are unchanged. Latest BVPS reconciliation remains open.
+
+## Peer review checkpoint — 26 November 2026
+
+Equity and NCBA use the same six-category review table in their company records. Annual payout calculations are now available: EQTY FY2022–25, NCBA FY2023–25. NCBA FY2025 interim payment date confirmed by issuer; full historical dates remain incomplete. Ownership completion is resolved; economic implications remain open. Capital comparability, recurring-earnings normalization and BVPS model recalculation remain shared dependencies. Beta stays deferred. Do not treat a completed review pass as every evidence gap closed.

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-10-28",
+  "publication_as_of": "2026-11-26",
   "publication_state": "publish_with_warning",
   "identity": {
     "ticker": "NCBA",
@@ -105,7 +105,7 @@
       "current_view": {
         "label": "Strong operating update; transaction and credit risk matter",
         "confidence": "medium_low",
-        "conclusion": "NCBA\u2019s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the pending Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
+        "conclusion": "NCBA\u2019s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the effects of the completed Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
       },
       "evidence_for": [
         {
@@ -209,7 +209,7 @@
       "coverage_complete": false,
       "verified_event_count": 0,
       "price_series_treatment": "no_adjustment_applied",
-      "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
+      "note": "Historical structural-action coverage remains incomplete. The Nedbank ownership transaction is documented separately; no general price-series adjustment is inferred."
     },
     "events": [],
     "declaration_review": {
@@ -225,6 +225,46 @@
       "payment_state": "not_verified",
       "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
       "note": "Declaration review only. Historical cash-event coverage and total-return eligibility are unchanged."
+    },
+    "payout_review": {
+      "as_of": "2026-11-26",
+      "records": [
+        {
+          "financial_year": 2023,
+          "dividend_per_share": 4.75,
+          "reported_eps": 13.0,
+          "calculated_payout_pct": 36.5,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2024,
+          "dividend_per_share": 5.5,
+          "reported_eps": 13.28,
+          "calculated_payout_pct": 41.4,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2025,
+          "dividend_per_share": 7.1,
+          "reported_eps": 14.2,
+          "calculated_payout_pct": 50.0,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        }
+      ],
+      "basis": "Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.",
+      "summary": "NCBA\u2019s reported payout rose from about 37% in FY2023 to 41% in FY2024 and 50% in FY2025. More earnings were distributed, making future earnings and capital needs a closer watch item.",
+      "payment_confirmation": {
+        "amount": 2.5,
+        "financial_year": 2025,
+        "type": "interim",
+        "payment_date": "2025-10-02",
+        "state": "issuer_reports_paid",
+        "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+        "note": "Annual-report AGM notice. This single confirmation does not complete the event history or establish individual eligibility."
+      }
     }
   },
   "capabilities": {
@@ -250,5 +290,47 @@
     "The reviewed common-assumption valuation outputs remain unapproved and are not presented as fair value.",
     "Dividend and structural-action history is not assessed as complete; no total-return analysis is enabled.",
     "Market-price history, technical indicators and upside are withheld pending publication-rights clearance."
-  ]
+  ],
+  "review_pass": {
+    "as_of": "2026-11-26",
+    "scope": "All recorded review categories triaged; remaining dependencies explicit",
+    "areas": [
+      {
+        "area": "Dividends",
+        "status": "usable_with_caveats",
+        "finding": "FY2023\u201325 annual amounts matched to reported EPS; FY2022 and full event dates remain open.",
+        "next": "Verify payment status separately from declared annual amounts."
+      },
+      {
+        "area": "Earnings",
+        "status": "usable_with_caveats",
+        "finding": "Reported earnings coverage calculated; recurring earnings not normalized.",
+        "next": "Separate exceptional items and credit-cost movements before a sustainability conclusion."
+      },
+      {
+        "area": "Capital and funding",
+        "status": "open",
+        "finding": "Existing H1 metrics retained; group, bank and insurance capital ratios must not be mixed.",
+        "next": "Match regulatory scope, date and requirements across peers."
+      },
+      {
+        "area": "Valuation",
+        "status": "open",
+        "finding": "BVPS selected for future scenarios; existing TBVPS-based amounts retain their labels. Beta deferred.",
+        "next": "Recalculate from the reviewed model with BVPS and preserve input assumptions."
+      },
+      {
+        "area": "Material developments",
+        "status": "usable_with_caveats",
+        "finding": "Formal notice confirms 66% Nedbank ownership, settlement and resumed trading on 3 November 2026; NCBA remains listed.",
+        "next": "Track actual changes to strategy, distributions and trading liquidity; do not assume benefits."
+      },
+      {
+        "area": "Structural-action history",
+        "status": "open",
+        "finding": "A complete historical corporate-action audit is not established.",
+        "next": "Reconcile all relevant actions before treating the history as exhaustive."
+      }
+    ]
+  }
 }

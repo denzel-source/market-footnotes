@@ -888,6 +888,12 @@ function sourceHtml(source, layer) {
   return refs.map(ref => `<p><a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title || ref.url)} ↗</a></p>`).join('');
 }
 
+function payoutReviewHtml(data) {
+  const review=data.income_return?.payout_review;
+  if(!review)return '';
+  return `<details class="panel"><summary>Dividends in relation to earnings</summary><p>${escapeHtml(review.summary)}</p><div class="bank-pilot-cards">${review.records.map(r=>`<article><h3>FY${r.financial_year}</h3><p>Dividend: KES ${r.dividend_per_share.toFixed(2)} per share</p><p>Reported earnings: KES ${r.reported_eps.toFixed(2)} per share</p><p>Calculated payout: ${Math.round(r.calculated_payout_pct)}%</p><a href="${escapeHtml(r.source_url)}" target="_blank" rel="noopener noreferrer">Annual report ↗</a></article>`).join('')}</div><p>${escapeHtml(review.basis)}</p>${review.payment_confirmation?`<p>The annual report confirms the FY2025 interim dividend of KES 2.50 was paid on 2 October 2025. Other payment dates remain under review.</p>`:''}</details>`;
+}
+
 async function renderCompany(ticker) {
   const data = await loadCompany(ticker);
   const { identity, research, income_return: income } = data;
@@ -906,6 +912,7 @@ async function renderCompany(ticker) {
 <h3>Your reading question</h3><p id="story-question" aria-live="polite"></p><a href="#home">Change your research focus →</a><details><summary>Three terms in plain language</summary><p><strong>Provisions:</strong> an expense recognising expected loan losses; not necessarily cash lost in this period.</p><p><strong>Return on equity:</strong> profit relative to shareholders’ equity. Read it alongside risk and capital strength.</p><p><strong>Fair-value scenario:</strong> an estimate based on assumptions, not a price prediction or guarantee.</p></details><p class="muted">Based on the existing profile, not a fresh filing review. Read the dated evidence and source links below.</p></section>` : ''}
     ${decisionLayerHtml(research.decision_layer)}
     ${sectorContext}
+    ${payoutReviewHtml(data)}
     <div class="content-grid"><div>
       <details class="panel company-disclosure" open><summary><span class="eyebrow">Verified fundamentals</span><h2>${escapeHtml(f.period)} snapshot</h2></summary><div class="disclosure-content"><p class="panel-intro">Reported period ending ${escapeHtml(f.period_end)} · ${escapeHtml(f.verification_status.replaceAll('_',' '))}</p><div class="metric-grid">${Object.entries(f.metrics).map(([key,value]) => `<div class="metric"><span>${escapeHtml(label(key))}</span><strong>${formatValue(key,value,f.currency)}</strong></div>`).join('')}</div></div></details>
       <details class="panel company-disclosure" open><summary><span class="eyebrow">Quality characteristics</span><h2>What the evidence says</h2></summary><div class="disclosure-content"><p class="panel-intro">Sector equivalents are stated explicitly; missing measures remain visible.</p><div class="quality-list">${qualityHtml(research.quality_assessment)}</div></div></details>

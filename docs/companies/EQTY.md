@@ -47,3 +47,27 @@ For each item record: observed date; event date; reporting period; public source
 ## Change log
 
 - 2026-11-25: Created baseline memory from existing site profile. No financial data changed.
+
+## Consolidated review — 26 November 2026
+
+Status meanings: resolved = specified evidence question answered; usable with caveats = bounded evidence available; open = dependency remains. A company pass is not a claim of complete verification.
+
+| Area | Status | Finding | Next requirement |
+| --- | --- | --- | --- |
+| Dividends | usable_with_caveats | FY2022–25 annual dividends matched to reported EPS. | Verify payment status separately from declared annual amounts. |
+| Earnings | usable_with_caveats | Reported earnings coverage calculated; recurring earnings not normalized. | Separate exceptional items and credit-cost movements before a sustainability conclusion. |
+| Capital and funding | open | Existing H1 metrics retained; group, bank and insurance capital ratios must not be mixed. | Match regulatory scope, date and requirements across peers. |
+| Valuation | open | BVPS selected for future scenarios; existing TBVPS-based amounts retain their labels. Beta deferred. | Recalculate from the reviewed model with BVPS and preserve input assumptions. |
+| Material developments | usable_with_caveats | Q3 2026 results available; H1 retained for matched peer comparison. AGM approved insurance expansion subject to regulatory approvals. | Review capital allocation to insurance and reconcile Q3 peer periods. |
+| Structural-action history | open | A complete historical corporate-action audit is not established. | Reconcile all relevant actions before treating the history as exhaustive. |
+
+### Payout calculations
+
+- FY2022: DPS 4 / reported EPS 11.9 = 33.6%. Source: https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf
+- FY2023: DPS 4 / reported EPS 11.12 = 36.0%. Source: https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf
+- FY2024: DPS 4.25 / reported EPS 12.34 = 34.4%. Source: https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf
+- FY2025: DPS 5.75 / reported EPS 19.07 = 30.2%. Source: https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf
+
+Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.
+
+Freshness and developments: https://equitygroupholdings.com/investor-relations/ lists Q3 results dated 17 November 2026. The 24 June AGM announcement approves insurance subsidiaries subject to regulatory approvals; not evidence of operational launch.
