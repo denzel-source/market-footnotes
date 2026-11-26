@@ -172,5 +172,91 @@
   ],
   "income_sources": {
     "KCB": "https://kcbgroup.com/dividends"
+  },
+  "decision_paths": {
+    "business": {
+      "question": "Can these banks sustain returns through tougher lending conditions?",
+      "near": "Watch the next results for profit growth alongside credit costs.",
+      "long": "Look for returns supported by sound lending, funding and capital across several years.",
+      "companies": {
+        "NCBA": [
+          "The profile reports profit growth alongside a larger lending business.",
+          "Expected loan-loss costs are rising.",
+          "Whether earnings growth can absorb credit costs over several periods.",
+          "Profit growth keeps pace with credit costs.",
+          "Loan losses absorb more of the operating improvement."
+        ],
+        "EQTY": [
+          "The H1 snapshot reports strong returns and a lower bad-loan ratio.",
+          "A single reporting period cannot establish lasting resilience.",
+          "Matched coverage and capital measures across the peer group.",
+          "Returns persist alongside sound lending and capital.",
+          "Credit costs rise or capital weakens despite headline profit growth."
+        ],
+        "KCB": [
+          "The profile records improvement in problem loans from FY2025.",
+          "Problem loans remain a material burden.",
+          "Comparable group capital and multi-period credit measures.",
+          "Problem loans improve without weakening coverage or capital.",
+          "Credit losses rise or coverage deteriorates."
+        ]
+      }
+    },
+    "income": {
+      "question": "Can ordinary dividends last without weakening the bank?",
+      "near": "Separate a dividend declaration, eligibility date and confirmed payment.",
+      "long": "Compare ordinary payouts with recurring earnings and capital retained over several years.",
+      "companies": {
+        "NCBA": [
+          "A larger interim dividend has been declared.",
+          "A larger declaration alone does not establish a dependable income stream.",
+          "Verified historical payment dates and a matched earnings record.",
+          "Ordinary payouts remain supported by earnings and capital.",
+          "Credit costs squeeze earnings available for distributions."
+        ],
+        "EQTY": [
+          "The existing profile provides a starting payout record.",
+          "The earnings and dividend records still need to be matched.",
+          "Dividends, attributable earnings and share counts for the same years.",
+          "A matched record shows ordinary payouts supported through weaker years.",
+          "Payouts rise while recurring earnings or capital weaken."
+        ],
+        "KCB": [
+          "Ordinary and special dividends are now separated in the reviewed history.",
+          "NBK-sale special dividends should not set the recurring income expectation.",
+          "Recurring earnings, retained capital and interim payment confirmation.",
+          "Ordinary payouts remain covered after exceptional gains are removed.",
+          "The ordinary payout relies increasingly on exceptional income."
+        ]
+      }
+    },
+    "value": {
+      "question": "What assumptions must hold for the scenario to make sense?",
+      "near": "Check the book-value date and provisional inputs before interpreting the range.",
+      "long": "Test lower sustainable returns and slower growth, as well as the central case.",
+      "companies": {
+        "NCBA": [
+          "A scenario range makes the effect of assumptions visible.",
+          "The existing model uses tangible book value; BVPS is now the chosen basis for future updates.",
+          "Recalculate on BVPS before comparing it with a BVPS-based model.",
+          "The scenario holds up under more cautious assumptions.",
+          "Lower returns materially reduce the modelled range."
+        ],
+        "EQTY": [
+          "The profile separates operating evidence from its candidate valuation.",
+          "A provisional model is not evidence that the shares are cheap.",
+          "Confirm the book-value basis, input dates and required-return assumptions.",
+          "A consistent model remains resilient to less favourable inputs.",
+          "The result depends on optimistic returns or growth."
+        ],
+        "KCB": [
+          "The existing range already uses BVPS, our selected scenario basis.",
+          "Beta remains pending; the proxy makes this an illustration.",
+          "Reconciled latest common equity and shares for the next BVPS refresh.",
+          "The range remains useful when returns and growth are reduced.",
+          "The range changes materially with plausible required-return assumptions."
+        ]
+      }
+    }
   }
 }
