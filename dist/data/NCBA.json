@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-10-28",
+  "publication_as_of": "2026-11-26",
   "publication_state": "publish_with_warning",
   "identity": {
     "ticker": "NCBA",
@@ -28,7 +28,8 @@
         "capital_adequacy_total_pct": 21.7,
         "customer_deposits": 551000000000,
         "total_assets": 739000000000,
-        "tangible_book_value_per_share": 75.5139
+        "tangible_book_value_per_share": 75.5139,
+        "book_value_per_share": 79.8433
       },
       "source": {
         "title": "NCBA Group PLC H1 2026 results release",
@@ -48,7 +49,7 @@
         "unit": "%",
         "state": "pass",
         "sector_equivalent": "H1 return on equity / average equity",
-        "explanation": "Reviewed H1 ROE is 19.0% against the platform’s 15% banking guide. Reporting basis and period must be matched before ranking."
+        "explanation": "Reviewed H1 ROE is 19.0% against the platform\u2019s 15% banking guide. Reporting basis and period must be matched before ranking."
       },
       {
         "characteristic": "Asset quality",
@@ -64,7 +65,7 @@
         "unit": "",
         "state": "review",
         "sector_equivalent": "Capital adequacy, liquidity and deposit funding",
-        "explanation": "These measures are not yet transcribed on a comparable basis for this first public profile; blank values are not treated as a fail."
+        "explanation": "Reported total capital adequacy is 21.7%. Matched group definitions and regulatory benchmarks still need verification; no comparative pass is assigned."
       },
       {
         "characteristic": "Cash conversion",
@@ -86,17 +87,47 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-    "label": "Candidate range — assumptions pending",
-      "method": "justified_ptbv",
-    "valuation_date": "2026-10-07",
+      "label": "BVPS sensitivity \u00b7 beta pending",
+      "method": "justified_pb",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
-    "scenario": {
-      "low": 63.99,
-      "base": 84.79,
-      "high": 113.01
-    },
-    "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
-      "market_price_withheld": true
+      "scenario": {
+        "low": 63.87,
+        "base": 93.9,
+        "high": 127.75
+      },
+      "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+      "market_price_withheld": true,
+      "assumptions": {
+        "book_value_basis": "H1 2026 common equity / issued shares; BVPS includes intangible assets",
+        "bvps": 79.8433,
+        "beta": 0.9,
+        "beta_status": "pending_verification",
+        "risk_free_rate_pct": 12.4,
+        "equity_premium_pct": 6.5,
+        "required_return_pct": 18.25,
+        "terminal_growth_pct": 12.0,
+        "roe_scenarios_pct": [
+          17.0,
+          19.35,
+          22.0
+        ]
+      },
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "Candidate range \u2014 assumptions pending",
+        "method": "justified_ptbv",
+        "valuation_date": "2026-10-07",
+        "currency": "KES",
+        "scenario": {
+          "low": 63.99,
+          "base": 84.79,
+          "high": 113.01
+        },
+        "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
+        "market_price_withheld": true
+      }
     },
     "decision_layer": {
       "status": "active",
@@ -105,7 +136,7 @@
       "current_view": {
         "label": "Strong operating update; transaction and credit risk matter",
         "confidence": "medium_low",
-        "conclusion": "NCBA’s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the pending Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
+        "conclusion": "NCBA\u2019s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the effects of the completed Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
       },
       "evidence_for": [
         {
@@ -175,7 +206,7 @@
       "investor_lenses": {
         "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
         "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
-    "Value": "The KES 63.99–113.01 standalone P/TBV range is candidate-only; assumptions remain unapproved and the Nedbank transaction is excluded."
+        "Value": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
       },
       "judgement_prompt": {
         "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
@@ -186,7 +217,7 @@
           },
           {
             "label": "Earnings persistence",
-            "response": "Prioritize the next period’s income mix and provisioning trend."
+            "response": "Prioritize the next period\u2019s income mix and provisioning trend."
           },
           {
             "label": "Valuation clearance",
@@ -209,9 +240,73 @@
       "coverage_complete": false,
       "verified_event_count": 0,
       "price_series_treatment": "no_adjustment_applied",
-      "note": "Dividend and structural-action history has not been assessed for this company; no adjustment is applied and the record does not imply that no events occurred."
+      "note": "Historical structural-action coverage remains incomplete. The Nedbank ownership transaction is documented separately; no general price-series adjustment is inferred."
     },
-    "events": []
+    "events": [],
+    "declaration_review": {
+      "as_of": "2026-11-25",
+      "status": "partial_review",
+      "financial_year": 2026,
+      "dividend_type": "interim",
+      "declared_kes_per_share": 3.75,
+      "prior_year_interim_kes_per_share": 2.5,
+      "calculated_increase_pct": 50,
+      "amount_state": "issuer_verified",
+      "record_date_state": "primary_verification_pending",
+      "payment_state": "not_verified",
+      "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+      "note": "Declaration review only. Historical cash-event coverage and total-return eligibility are unchanged."
+    },
+    "payout_review": {
+      "as_of": "2026-11-26",
+      "records": [
+        {
+          "financial_year": 2023,
+          "dividend_per_share": 4.75,
+          "reported_eps": 13.0,
+          "calculated_payout_pct": 36.5,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2024,
+          "dividend_per_share": 5.5,
+          "reported_eps": 13.28,
+          "calculated_payout_pct": 41.4,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2025,
+          "dividend_per_share": 7.1,
+          "reported_eps": 14.2,
+          "calculated_payout_pct": 50.0,
+          "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        }
+      ],
+      "basis": "Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.",
+      "summary": "NCBA\u2019s reported payout rose from about 37% in FY2023 to 41% in FY2024 and 50% in FY2025. More earnings were distributed, making future earnings and capital needs a closer watch item.",
+      "payment_confirmation": {
+        "amount": 2.5,
+        "financial_year": 2025,
+        "type": "interim",
+        "payment_date": "2025-10-02",
+        "state": "issuer_reports_paid",
+        "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+        "note": "Annual-report AGM notice. This single confirmation does not complete the event history or establish individual eligibility."
+      }
+    },
+    "submitted_history_review": {
+      "reviewed_at": "2026-11-26",
+      "row_count": 13,
+      "status_counts": {
+        "amount_verified_dates_secondary": 4,
+        "secondary_only": 6,
+        "verified": 3
+      },
+      "note": "Supplied history located and reviewed. Row-level statuses retained in private review notes; secondary dates are leads, not upgraded payment evidence. The 2019 zero-cash/bonus entry requires a separate structural-action check."
+    }
   },
   "capabilities": {
     "fundamentals": "available_h1_2026_with_caveats",
@@ -225,7 +320,7 @@
   },
   "warnings": [
     "H1 2026 results are unaudited.",
-    "The KES 63.99–113.01 standalone valuation range is candidate-only; common assumptions remain unapproved and no market price or upside is published.",
+    "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
     "Dividend-history and structural-action coverage have not been assessed.",
     "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
     "Market-price history, technical signals and upside are withheld pending publication-rights clearance."
@@ -236,5 +331,47 @@
     "The reviewed common-assumption valuation outputs remain unapproved and are not presented as fair value.",
     "Dividend and structural-action history is not assessed as complete; no total-return analysis is enabled.",
     "Market-price history, technical indicators and upside are withheld pending publication-rights clearance."
-  ]
+  ],
+  "review_pass": {
+    "as_of": "2026-11-26",
+    "scope": "All recorded review categories triaged; remaining dependencies explicit",
+    "areas": [
+      {
+        "area": "Dividends",
+        "status": "usable_with_caveats",
+        "finding": "FY2023\u201325 annual amounts matched to reported EPS; FY2022 and full event dates remain open.",
+        "next": "Verify payment status separately from declared annual amounts."
+      },
+      {
+        "area": "Earnings",
+        "status": "usable_with_caveats",
+        "finding": "Reported earnings coverage calculated; recurring earnings not normalized.",
+        "next": "Separate exceptional items and credit-cost movements before a sustainability conclusion."
+      },
+      {
+        "area": "Capital and funding",
+        "status": "open",
+        "finding": "Existing H1 metrics retained; group, bank and insurance capital ratios must not be mixed.",
+        "next": "Match regulatory scope, date and requirements across peers."
+      },
+      {
+        "area": "Valuation",
+        "status": "open",
+        "finding": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
+      },
+      {
+        "area": "Material developments",
+        "status": "usable_with_caveats",
+        "finding": "Formal notice confirms 66% Nedbank ownership, settlement and resumed trading on 3 November 2026; NCBA remains listed.",
+        "next": "Track actual changes to strategy, distributions and trading liquidity; do not assume benefits."
+      },
+      {
+        "area": "Structural-action history",
+        "status": "open",
+        "finding": "A complete historical corporate-action audit is not established.",
+        "next": "Reconcile all relevant actions before treating the history as exhaustive."
+      }
+    ]
+  }
 }

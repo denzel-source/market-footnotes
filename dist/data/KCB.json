@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-10-29",
+  "publication_as_of": "2026-11-26",
   "publication_state": "publish_with_warning",
   "identity": {
     "ticker": "KCB",
@@ -22,7 +22,11 @@
         "common_equity": 357000000000,
         "book_value_per_share": null,
         "tangible_book_value_per_share": null,
-        "gross_npl_ratio_pct": 15.1
+        "gross_npl_ratio_pct": 15.1,
+        "customer_deposits": 1710800000000,
+        "npl_regulatory_coverage_pct": 61.9,
+        "net_loans_to_deposits_pct": 72.5,
+        "cost_of_risk_pct": 1.7
       },
       "source": {
         "title": "KCB Group Plc H1 2026 unaudited investor presentation and financial statements",
@@ -36,6 +40,10 @@
           {
             "title": "KCB Group H1 2026 unaudited financial statements",
             "url": "https://kcbgroup.com/financial-statements"
+          },
+          {
+            "title": "KCB H1 2026 investor presentation, slides 20, 29, 33\u201334 (group metrics; capital slide is subsidiary-specific)",
+            "url": "https://kcbgroup.com/investor-presentations"
           }
         ]
       }
@@ -77,19 +85,19 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "CANDIDATE ONLY · BVPS basis; proxy beta",
+      "label": "SCENARIO \u00b7 BVPS basis; beta pending",
       "method": "justified_pb",
-      "valuation_date": "2026-10-13",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
-      "limitations": "Candidate scenario only; not an approved fair value. It uses FY2025 BVPS of KES 103.1494 instead of TBVPS, with a 3-year adjusted internal-proxy beta of 1.2056 pending an official-index beta. The model uses normalized ROE of 21.1%, a 12.7338% local risk-free rate, a 4.2% mature-market equity premium and 6%–10% terminal-growth sensitivity (8% base). The BVPS basis produces a higher value than a TBVPS basis. Market price and implied upside remain withheld.",
+      "limitations": "Illustrative BVPS-based sensitivity: H1 2026 BVPS KES 111.08. ROE 21.1%; growth 6%, 8%, 10%; risk-free assumption 12.7338%; equity premium 4.2%; provisional proxy beta 1.205623 remains pending. Growth sensitivity is not a probability interval and differs from the ROE sensitivity used for Equity and NCBA. Market price and implied upside remain withheld. Extracted H1 statement totals differ by KES 2 million; visual source confirmation remains open. BVPS uses the explicitly reported shareholders funds line, excluding separately reported minority interests.",
       "market_price_withheld": true,
       "scenario": {
-        "low": 132.03,
-        "base": 137.92,
-        "high": 146.84
+        "low": 142.18,
+        "base": 148.52,
+        "high": 158.13
       },
       "assumptions": {
-        "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494; this scenario uses BVPS instead of tangible book value per share (TBVPS).",
+        "book_value_basis": "H1 2026 consolidated ordinary shareholders funds excluding separately reported minority interests / issued shares at 30 June 2026. BVPS includes intangible assets.",
         "normalized_roe_pct": 21.1,
         "beta": 1.205623,
         "beta_basis": "Adjusted 3-year beta from the internal NSE price proxy; not an official NSE-index beta.",
@@ -99,22 +107,67 @@
           6,
           8,
           10
-        ]
+        ],
+        "beta_status": "pending_verification",
+        "book_value_per_share": 111.0801787821528,
+        "common_equity_kes": 356952024000,
+        "shares_outstanding": 3213462815,
+        "book_value_date": "2026-06-30",
+        "scenario_variable": "terminal growth: 6%, 8%, 10%; ROE fixed at 21.1%"
+      },
+      "sources": [
+        {
+          "title": "KCB H1 2026 financial statements, consolidated shareholders funds line 43; minority interests separately in line 44",
+          "url": "https://kcbgroup.com/financial-statements"
+        },
+        {
+          "title": "KCB shareholder profile, 30 June 2026",
+          "url": "https://kcbgroup.com/shareholder-profile"
+        }
+      ],
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "SCENARIO \u00b7 BVPS basis; beta pending",
+        "method": "justified_pb",
+        "valuation_date": "2026-10-13",
+        "currency": "KES",
+        "limitations": "Illustrative BVPS-based scenario. Uses FY2025 BVPS of KES 103.1494 and the existing provisional internal-proxy beta of 1.2056; beta verification is pending. ROE is 21.1%, the risk-free assumption 12.7338%, equity premium 4.2%, and growth sensitivity 6%\u201310% (8% base). BVPS includes goodwill and other intangible assets. Latest equity/share-count reconciliation remains open. Market price and implied upside remain withheld.",
+        "market_price_withheld": true,
+        "scenario": {
+          "low": 132.03,
+          "base": 137.92,
+          "high": 146.84
+        },
+        "assumptions": {
+          "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494. Selected basis; includes goodwill and other intangible assets.",
+          "normalized_roe_pct": 21.1,
+          "beta": 1.205623,
+          "beta_basis": "Adjusted 3-year beta from the internal NSE price proxy; not an official NSE-index beta.",
+          "risk_free_rate_pct": 12.7338,
+          "mature_market_equity_premium_pct": 4.2,
+          "terminal_growth_sensitivity_pct": [
+            6,
+            8,
+            10
+          ],
+          "beta_status": "pending_verification"
+        }
       }
     },
     "decision_layer": {
       "status": "active",
       "as_of": "2026-10-29",
-      "research_question": "Do KCB’s H1 profitability and improving reported asset quality support a stronger view while valuation and historical income coverage remain unresolved?",
+      "research_question": "Do KCB\u2019s H1 profitability and improving reported asset quality support a stronger view while valuation and historical income coverage remain unresolved?",
       "current_view": {
         "label": "Strong returns; valuation remains provisional",
-        "conclusion": "KCB reported H1 2026 return on average equity of 21.1% and a gross NPL ratio of 15.1%, down from 16.9% at FY2025. A candidate valuation range is now shown using FY2025 BVPS and a provisional internal-proxy beta; it is not an approved fair value, and no current-price comparison is shown. Dividend events are verified, while full historical coverage remains incomplete.",
+        "conclusion": "KCB\u2019s H1 2026 snapshot combines improving problem-loan measures with a remaining credit burden: gross NPL ratio 15.1% and regulatory coverage 61.9%. Ordinary payouts increased in FY2025, while NBK-sale special dividends lifted the total further. Candidate valuation assumptions remain unresolved. Q3 2026 filings are available; this peer comparison deliberately retains H1 until periods are aligned.",
         "confidence": "medium"
       },
       "evidence_for": [
         {
           "title": "Strong verified profitability",
-          "finding": "H1 2026 return on average equity was 21.1%, above the platform’s 15% banking review threshold.",
+          "finding": "H1 2026 return on average equity was 21.1%, above the platform\u2019s 15% banking review threshold.",
           "claim_type": "source_fact",
           "evidence_state": "source_verified",
           "source_refs": [
@@ -168,14 +221,14 @@
         },
         {
           "title": "Candidate valuation uses provisional inputs",
-          "finding": "The displayed KES 132.03–146.84 candidate range uses FY2025 BVPS rather than TBVPS and an adjusted 3-year internal-proxy beta. The range is not approved; H1 TBVPS and an official-index beta remain open.",
+          "finding": "The KES 142.18\u2013158.13 scenario uses FY2025 book value per share (BVPS). BVPS is the selected modelling basis. The existing internal-proxy beta remains pending verification, so this is an illustrative range.",
           "claim_type": "model_assessment",
           "evidence_state": "candidate_pending",
           "source_refs": [
             {
               "kind": "record",
               "title": "Banking common-assumption review",
-              "path": "Banking Review → Batch 1 policy valuation → KCB"
+              "path": "Banking Review \u2192 Batch 1 policy valuation \u2192 KCB"
             }
           ]
         },
@@ -193,7 +246,7 @@
         }
       ],
       "watch_items": [
-        "Verify H1 tangible book value per share and compare it with the BVPS-based sensitivity.",
+        "Monitor new equity and share-count disclosures; the H1 2026 BVPS reconciliation is complete. Tangible book value remains optional.",
         "Resolve the proxy-beta and market-data publication-rights review before treating the candidate range as decision-grade.",
         "Monitor NPL coverage, provisioning and recoveries as credit quality improves.",
         "Extend dividend verification far enough to establish a complete historical window."
@@ -206,7 +259,7 @@
       "investor_lenses": {
         "quality": "H1 profitability remains above the review threshold and reported asset quality improved, but NPLs remain material and should be read with coverage and provisioning.",
         "income": "Recent cash events are verified; historical total return remains ineligible until coverage is complete.",
-        "valuation": "A candidate range is shown using FY2025 BVPS rather than TBVPS and a provisional internal-proxy beta. It is not approved, and no current-price comparison or implied return is shown."
+        "valuation": "A candidate range is shown using H1 2026 BVPS rather than TBVPS and a provisional internal-proxy beta. It is not approved, and no current-price comparison or implied return is shown."
       },
       "judgement_prompt": {
         "question": "What would you require before forming a stronger view on KCB?",
@@ -217,7 +270,7 @@
           },
           {
             "label": "Valuation agreement",
-            "response": "A candidate range is visible, but it uses FY2025 BVPS rather than TBVPS and a proxy beta. I would treat it as provisional until H1 TBVPS, beta evidence and publication rights are resolved."
+            "response": "The range uses book value per share (BVPS), our selected scenario basis. Beta verification is pending; the range remains illustrative while beta and publication rights remain open."
           },
           {
             "label": "Longer dividend history",
@@ -305,14 +358,62 @@
         "subscription_price": null,
         "currency": "KES",
         "include_in_total_return": true,
-        "return_treatment": "Confirmed future cash return",
+        "return_treatment": "Issuer-listed payment date has passed; settlement not independently confirmed",
         "source": {
           "title": "KCB Group dividend history",
           "url": "https://kcbgroup.com/dividends"
         },
         "verification_status": "verified_primary_source"
       }
-    ]
+    ],
+    "historical_review": {
+      "reviewed_on": "2026-11-26",
+      "source_url": "https://kcbgroup.com/dividends",
+      "basis": "Issuer dividend history by financial year, not cash received during calendar year",
+      "annual_records": [
+        {
+          "financial_year": 2022,
+          "ordinary_dps": 2,
+          "special_dps": 0
+        },
+        {
+          "financial_year": 2023,
+          "ordinary_dps": null,
+          "special_dps": null,
+          "note": "Issuer AGM notice dated 1 May 2024 states directors do not recommend a dividend for FY2023.",
+          "decision_source_url": "https://kcbgroup.com/download-report?document=kcb-group-plc-53rd-agm-notice.pdf"
+        },
+        {
+          "financial_year": 2024,
+          "ordinary_dps": 3,
+          "special_dps": 0
+        },
+        {
+          "financial_year": 2025,
+          "ordinary_dps": 4,
+          "special_dps": 3,
+          "total_dps": 7
+        }
+      ],
+      "latest_interim": {
+        "financial_year": 2026,
+        "amount": 3,
+        "book_closure_date": "2026-09-02",
+        "issuer_listed_payment_date": "2026-11-10",
+        "settlement_confirmation": "not_independently_confirmed"
+      },
+      "note": "Amounts and listed dates verified from issuer table; earnings alignment and complete historical coverage remain open.",
+      "earnings_alignment": {
+        "source": "KCB 2025 integrated report, Shareholder Value section",
+        "source_url": "https://www.kcbgroup.com/integrated-reports",
+        "eps_2025_rounded": 20.8,
+        "eps_2024_rounded": 18.7,
+        "ordinary_payout_pct_2025_calculated": 19.2,
+        "total_payout_pct_2025_calculated": 33.7,
+        "ordinary_payout_pct_2024_calculated": 16.0,
+        "note": "Calculated using rounded reported EPS, not normalized recurring earnings. Special dividends linked by issuer to NBK sale. Ratios do not establish future affordability."
+      }
+    }
   },
   "capabilities": {
     "fundamentals": "available",
@@ -325,15 +426,38 @@
     "decision_support": "available"
   },
   "warnings": [
-    "Candidate valuation only: uses FY2025 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
+    "Candidate valuation only: uses H1 2026 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
     "No current price or implied upside is shown while publication-rights review remains open.",
-    "H1 2026 tangible book value per share has not been verified; the displayed scenario uses FY2025 BVPS.",
-    "Three dividend events are verified, but historical coverage is not verified complete.",
-    "Structural-action history is not verified complete."
+    "H1 2026 BVPS is reconciled to issuer shareholders funds and the June share register; required-return assumptions remain provisional.",
+    "Structural-action history is not verified complete.",
+    "Dividend amounts and ordinary/special history have been reviewed; actual-payment and structural-action completeness remain separate open checks.",
+    "Q3 2026 filings are available. Displayed operating metrics remain H1 2026 for matched-period comparison.",
+    "Extracted H1 statement totals differ by KES 2 million; visual source confirmation remains open. BVPS uses the explicitly reported shareholders funds line, excluding separately reported minority interests."
   ],
   "disclosures": [
     "Research information, not investment advice.",
     "Market-price history, technical analysis and implied returns are withheld pending publication-rights review.",
     "The KCB valuation range is a candidate scenario, not an approved fair value; it uses BVPS and a provisional proxy beta."
-  ]
+  ],
+  "review_pass": {
+    "as_of": "2026-11-26",
+    "scope": "All currently recorded KCB research gaps triaged; not all resolved",
+    "completed": [
+      "ordinary_special_payout_split",
+      "fy2023_no_dividend_recommendation",
+      "fy2024_2025_reported_eps_payout_alignment",
+      "h1_group_npl_coverage_and_funding",
+      "h1_2026_common_equity_and_share_count_for_bvps"
+    ],
+    "unresolved": [
+      "actual_interim_settlement",
+      "complete_structural_action_history",
+      "official_index_beta_and_required_return_inputs",
+      "recurring_earnings_normalisation",
+      "matched_peer_capital_definitions",
+      "h1_statement_balance_total_discrepancy_source_check"
+    ],
+    "new_filing": "Q3 2026 available; retain H1 comparison until peer periods reconciled",
+    "modelling_decision": "2026-11-26: User selected BVPS as default scenario basis; TBVPS optional. Beta remains pending; existing proxy retained only for illustrative scenarios."
+  }
 }

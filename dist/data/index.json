@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-11-05",
+  "publication_as_of": "2026-11-26",
   "companies": [
     {
       "ticker": "EQTY",
@@ -21,24 +21,6 @@
       "thesis_state": "Strong returns; valuation remains provisional"
     },
     {
-      "ticker": "ABSA",
-      "company": "Absa Bank Kenya PLC",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Profitability holds; yield pressure remains"
-    },
-    {
-      "ticker": "COOP",
-      "company": "The Co-operative Bank of Kenya Limited",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Strong H1 growth; verify the underlying risk mix"
-    },
-    {
       "ticker": "NCBA",
       "company": "NCBA Group PLC",
       "sector": "Banking",
@@ -46,167 +28,6 @@
       "valuation_state": "candidate_pending",
       "total_return_eligible": false,
       "thesis_state": "Strong operating update; transaction and credit risk matter"
-    },
-    {
-      "ticker": "FMLY",
-      "company": "Family Bank Limited",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Fast H1 expansion; short listed history"
-    },
-    {
-      "ticker": "IMH",
-      "company": "I&M Group PLC",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Profit growth with credit-risk follow-up"
-    },
-    {
-      "ticker": "DTK",
-      "company": "Diamond Trust Bank Kenya Limited",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "H1 profit growth; credit-cost and return watch"
-    },
-    {
-      "ticker": "SBIC",
-      "company": "Stanbic Holdings PLC",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Balance-sheet growth; earnings resilience to test"
-    },
-    {
-      "ticker": "SCBK",
-      "company": "Standard Chartered Bank Kenya Limited",
-      "sector": "Banking",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Strong returns; income pressure to monitor"
-    },
-    {
-      "ticker": "SCOM",
-      "company": "Safaricom PLC",
-      "sector": "Telecommunication",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_assumption_review_and_sotp_build",
-      "total_return_eligible": true,
-      "thesis_state": "Operating thesis strengthens; valuation unfinished"
-    },
-    {
-      "ticker": "BAT",
-      "company": "British American Tobacco Kenya PLC",
-      "sector": "Consumer Staples",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "reviewed_range_assumption_approval_pending",
-      "total_return_eligible": true,
-      "thesis_state": "Income strength, growth tension"
-    },
-    {
-      "ticker": "KEGN",
-      "company": "Kenya Electricity Generating Company PLC (KenGen)",
-      "sector": "Energy & Utilities",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "reviewed_range_project_assumptions_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Cash generation leads; project returns need proof"
-    },
-    {
-      "ticker": "KPLC",
-      "company": "The Kenya Power and Lighting Company PLC",
-      "sector": "Energy & Utilities",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Higher ROE; cash and tariff proof still needed"
-    },
-    {
-      "ticker": "TOTL",
-      "company": "TotalEnergies Marketing Kenya PLC",
-      "sector": "Energy & Utilities",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Cash generation, thin margins"
-    },
-    {
-      "ticker": "EABL",
-      "company": "East African Breweries PLC",
-      "sector": "Consumer Staples",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "deep_review_complete_assumption_approval_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Growth and cash coverage; debt still matters"
-    },
-    {
-      "ticker": "KUKZ",
-      "company": "Kakuzi Plc",
-      "sector": "Agriculture",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_independent_land_and_bearer_plant_valuation",
-      "total_return_eligible": false,
-      "thesis_state": "Diversified assets, earnings under pressure"
-    },
-    {
-      "ticker": "KAPC",
-      "company": "Kapchorua Tea Kenya Plc",
-      "sector": "Agriculture",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_asset_and_normalized_cash_review",
-      "total_return_eligible": false,
-      "thesis_state": "Profit resilient, tea sales shrinking"
-    },
-    {
-      "ticker": "CRWN",
-      "company": "Crown Paints Kenya PLC",
-      "sector": "Industrials & Materials",
-      "publication_state": "publish_with_warning",
-      "thesis_state": "Growth improved; cash and valuation inputs need proof",
-      "valuation_state": "reviewed_range_deep_review_complete_assumption_approval_pending"
-    },
-    {
-      "ticker": "BOC",
-      "company": "BOC Kenya PLC",
-      "sector": "Industrials & Materials",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_operating_cash_requirement_and_forecast_review",
-      "total_return_eligible": false,
-      "thesis_state": "Cash held up; earnings quality is under test"
-    },
-    {
-      "ticker": "CARB",
-      "company": "Carbacid Investments PLC",
-      "sector": "Industrials & Materials",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_peer_multiple_review",
-      "total_return_eligible": false,
-      "thesis_state": "Headline profit rose; core trading weakened"
-    },
-    {
-      "ticker": "CGEN",
-      "company": "Car & General (Kenya) PLC",
-      "sector": "Industrials & Materials",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "reviewed_range_deep_review_complete_assumption_approval_pending",
-      "total_return_eligible": false,
-      "thesis_state": "Growth is strong; earnings mix matters"
-    },
-    {
-      "ticker": "NSE",
-      "company": "Nairobi Securities Exchange PLC",
-      "sector": "Financial Infrastructure",
-      "publication_state": "publish_with_warning",
-      "valuation_state": "candidate_pending_h2_normalization_and_dated_peer_set",
-      "total_return_eligible": false,
-      "thesis_state": "Strong H1; durability to test"
     }
   ]
 }

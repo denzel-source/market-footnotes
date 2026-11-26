@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-10-23",
+  "publication_as_of": "2026-11-26",
   "publication_state": "publish_with_warning",
   "identity": {
     "ticker": "EQTY",
@@ -67,17 +67,47 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "Candidate only — review pending",
-      "method": "justified_ptbv",
-      "valuation_date": "2026-09-30",
+      "label": "BVPS sensitivity \u00b7 beta pending",
+      "method": "justified_pb",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
       "scenario": {
-        "low": 69.68,
-        "base": 106.68,
-        "high": 143.87
+        "low": 77.96,
+        "base": 122.51,
+        "high": 172.62
       },
-      "limitations": "Candidate — blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
-      "market_price_withheld": true
+      "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+      "market_price_withheld": true,
+      "assumptions": {
+        "book_value_basis": "H1 2026 common equity / issued shares; BVPS includes intangible assets",
+        "bvps": 87.9819,
+        "beta": 1.0,
+        "beta_status": "pending_verification",
+        "risk_free_rate_pct": 12.4,
+        "equity_premium_pct": 6.5,
+        "required_return_pct": 18.9,
+        "terminal_growth_pct": 11.0,
+        "roe_scenarios_pct": [
+          18.0,
+          22.0,
+          26.5
+        ]
+      },
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "Candidate only \u2014 review pending",
+        "method": "justified_ptbv",
+        "valuation_date": "2026-09-30",
+        "currency": "KES",
+        "scenario": {
+          "low": 69.68,
+          "base": 106.68,
+          "high": 143.87
+        },
+        "limitations": "Candidate \u2014 blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
+        "market_price_withheld": true
+      }
     },
     "decision_layer": {
       "status": "active",
@@ -116,7 +146,7 @@
         },
         {
           "title": "Income history is usable",
-          "finding": "Four ordinary cash dividends are verified across the current 2022–2026 coverage window, making historical income-return analysis eligible within that window.",
+          "finding": "Four ordinary cash dividends are verified across the current 2022\u20132026 coverage window, making historical income-return analysis eligible within that window.",
           "claim_type": "coverage_assessment",
           "evidence_state": "verified_complete_window",
           "source_refs": [
@@ -169,7 +199,7 @@
       ],
       "investor_lenses": {
         "quality": "Most informative lens today: verified profitability and asset-quality figures are available.",
-        "income": "Relevant within the verified 2022–2026 dividend window; future payments still require fresh evidence.",
+        "income": "Relevant within the verified 2022\u20132026 dividend window; future payments still require fresh evidence.",
         "valuation": "Not decision-grade yet because key assumptions remain pending approval."
       },
       "judgement_prompt": {
@@ -299,7 +329,46 @@
         },
         "verification_status": "verified_primary_source"
       }
-    ]
+    ],
+    "payout_review": {
+      "as_of": "2026-11-26",
+      "records": [
+        {
+          "financial_year": 2022,
+          "dividend_per_share": 4,
+          "reported_eps": 11.9,
+          "calculated_payout_pct": 33.6,
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2023,
+          "dividend_per_share": 4,
+          "reported_eps": 11.12,
+          "calculated_payout_pct": 36.0,
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2024,
+          "dividend_per_share": 4.25,
+          "reported_eps": 12.34,
+          "calculated_payout_pct": 34.4,
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        },
+        {
+          "financial_year": 2025,
+          "dividend_per_share": 5.75,
+          "reported_eps": 19.07,
+          "calculated_payout_pct": 30.2,
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf",
+          "status": "reported_annual_amounts; not payment-date verification"
+        }
+      ],
+      "basis": "Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.",
+      "summary": "Equity\u2019s reported payout was about 30% in FY2025, versus 34% in FY2024. Earnings per share grew faster than the dividend; this supports coverage on reported earnings, not a guarantee of future payments."
+    }
   },
   "capabilities": {
     "fundamentals": "available",
@@ -312,7 +381,7 @@
     "decision_support": "available"
   },
   "warnings": [
-    "Candidate only — review pending",
+    "Candidate only \u2014 review pending",
     "Structural-action history is not verified complete",
     "Some quality characteristics require review or use a sector equivalent"
   ],
@@ -320,5 +389,47 @@
     "Research information, not investment advice.",
     "Market-price history and technical analysis are withheld pending publication-rights clearance.",
     "Candidate valuations are scenarios, not approved fair values."
-  ]
+  ],
+  "review_pass": {
+    "as_of": "2026-11-26",
+    "scope": "All recorded review categories triaged; remaining dependencies explicit",
+    "areas": [
+      {
+        "area": "Dividends",
+        "status": "usable_with_caveats",
+        "finding": "FY2022\u201325 annual dividends matched to reported EPS.",
+        "next": "Verify payment status separately from declared annual amounts."
+      },
+      {
+        "area": "Earnings",
+        "status": "usable_with_caveats",
+        "finding": "Reported earnings coverage calculated; recurring earnings not normalized.",
+        "next": "Separate exceptional items and credit-cost movements before a sustainability conclusion."
+      },
+      {
+        "area": "Capital and funding",
+        "status": "open",
+        "finding": "Existing H1 metrics retained; group, bank and insurance capital ratios must not be mixed.",
+        "next": "Match regulatory scope, date and requirements across peers."
+      },
+      {
+        "area": "Valuation",
+        "status": "open",
+        "finding": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast."
+      },
+      {
+        "area": "Material developments",
+        "status": "usable_with_caveats",
+        "finding": "Q3 2026 results available; H1 retained for matched peer comparison. AGM approved insurance expansion subject to regulatory approvals.",
+        "next": "Review capital allocation to insurance and reconcile Q3 peer periods."
+      },
+      {
+        "area": "Structural-action history",
+        "status": "open",
+        "finding": "A complete historical corporate-action audit is not established.",
+        "next": "Reconcile all relevant actions before treating the history as exhaustive."
+      }
+    ]
+  }
 }

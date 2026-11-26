@@ -711,7 +711,12 @@ async function renderIndustrialComparison() {
 }
 
 async function renderBankingComparison() {
-  return renderSectorComparison(sectorComparisons.banking);
+  const companies = await Promise.all(['NCBA','EQTY','KCB'].map(loadCompany));
+  const evidenceResponse = await fetch('data/banking-evidence.json');
+  if (!evidenceResponse.ok) throw new Error('Comparison evidence could not be loaded. Please retry.');
+  const evidence = await evidenceResponse.json();
+  window.renderBankingReader(companies, () => renderSectorComparison(sectorComparisons.banking), evidence);
+  showView('banking');
 }
 
 function renderCards() {
@@ -883,8 +888,20 @@ function sourceHtml(source, layer) {
   return refs.map(ref => `<p><a class="source-link" href="${escapeHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ref.title || ref.url)} ↗</a></p>`).join('');
 }
 
+function payoutReviewHtml(data) {
+  const review=data.income_return?.payout_review;
+  if(!review)return '';
+  return `<details class="panel"><summary>Dividends in relation to earnings</summary><p>${escapeHtml(review.summary)}</p><div class="bank-pilot-cards">${review.records.map(r=>`<article><h3>FY${r.financial_year}</h3><p>Dividend: KES ${r.dividend_per_share.toFixed(2)} per share</p><p>Reported earnings: KES ${r.reported_eps.toFixed(2)} per share</p><p>Calculated payout: ${Math.round(r.calculated_payout_pct)}%</p><a href="${escapeHtml(r.source_url)}" target="_blank" rel="noopener noreferrer">Annual report ↗</a></article>`).join('')}</div><p>${escapeHtml(review.basis)}</p>${review.payment_confirmation?`<p>The annual report confirms the FY2025 interim dividend of KES 2.50 was paid on 2 October 2025. Other payment dates remain under review.</p>`:''}</details>`;
+}
+
 async function renderCompany(ticker) {
   const data = await loadCompany(ticker);
+  if (['EQTY','KCB','NCBA'].includes(ticker)) {
+    showView('company');
+    document.title = `${ticker} · Market Footnotes`;
+    window.dispatchEvent(new CustomEvent('company-rendered', {detail:data}));
+    return;
+  }
   const { identity, research, income_return: income } = data;
   const f = research.fundamentals;
   const warnings = data.warnings || [];
@@ -894,8 +911,14 @@ async function renderCompany(ticker) {
   const sectorContext = await embeddedSectorHtml(sectorConfig, data, sectorPeers);
   $('#company-page').innerHTML = `
     <header class="company-hero tone-${sectorTone(identity.sector)}"><div><p class="eyebrow">${escapeHtml(identity.sector)} · ${escapeHtml(f.period || 'Period not stated')}</p><h1>${escapeHtml(identity.ticker)}</h1><p class="company-name">${escapeHtml(identity.company)}</p><p class="company-date">Financial period ended ${escapeHtml(formatDate(f.period_end))} · profile updated ${escapeHtml(formatDate(data.publication_as_of))}</p></div><div class="research-banner"><strong>${escapeHtml(publicationLabel(data.publication_state))}</strong><p class="research-key-caveat"><span>Key caveat</span>${escapeHtml(leadingWarning)}</p><details class="research-warning-list"><summary>All open checks (${warnings.length})</summary><ul>${warnings.map(warning => `<li>${escapeHtml(warning)}</li>`).join('')}</ul></details></div></header>
+    ${ticker === 'NCBA' ? `<section class="panel company-story"><p class="eyebrow">The company story · pilot</p><h2>Growing earnings, a tougher credit test</h2><p>NCBA is a banking group. Its lending business earns income from borrowers, but some loans may not be repaid. That makes the quality of growth as important as the growth itself.</p><p>The existing H1 2026 profile reports profit growth of 12.2%, alongside credit-loss provisions of KES 5.2bn, up from KES 3.2bn. The question is whether stronger earnings can keep absorbing those costs.</p><h3>Three questions for your judgement</h3><p>Choose a focus on the homepage to open its guide below. Each lens tests a different part of the case; strength in one does not settle the others.</p>
+<details class="story-lens" data-lens="business"><summary>1. Business resilience · can growth endure?</summary><p><strong>Evidence:</strong> The H1 2026 profile reports 12.2% profit growth, a 10.5% non-performing-loan ratio and 21.7% capital adequacy. Credit-loss provisions rose to KES 5.2bn from KES 3.2bn.</p><p><strong>Interpretation:</strong> Earnings growth is encouraging, but higher provisions make loan quality a separate test. Capital provides a buffer; one period cannot establish resilience.</p><p><strong>Next 12 months:</strong> Compare loan losses, bad loans and coverage on matched reporting periods.</p><p><strong>Longer term:</strong> Test whether recurring income and funding can sustain returns through a weaker credit cycle.</p><p><strong>What changes the view:</strong> Persistent worsening in loan losses without better coverage weakens the case; sustained improvement with stable capital strengthens it.</p></details>
+<details class="story-lens" data-lens="income"><summary>2. Dividend durability · can distributions be sustained?</summary><p><strong>Evidence gap:</strong> This profile has not assessed dividend history. Zero verified events means incomplete research, not that NCBA paid no dividends.</p><p><strong>Interpretation:</strong> Profit growth alone cannot establish dependable income. Distributions also depend on capital needs, payout decisions and earnings quality.</p><p><strong>Next 12 months:</strong> Verify declared amounts, eligibility dates and payment status against issuer notices.</p><p><strong>Longer term:</strong> Compare recurring earnings, payout history and capital retained across several periods.</p><p><strong>What changes the view:</strong> A verified, sustainable payout record would strengthen the income case; pressure on capital or distributions unsupported by recurring earnings would weaken it. Income judgement remains incomplete.</p></details>
+<details class="story-lens" data-lens="value"><summary>3. Valuation · what assumptions support the price?</summary><p><strong>Evidence:</strong> The existing standalone valuation is a candidate dated 7 October 2026. Beta, the equity risk premium, the risk-free-rate source and terminal growth remain unapproved; the transaction is excluded.</p><p><strong>Interpretation:</strong> A candidate model is a set of assumptions, not evidence that the shares are cheap. No price-gap conclusion is supported here.</p><p><strong>Next 12 months:</strong> Validate inputs and a dated market reference before comparing price with scenarios.</p><p><strong>Longer term:</strong> Test sustainable returns against the return investors require, and vary growth and credit-cost assumptions.</p><p><strong>What changes the view:</strong> Verified inputs and sensitivity tests may support a range; small assumption changes causing large value changes reduce confidence. Assess ownership changes separately rather than assuming benefits.</p></details>
+<h3>Your reading question</h3><p id="story-question" aria-live="polite"></p><a href="#home">Change your research focus →</a><details><summary>Three terms in plain language</summary><p><strong>Provisions:</strong> an expense recognising expected loan losses; not necessarily cash lost in this period.</p><p><strong>Return on equity:</strong> profit relative to shareholders’ equity. Read it alongside risk and capital strength.</p><p><strong>Fair-value scenario:</strong> an estimate based on assumptions, not a price prediction or guarantee.</p></details><p class="muted">Based on the existing profile, not a fresh filing review. Read the dated evidence and source links below.</p></section>` : ''}
     ${decisionLayerHtml(research.decision_layer)}
     ${sectorContext}
+    ${payoutReviewHtml(data)}
     <div class="content-grid"><div>
       <details class="panel company-disclosure" open><summary><span class="eyebrow">Verified fundamentals</span><h2>${escapeHtml(f.period)} snapshot</h2></summary><div class="disclosure-content"><p class="panel-intro">Reported period ending ${escapeHtml(f.period_end)} · ${escapeHtml(f.verification_status.replaceAll('_',' '))}</p><div class="metric-grid">${Object.entries(f.metrics).map(([key,value]) => `<div class="metric"><span>${escapeHtml(label(key))}</span><strong>${formatValue(key,value,f.currency)}</strong></div>`).join('')}</div></div></details>
       <details class="panel company-disclosure" open><summary><span class="eyebrow">Quality characteristics</span><h2>What the evidence says</h2></summary><div class="disclosure-content"><p class="panel-intro">Sector equivalents are stated explicitly; missing measures remain visible.</p><div class="quality-list">${qualityHtml(research.quality_assessment)}</div></div></details>
@@ -910,10 +933,13 @@ async function renderCompany(ticker) {
   document.querySelectorAll('#company-page .company-disclosure, #company-page .decision-evidence-disclosure').forEach(disclosure => { disclosure.open = !mobileView; });
   bindDecisionInteractions();
   showView('company');
+  window.dispatchEvent(new CustomEvent('company-rendered', {detail:data}));
 }
 
 async function route() {
   const routeName = location.hash.slice(1).toUpperCase();
+  document.title = ({BANKING:'Three-bank comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
+  if (['ENERGY','STAPLES','AGRICULTURE','INDUSTRIALS'].includes(routeName)) return showView('home');
   if (!routeName || routeName === 'HOME') return showView('home');
   if (routeName === 'SCREENER') {
     try { await renderScreener(); } catch (error) { $('#screener-page').innerHTML = `<p>${escapeHtml(error.message)}</p>`; showView('screener'); }

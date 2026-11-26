@@ -26,10 +26,6 @@
       <a href="#home">Research</a>
       <a href="#screener">Screener</a>
       <a href="#banking">Banking</a>
-      <a href="#energy">Energy</a>
-      <a href="#staples">Consumer staples</a>
-      <a href="#agriculture">Agriculture</a>
-      <a href="#industrials">Industrials &amp; materials</a>
       <a href="#methodology">Methodology</a>
       <span class="as-of">Profile dates shown per company</span>
     </nav>
@@ -40,12 +36,12 @@
       <div class="hero">
         <div>
           <p class="eyebrow">Evidence before confidence</p>
-          <h1>See the company.<br><em>See the uncertainty.</em></h1>
-          <p class="hero-copy">NSE research that turns verified facts into questions, competing evidence and testable judgments—while keeping uncertainty visible.</p>
+          <h1>Understand the business.<br><em>Ask better investing questions.</em></h1>
+          <p class="hero-copy">Understand how Kenyan listed companies earn, what is changing, and what could challenge the investment case. Follow a guided story, then inspect the evidence.</p>
         </div>
         <div class="hero-note">
-          <span id="company-count" class="note-number">23</span>
-          <p>companies in the pilot</p>
+          <span id="company-count" class="note-number">3</span>
+          <p>banks in this focused pilot</p>
           <hr>
           <p class="eyebrow hero-note-eyebrow">A current evidence point · NCBA</p>
           <p class="hero-finding"><strong>H1 profit rose 12.2%</strong>; credit-loss provisions increased to KES 5.2bn from KES 3.2bn.</p>
@@ -54,15 +50,13 @@
         </div>
       </div>
 
-      <section class="recommendation-snapshot" aria-labelledby="recommendation-heading">
-        <div class="recommendation-heading">
-          <div><p class="eyebrow">Current research views</p><h2 id="recommendation-heading">Valuation at a glance</h2></div>
-          <p>Base-case values are compared with dated, delayed reference prices. Open each company for the full range, assumptions and evidence.</p>
-        </div>
-        <div id="recommendation-table" aria-live="polite"><p class="recommendation-loading">Loading reviewed views…</p></div>
-        <p class="recommendation-rule">These are current research views based on the available evidence and valuation scenarios—not action recommendations.</p>
+      <section class="journey panel" aria-labelledby="journey-title">
+        <p class="eyebrow">Start with your question</p><h2 id="journey-title">What are you trying to understand?</h2>
+        <p>Start with one company or compare three banks, using your chosen focus and time horizon.</p>
+        <div class="journey-controls"><label>Research focus<select id="reading-focus"><option value="business">Business resilience</option><option value="income">Dividend durability</option><option value="value">Valuation assumptions</option></select></label><label>Time horizon<select id="reading-horizon"><option value="long">Longer term · 3+ years</option><option value="near">Next 12 months</option></select></label></div>
+        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#banking">Compare three banks →</a><button id="reading-reset" type="button">Reset choices</button></div>
+        <small>These choices guide your reading, not a recommendation. They stay in this page’s memory and reset when you reload.</small>
       </section>
-
       <section class="research-index" aria-labelledby="coverage-heading">
         <div class="section-heading">
           <div><p class="eyebrow">Current coverage</p><h2 id="coverage-heading">Choose a company</h2></div>
@@ -74,70 +68,16 @@
           <button id="company-next" class="carousel-arrow" type="button" aria-label="Next company">→</button>
           <div class="carousel-status">
             <span id="carousel-position" aria-live="polite"></span>
-            <div id="carousel-progress" class="carousel-progress" role="progressbar" aria-label="Company carousel position" aria-valuemin="1" aria-valuemax="23" aria-valuenow="1"><span id="carousel-progress-fill"></span></div>
+            <div id="carousel-progress" class="carousel-progress" role="progressbar" aria-label="Company carousel position" aria-valuemin="1" aria-valuemax="3" aria-valuenow="1"><span id="carousel-progress-fill"></span></div>
             <button id="carousel-play" class="carousel-play" type="button" aria-label="Play company slideshow" aria-pressed="false">Play</button>
           </div>
         </div>
-        <noscript><section class="static-company-index"><p class="eyebrow">Static company index</p><p>The interactive research pages need JavaScript. This list provides company coverage and links to issuer reporting.</p><ul>
-          <li><strong>EQTY · Equity Group Holdings Plc</strong> <span>Banking · Operating evidence leads</span> <a href="https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf" target="_blank" rel="noopener noreferrer">Equity Group official H1 2026 financial statements/results release ↗</a></li>
-          <li><strong>KCB · KCB Group Plc</strong> <span>Banking · Strong returns; valuation remains provisional</span> <a href="https://www.kcbgroup.com/investor-presentations" target="_blank" rel="noopener noreferrer">KCB Group H1 2026 investor presentation ↗</a></li>
-          <li><strong>ABSA · Absa Bank Kenya PLC</strong> <span>Banking · Profitability holds; yield pressure remains</span> <a href="https://www.nse.co.ke/wp-content/uploads/Absa-Bank-Kenya-Plc-%E2%80%93-Unaudited-Group-Results-for-the-Period-Ended-30-June-2026.pdf" target="_blank" rel="noopener noreferrer">Absa Bank Kenya PLC unaudited group results for the period ended 30 June 2026 ↗</a></li>
-          <li><strong>COOP · The Co-operative Bank of Kenya Limited</strong> <span>Banking · Strong H1 growth; verify the underlying risk mix</span> <a href="https://www.co-opbank.co.ke/wp-content/uploads/2026/08/48626-CO-OP-BANK-Q2-2026-FINANCIALS-12-8-26.pdf" target="_blank" rel="noopener noreferrer">Co-operative Bank of Kenya H1 2026 unaudited financial statements and investor presentation ↗</a></li>
-          <li><strong>NCBA · NCBA Group PLC</strong> <span>Banking · Strong operating update; transaction and credit risk matter</span> <a href="https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/" target="_blank" rel="noopener noreferrer">NCBA Group PLC H1 2026 results release ↗</a></li>
-          <li><strong>FMLY · Family Bank Limited</strong> <span>Banking · Fast H1 expansion; short listed history</span> <a href="https://familybank.co.ke/?p=10994" target="_blank" rel="noopener noreferrer">Family Bank H1 2026 results announcement ↗</a></li>
-          <li><strong>IMH · I&amp;M Group PLC</strong> <span>Banking · Profit growth with credit-risk follow-up</span> <a href="https://www.imbankgroup.com/investor-relations/" target="_blank" rel="noopener noreferrer">I&amp;M Group investor relations — HY 2026 results ↗</a></li>
-          <li><strong>DTK · Diamond Trust Bank Kenya Limited</strong> <span>Banking · H1 profit growth; credit-cost and return watch</span> <a href="https://dtbk.dtbafrica.com/news/dtb-group-books-37-growth-in-h1-results-pre-tax-profit-rising-to-kshs-9-8-billion" target="_blank" rel="noopener noreferrer">DTB Group H1 2026 results release ↗</a></li>
-          <li><strong>SBIC · Stanbic Holdings PLC</strong> <span>Banking · Balance-sheet growth; earnings resilience to test</span> <a href="https://www.stanbicbank.co.ke/static_file/Kenya/Downloadable%20files/Stanbic%20Holdings%20PLC/Financials/2026/Stanbic%20Holdings%20Plc%20H1%202026%20Financial%20Results.pdf" target="_blank" rel="noopener noreferrer">Stanbic Holdings PLC H1 2026 results and presentation ↗</a></li>
-          <li><strong>SCBK · Standard Chartered Bank Kenya Limited</strong> <span>Banking · Strong returns; income pressure to monitor</span> <a href="https://www.sc.com/ke/investor-relations/" target="_blank" rel="noopener noreferrer">Standard Chartered Kenya investor relations — H1 2026 results ↗</a></li>
-          <li><strong>SCOM · Safaricom PLC</strong> <span>Telecommunication · Growth and cash verified; valuation assumptions open</span> <a href="https://www.safaricom.co.ke/images/Downloads/FY26-Earnings-Booklet-2026-7th-May-2026.pdf" target="_blank" rel="noopener noreferrer">Safaricom FY2026 results booklet ↗</a></li>
-          <li><strong>BAT · British American Tobacco Kenya PLC</strong> <span>Consumer Staples · Income strength, growth tension</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>KEGN · Kenya Electricity Generating Company PLC (KenGen)</strong> <span>Energy &amp; Utilities · Cash generation leads; project returns need proof</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>KPLC · The Kenya Power and Lighting Company PLC</strong> <span>Energy &amp; Utilities · Higher ROE; cash and tariff proof still needed</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>TOTL · TotalEnergies Marketing Kenya PLC</strong> <span>Energy &amp; Utilities · Cash generation, thin margins</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>EABL · East African Breweries PLC</strong> <span>Consumer Staples · Growth and cash coverage; debt still matters</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>KUKZ · Kakuzi Plc</strong> <span>Agriculture · Diversified assets, earnings under pressure</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>KAPC · Kapchorua Tea Kenya Plc</strong> <span>Agriculture · Profit resilient, tea sales shrinking</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>CRWN · Crown Paints Kenya PLC</strong> <span>Industrials &amp; Materials · Revenue improved; cash flow needs follow-through</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>BOC · BOC Kenya PLC</strong> <span>Industrials &amp; Materials · Cash held up; earnings quality is under test</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>CARB · Carbacid Investments PLC</strong> <span>Industrials &amp; Materials · Earnings rose; operating cash weakened</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>CGEN · Car &amp; General (Kenya) PLC</strong> <span>Industrials &amp; Materials · Growth is strong; earnings mix matters</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-          <li><strong>NSE · Nairobi Securities Exchange PLC</strong> <span>Financial Infrastructure · Strong H1; durability to test</span> <a href="#" target="_blank" rel="noopener noreferrer">Issuer reporting ↗</a></li>
-        </ul></section></noscript>
+<noscript><p>This guided pilot needs JavaScript. Research covers NCBA, Equity and KCB. Source reports: <a href="https://ncbagroup.com/investor-relations/">NCBA</a>, <a href="https://equitygroupholdings.com/investor-relations/">Equity</a>, <a href="https://kcbgroup.com/financial-statements">KCB</a>.</p></noscript>
       </section>
 
-      <section class="screener-entry" aria-labelledby="screener-entry-heading">
-        <div>
-          <p class="eyebrow">Explore the evidence</p>
-          <h2 id="screener-entry-heading">Narrow the universe without hiding the caveats.</h2>
-        </div>
-        <div>
-          <p>Filter the 23-company research set by sector, quality lens, evidence state and income-return readiness. Every match explains why it appeared; no overall rank or recommendation is produced.</p>
-          <a href="#screener">Open the quality screener →</a>
-        </div>
-      </section>
-
-      <section class="sector-index" aria-labelledby="sector-index-heading">
-        <div><p class="eyebrow">Go wider when useful</p><h2 id="sector-index-heading">Sector comparisons</h2></div>
-        <div class="sector-index-links">
-          <a data-sector-tone="banking" href="#banking"><span>01</span>Banking <b>10 reviewed counters · compact views →</b></a>
-          <a data-sector-tone="energy" href="#energy"><span>02</span>Energy &amp; utilities <b>KEGN · KPLC →</b></a>
-          <a data-sector-tone="staples" href="#staples"><span>03</span>Consumer staples <b>EABL · BAT →</b></a>
-          <a data-sector-tone="agriculture" href="#agriculture"><span>04</span>Agriculture <b>KUKZ · KAPC →</b></a>
-          <a data-sector-tone="industrials" href="#industrials"><span>05</span>Industrials &amp; materials <b>CRWN · BOC · CARB · CGEN →</b></a>
-        </div>
-      </section>
-
-      <section class="principles">
-        <p class="eyebrow">Reading guide</p>
-        <div class="principle-grid">
-          <article><span>01</span><h3>Facts</h3><p>Issuer-sourced figures retain their reporting period and verification state.</p></article>
-          <article><span>02</span><h3>Judgement</h3><p>Every active thesis states its conclusion, competing evidence and level of confidence.</p></article>
-          <article><span>03</span><h3>Tests</h3><p>Readers can see what evidence would strengthen, weaken or invalidate the current view.</p></article>
-        </div>
-      </section>
-
+      <details class="panel wider-research"><summary>Explore the three-bank research tools</summary><p><a href="#screener">Filter the pilot companies →</a> · <a href="#banking">Compare the three banks →</a></p><p>Valuation scenarios sit within each company story, alongside their assumptions. Coverage of other companies will return after this pilot.</p></details>
       <section class="feedback-cta" aria-labelledby="feedback-heading">
-        <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>Tell us what you came to learn, what felt unclear or missing, and what would help you judge the evidence. Feedback is optional; the form does not ask for your email.</p></div>
+        <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>Could you explain how these banks differ? Tell us which section helped, what remained unclear, and what evidence you still need. Feedback is optional; the form does not ask for your email.</p></div>
         <a class="feedback-link" href="https://forms.gle/uE35e9rHM5a6S6NP6" target="_blank" rel="noopener noreferrer">Share feedback <span aria-hidden="true">↗</span></a>
       </section>
     </section>
@@ -206,5 +146,9 @@
     </div>
   </details>
   <script src="app.js" defer></script>
+<script src="banking-reader.js"></script>
+<script src="ncba-reader.js"></script>
+<script src="pilot-reader.js"></script>
+<script src="journey.js"></script>
 </body>
 </html>
