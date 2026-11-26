@@ -3,13 +3,58 @@ const compact = new Intl.NumberFormat('en-KE', { notation: 'compact', maximumFra
 let indexData = null;
 const cache = new Map();
 const GA_MEASUREMENT_ID = 'G-6GSN8RJFT2';
-const ANALYTICS_CONSENT_KEY = 'nse-research-lab.analytics-consent';
+const LEGACY_ANALYTICS_CONSENT_KEY = 'nse-research-lab.analytics-consent';
+const ANALYTICS_CONSENT_KEY = 'market-footnotes.analytics-consent.v2';
+let vercelAnalyticsLoaded = false;
+let vercelAnalyticsLoading = false;
+let lastVercelPath = '';
+let sessionAnalyticsConsent = null;
 let analyticsLoaded = false;
 let previousPageLocation = '';
 const $ = (selector) => document.querySelector(selector);
 
 function analyticsConsent() {
-  try { return localStorage.getItem(ANALYTICS_CONSENT_KEY); } catch { return null; }
+  if (sessionAnalyticsConsent) return sessionAnalyticsConsent;
+  try {
+    const current = localStorage.getItem(ANALYTICS_CONSENT_KEY);
+    if (current) return current;
+    // Preserve earlier refusals; ask earlier GA-only consenters about the new provider.
+    return localStorage.getItem(LEGACY_ANALYTICS_CONSENT_KEY) === 'denied' ? 'denied' : null;
+  } catch { return null; }
+}
+
+// Hash navigation is reported as named virtual pages; no free-text URL data is sent.
+function vercelPagePath() {
+  const route = window.location.hash.slice(1).toUpperCase();
+  return ({NCBA:'/company/NCBA', EQTY:'/company/EQTY', KCB:'/company/KCB',
+    BANKING:'/banking', SCREENER:'/screener', METHODOLOGY:'/methodology'})[route] || '/';
+}
+function sendVercelPageView() {
+  if (!vercelAnalyticsLoaded || analyticsConsent() !== 'granted') return;
+  const path = vercelPagePath();
+  if (lastVercelPath === path) return;
+  lastVercelPath = path;
+  window.va('pageview', {path, route:path});
+}
+function startVercelAnalytics() {
+  if (analyticsConsent() !== 'granted') return;
+  if (vercelAnalyticsLoaded) { sendVercelPageView(); return; }
+  if (vercelAnalyticsLoading) return;
+  vercelAnalyticsLoading = true;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', event => {
+    if (analyticsConsent() !== 'granted') return null;
+    const url = new URL(event.url, window.location.origin);
+    url.search = ''; url.hash = '';
+    return {...event, url:url.href};
+  });
+  const script = document.createElement('script');
+  script.src = '/_vercel/insights/script.js';
+  script.defer = true;
+  script.dataset.disableAutoTrack = '1';
+  script.onload = () => { vercelAnalyticsLoaded = true; sendVercelPageView(); };
+  script.onerror = () => { vercelAnalyticsLoading = false; script.remove(); };
+  document.head.appendChild(script);
 }
 
 function sendAnalyticsPageView() {
@@ -23,7 +68,9 @@ function sendAnalyticsPageView() {
 }
 
 function startAnalytics() {
+  startVercelAnalytics();
   if (analyticsLoaded) {
+    window.gtag?.('consent', 'update', {analytics_storage:'granted'});
     window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
     sendAnalyticsPageView();
     return;
@@ -50,12 +97,15 @@ function clearAnalyticsCookies() {
 }
 
 function setAnalyticsConsent(choice) {
+  sessionAnalyticsConsent = choice;
   try { localStorage.setItem(ANALYTICS_CONSENT_KEY, choice); } catch {}
   $('#analytics-consent').hidden = true;
   if (choice === 'granted') startAnalytics();
   else {
     window[`ga-disable-${GA_MEASUREMENT_ID}`] = true;
     clearAnalyticsCookies();
+    lastVercelPath = '';
+    window.gtag?.('consent', 'update', {analytics_storage:'denied'});
   }
 }
 
@@ -975,4 +1025,5 @@ $('#back-button').addEventListener('click', () => location.hash = 'home');
 document.querySelectorAll('[data-home]').forEach(button => button.addEventListener('click', () => location.hash = 'home'));
 window.addEventListener('hashchange', route);
 window.addEventListener('hashchange', sendAnalyticsPageView);
+window.addEventListener('hashchange', sendVercelPageView);
 fetch('data/index.json').then(response => response.json()).then(data => { indexData = data; renderCards(); renderRecommendationSnapshot().catch(() => { const host=$('#recommendation-table'); if (host) host.innerHTML='<p class="recommendation-loading">The reviewed views could not be loaded.</p>'; }); route(); });
