@@ -26,10 +26,6 @@
       <a href="#home">Research</a>
       <a href="#screener">Screener</a>
       <a href="#banking">Banking</a>
-      <a href="#energy">Energy</a>
-      <a href="#staples">Consumer staples</a>
-      <a href="#agriculture">Agriculture</a>
-      <a href="#industrials">Industrials &amp; materials</a>
       <a href="#methodology">Methodology</a>
       <span class="as-of">Profile dates shown per company</span>
     </nav>
@@ -41,7 +37,7 @@
         <div>
           <p class="eyebrow">Evidence before confidence</p>
           <h1>Understand the business.<br><em>Ask better investing questions.</em></h1>
-          <p class="hero-copy">Explore Kenyan listed companies: how they earn, what is changing, and what could challenge the investment case. Start with a story, then inspect the evidence. For individuals building confidence and analysts testing a view.</p>
+          <p class="hero-copy">Understand how Kenyan listed companies earn, what is changing, and what could challenge the investment case. Follow a guided story, then inspect the evidence.</p>
         </div>
         <div class="hero-note">
           <span id="company-count" class="note-number">23</span>
@@ -56,20 +52,11 @@
 
       <section class="journey panel" aria-labelledby="journey-title">
         <p class="eyebrow">Start with your question</p><h2 id="journey-title">What are you trying to understand?</h2>
-        <p>Try a guided reading of NCBA, then explore the wider research set.</p>
+        <p>Start with one company or compare three banks, using your chosen focus and time horizon.</p>
         <div class="journey-controls"><label>Research focus<select id="reading-focus"><option value="business">Business resilience</option><option value="income">Dividend durability</option><option value="value">Valuation assumptions</option></select></label><label>Time horizon<select id="reading-horizon"><option value="long">Longer term · 3+ years</option><option value="near">Next 12 months</option></select></label></div>
-        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#screener">Explore all companies</a><button id="reading-reset" type="button">Reset choices</button></div>
+        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#banking">Compare three banks →</a><button id="reading-reset" type="button">Reset choices</button></div>
         <small>These choices guide your reading, not a recommendation. They stay in this page’s memory and reset when you reload.</small>
       </section>
-      <section class="recommendation-snapshot" aria-labelledby="recommendation-heading">
-        <div class="recommendation-heading">
-          <div><p class="eyebrow">Current research views</p><h2 id="recommendation-heading">Valuation at a glance</h2></div>
-          <p>Base-case values are compared with dated, delayed reference prices. Open each company for the full range, assumptions and evidence.</p>
-        </div>
-        <div id="recommendation-table" aria-live="polite"><p class="recommendation-loading">Loading reviewed views…</p></div>
-        <p class="recommendation-rule">These are current research views based on the available evidence and valuation scenarios—not action recommendations.</p>
-      </section>
-
       <section class="research-index" aria-labelledby="coverage-heading">
         <div class="section-heading">
           <div><p class="eyebrow">Current coverage</p><h2 id="coverage-heading">Choose a company</h2></div>
@@ -112,7 +99,7 @@
         </ul></section></noscript>
       </section>
 
-      <section class="screener-entry" aria-labelledby="screener-entry-heading">
+      <details class="panel wider-research"><summary>Explore wider coverage and research tools</summary><p>These pages retain the earlier research format while the guided experience expands.</p>      <section class="screener-entry" aria-labelledby="screener-entry-heading">
         <div>
           <p class="eyebrow">Explore the evidence</p>
           <h2 id="screener-entry-heading">Narrow the universe without hiding the caveats.</h2>
@@ -126,7 +113,7 @@
       <section class="sector-index" aria-labelledby="sector-index-heading">
         <div><p class="eyebrow">Go wider when useful</p><h2 id="sector-index-heading">Sector comparisons</h2></div>
         <div class="sector-index-links">
-          <a data-sector-tone="banking" href="#banking"><span>01</span>Banking <b>10 reviewed counters · compact views →</b></a>
+          <a data-sector-tone="banking" href="#banking"><span>01</span>Banking <b>NCBA · Equity · KCB guided comparison →</b></a>
           <a data-sector-tone="energy" href="#energy"><span>02</span>Energy &amp; utilities <b>KEGN · KPLC →</b></a>
           <a data-sector-tone="staples" href="#staples"><span>03</span>Consumer staples <b>EABL · BAT →</b></a>
           <a data-sector-tone="agriculture" href="#agriculture"><span>04</span>Agriculture <b>KUKZ · KAPC →</b></a>
@@ -134,14 +121,16 @@
         </div>
       </section>
 
-      <section class="principles">
-        <p class="eyebrow">Reading guide</p>
-        <div class="principle-grid">
-          <article><span>01</span><h3>Facts</h3><p>Issuer-sourced figures retain their reporting period and verification state.</p></article>
-          <article><span>02</span><h3>Judgement</h3><p>Every active thesis states its conclusion, competing evidence and level of confidence.</p></article>
-          <article><span>03</span><h3>Tests</h3><p>Readers can see what evidence would strengthen, weaken or invalidate the current view.</p></article>
+      <section class="recommendation-snapshot" aria-labelledby="recommendation-heading">
+        <div class="recommendation-heading">
+          <div><p class="eyebrow">Current research views</p><h2 id="recommendation-heading">Valuation at a glance</h2></div>
+          <p>Base-case values are compared with dated, delayed reference prices. Open each company for the full range, assumptions and evidence.</p>
         </div>
+        <div id="recommendation-table" aria-live="polite"><p class="recommendation-loading">Loading reviewed views…</p></div>
+        <p class="recommendation-rule">These are current research views based on the available evidence and valuation scenarios—not action recommendations.</p>
       </section>
+
+      </details>
 
       <section class="feedback-cta" aria-labelledby="feedback-heading">
         <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>Tell us what you came to learn, what felt unclear or missing, and what would help you judge the evidence. Feedback is optional; the form does not ask for your email.</p></div>

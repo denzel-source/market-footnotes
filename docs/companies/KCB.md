@@ -84,3 +84,9 @@ Workflow from now on: process the whole company backlog in one pass; record reso
 ## BVPS scenario decision — 26 November 2026
 
 User selected BVPS as the default book-value basis for scenario work. TBVPS reconciliation is optional future research, not a prerequisite for these scenarios. Label P/B and BVPS accurately; retain source date, common-equity scope and share-count checks. Do not relabel existing TBVPS calculations as BVPS without recalculating. Beta verification is deferred and remains pending; existing proxy inputs are illustrative, not newly verified. KCB already uses BVPS, so its scenario amounts are unchanged. Latest BVPS reconciliation remains open.
+
+## 2026-11-26 — H1 BVPS reconciliation
+
+Supersedes the FY2025 BVPS references above. Consolidated shareholders funds KES 356,952,024,000 already exclude minority interests; June issued shares 3,213,462,815. BVPS 111.080179. Existing ROE and growth sensitivity retained, giving KES 142.18 / 148.52 / 158.13. See research/notebooks/KCB_BVPS_reviewed.ipynb. Beta remains deferred. Q3 update and matched capital definitions remain open. Sources: issuer financial-statements and shareholder-profile pages.
+
+2026-11-26: Guided homepage hierarchy refreshed; see [shared framework](../VALUATION-FRAMEWORK.md). KCB H1 BVPS refreshed but extracted statement balance-total discrepancy (KES 2m) remains open; beta deferred. Production unchanged.

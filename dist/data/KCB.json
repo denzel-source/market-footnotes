@@ -87,17 +87,17 @@
       "state": "candidate_pending",
       "label": "SCENARIO \u00b7 BVPS basis; beta pending",
       "method": "justified_pb",
-      "valuation_date": "2026-10-13",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
-      "limitations": "Illustrative BVPS-based scenario. Uses FY2025 BVPS of KES 103.1494 and the existing provisional internal-proxy beta of 1.2056; beta verification is pending. ROE is 21.1%, the risk-free assumption 12.7338%, equity premium 4.2%, and growth sensitivity 6%\u201310% (8% base). BVPS includes goodwill and other intangible assets. Latest equity/share-count reconciliation remains open. Market price and implied upside remain withheld.",
+      "limitations": "Illustrative BVPS-based sensitivity: H1 2026 BVPS KES 111.08. ROE 21.1%; growth 6%, 8%, 10%; risk-free assumption 12.7338%; equity premium 4.2%; provisional proxy beta 1.205623 remains pending. Growth sensitivity is not a probability interval and differs from the ROE sensitivity used for Equity and NCBA. Market price and implied upside remain withheld. Extracted H1 statement totals differ by KES 2 million; visual source confirmation remains open. BVPS uses the explicitly reported shareholders funds line, excluding separately reported minority interests.",
       "market_price_withheld": true,
       "scenario": {
-        "low": 132.03,
-        "base": 137.92,
-        "high": 146.84
+        "low": 142.18,
+        "base": 148.52,
+        "high": 158.13
       },
       "assumptions": {
-        "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494. Selected basis; includes goodwill and other intangible assets.",
+        "book_value_basis": "H1 2026 consolidated ordinary shareholders funds excluding separately reported minority interests / issued shares at 30 June 2026. BVPS includes intangible assets.",
         "normalized_roe_pct": 21.1,
         "beta": 1.205623,
         "beta_basis": "Adjusted 3-year beta from the internal NSE price proxy; not an official NSE-index beta.",
@@ -108,7 +108,51 @@
           8,
           10
         ],
-        "beta_status": "pending_verification"
+        "beta_status": "pending_verification",
+        "book_value_per_share": 111.0801787821528,
+        "common_equity_kes": 356952024000,
+        "shares_outstanding": 3213462815,
+        "book_value_date": "2026-06-30",
+        "scenario_variable": "terminal growth: 6%, 8%, 10%; ROE fixed at 21.1%"
+      },
+      "sources": [
+        {
+          "title": "KCB H1 2026 financial statements, consolidated shareholders funds line 43; minority interests separately in line 44",
+          "url": "https://kcbgroup.com/financial-statements"
+        },
+        {
+          "title": "KCB shareholder profile, 30 June 2026",
+          "url": "https://kcbgroup.com/shareholder-profile"
+        }
+      ],
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "SCENARIO \u00b7 BVPS basis; beta pending",
+        "method": "justified_pb",
+        "valuation_date": "2026-10-13",
+        "currency": "KES",
+        "limitations": "Illustrative BVPS-based scenario. Uses FY2025 BVPS of KES 103.1494 and the existing provisional internal-proxy beta of 1.2056; beta verification is pending. ROE is 21.1%, the risk-free assumption 12.7338%, equity premium 4.2%, and growth sensitivity 6%\u201310% (8% base). BVPS includes goodwill and other intangible assets. Latest equity/share-count reconciliation remains open. Market price and implied upside remain withheld.",
+        "market_price_withheld": true,
+        "scenario": {
+          "low": 132.03,
+          "base": 137.92,
+          "high": 146.84
+        },
+        "assumptions": {
+          "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494. Selected basis; includes goodwill and other intangible assets.",
+          "normalized_roe_pct": 21.1,
+          "beta": 1.205623,
+          "beta_basis": "Adjusted 3-year beta from the internal NSE price proxy; not an official NSE-index beta.",
+          "risk_free_rate_pct": 12.7338,
+          "mature_market_equity_premium_pct": 4.2,
+          "terminal_growth_sensitivity_pct": [
+            6,
+            8,
+            10
+          ],
+          "beta_status": "pending_verification"
+        }
       }
     },
     "decision_layer": {
@@ -177,7 +221,7 @@
         },
         {
           "title": "Candidate valuation uses provisional inputs",
-          "finding": "The KES 132.03\u2013146.84 scenario uses FY2025 book value per share (BVPS). BVPS is the selected modelling basis. The existing internal-proxy beta remains pending verification, so this is an illustrative range.",
+          "finding": "The KES 142.18\u2013158.13 scenario uses FY2025 book value per share (BVPS). BVPS is the selected modelling basis. The existing internal-proxy beta remains pending verification, so this is an illustrative range.",
           "claim_type": "model_assessment",
           "evidence_state": "candidate_pending",
           "source_refs": [
@@ -202,7 +246,7 @@
         }
       ],
       "watch_items": [
-        "Reconcile the latest reported common equity and share count to refresh BVPS; tangible book value is an optional later refinement.",
+        "Monitor new equity and share-count disclosures; the H1 2026 BVPS reconciliation is complete. Tangible book value remains optional.",
         "Resolve the proxy-beta and market-data publication-rights review before treating the candidate range as decision-grade.",
         "Monitor NPL coverage, provisioning and recoveries as credit quality improves.",
         "Extend dividend verification far enough to establish a complete historical window."
@@ -215,7 +259,7 @@
       "investor_lenses": {
         "quality": "H1 profitability remains above the review threshold and reported asset quality improved, but NPLs remain material and should be read with coverage and provisioning.",
         "income": "Recent cash events are verified; historical total return remains ineligible until coverage is complete.",
-        "valuation": "A candidate range is shown using FY2025 BVPS rather than TBVPS and a provisional internal-proxy beta. It is not approved, and no current-price comparison or implied return is shown."
+        "valuation": "A candidate range is shown using H1 2026 BVPS rather than TBVPS and a provisional internal-proxy beta. It is not approved, and no current-price comparison or implied return is shown."
       },
       "judgement_prompt": {
         "question": "What would you require before forming a stronger view on KCB?",
@@ -226,7 +270,7 @@
           },
           {
             "label": "Valuation agreement",
-            "response": "The range uses book value per share (BVPS), our selected scenario basis. Beta verification is pending; the range remains illustrative while the latest BVPS inputs and publication rights are checked."
+            "response": "The range uses book value per share (BVPS), our selected scenario basis. Beta verification is pending; the range remains illustrative while beta and publication rights remain open."
           },
           {
             "label": "Longer dividend history",
@@ -382,12 +426,13 @@
     "decision_support": "available"
   },
   "warnings": [
-    "Candidate valuation only: uses FY2025 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
+    "Candidate valuation only: uses H1 2026 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
     "No current price or implied upside is shown while publication-rights review remains open.",
-    "The scenario uses FY2025 BVPS. Updating it requires reconciled common equity and share count; TBVPS is not required for this scenario.",
+    "H1 2026 BVPS is reconciled to issuer shareholders funds and the June share register; required-return assumptions remain provisional.",
     "Structural-action history is not verified complete.",
     "Dividend amounts and ordinary/special history have been reviewed; actual-payment and structural-action completeness remain separate open checks.",
-    "Q3 2026 filings are available. Displayed operating metrics remain H1 2026 for matched-period comparison."
+    "Q3 2026 filings are available. Displayed operating metrics remain H1 2026 for matched-period comparison.",
+    "Extracted H1 statement totals differ by KES 2 million; visual source confirmation remains open. BVPS uses the explicitly reported shareholders funds line, excluding separately reported minority interests."
   ],
   "disclosures": [
     "Research information, not investment advice.",
@@ -401,15 +446,16 @@
       "ordinary_special_payout_split",
       "fy2023_no_dividend_recommendation",
       "fy2024_2025_reported_eps_payout_alignment",
-      "h1_group_npl_coverage_and_funding"
+      "h1_group_npl_coverage_and_funding",
+      "h1_2026_common_equity_and_share_count_for_bvps"
     ],
     "unresolved": [
       "actual_interim_settlement",
       "complete_structural_action_history",
-      "latest_common_equity_and_share_count_for_bvps",
       "official_index_beta_and_required_return_inputs",
       "recurring_earnings_normalisation",
-      "matched_peer_capital_definitions"
+      "matched_peer_capital_definitions",
+      "h1_statement_balance_total_discrepancy_source_check"
     ],
     "new_filing": "Q3 2026 available; retain H1 comparison until peer periods reconciled",
     "modelling_decision": "2026-11-26: User selected BVPS as default scenario basis; TBVPS optional. Beta remains pending; existing proxy retained only for illustrative scenarios."

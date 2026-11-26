@@ -18,3 +18,5 @@ For each proposed feature record the reader problem, evidence/feedback, hypothes
 - 2026-11-25: Replaced prompt-only personalisation with a company-wide overview for all profiles: focus/horizon-specific interpretation, selected reported metrics, evidence gaps and next checks. Relevant supporting disclosures open first; all warnings remain accessible and full research can be expanded. No scores or suitability recommendations. Visual and interaction QA remains required.
 
 - 2026-11-25: Simplified company entry to one takeaway, one judgement question and one next step. Figures, rationale, risks, company story and full research are now on-demand disclosures. Focus and horizon still drive the opening view; no evidence removed.
+
+2026-11-26: Guided homepage hierarchy refreshed; see [shared framework](VALUATION-FRAMEWORK.md). KCB H1 BVPS refreshed but extracted statement balance-total discrepancy (KES 2m) remains open; beta deferred. Production unchanged.

@@ -609,3 +609,16 @@ footer { padding: 28px clamp(22px,5vw,72px); border-top: 1px solid var(--line); 
 .scenario-figure{margin:18px 0;padding:16px;background:#edf2ee;border-radius:10px}.scenario-figure figcaption{font-weight:700;margin-bottom:16px}.scenario-row{display:grid;grid-template-columns:40px minmax(30px,1fr) 125px;gap:10px;align-items:center;margin:16px 0}.scenario-track{height:14px;background:#d3ded6;border-radius:4px;overflow:hidden}.scenario-track>span{display:block;height:100%;background:#315c4e}.scenario-row strong{font-size:.95rem}.scenario-row small{display:block;font-size:.7rem;font-weight:400}.scenario-figure>p{font-size:.8rem}@media(max-width:400px){.scenario-figure{padding:10px}.scenario-row{grid-template-columns:30px minmax(20px,1fr) 110px;gap:6px}}
 
 .bank-pilot-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.bank-pilot-cards article{padding:16px;border:1px solid #ced9d1;border-radius:10px;overflow-wrap:anywhere}@media(max-width:700px){.bank-pilot-cards{grid-template-columns:1fr}}
+
+/* Guided layout refresh: secondary tools stay optional. */
+.wider-research > summary {font-size:1.15rem;font-weight:600;cursor:pointer;}
+.wider-research .recommendation-snapshot {margin-bottom:0;}
+.reader-steps {max-width:100%;min-width:0;}
+.journey-controls > *, .bank-pilot-cards > *, .company-carousel-stage {min-width:0;}
+@media(max-width:600px){
+ .reader-steps {display:flex;flex-wrap:nowrap;overflow-x:auto;padding-bottom:.5rem;}
+ .reader-steps button {flex:0 0 auto;max-width:12rem;white-space:normal;}
+ .journey-actions {display:flex;flex-wrap:wrap;gap:.8rem;}
+ .wider-research {padding:1rem;}
+ .wider-research .section-heading,.wider-research .recommendation-heading {display:block;}
+}

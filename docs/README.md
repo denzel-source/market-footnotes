@@ -37,3 +37,5 @@ Use branch `redevelopment-guided-research` and draft PR #1. Vercel deploys this 
 - [SCBK — Standard Chartered Bank Kenya Limited](companies/SCBK.md)
 - [SCOM — Safaricom PLC](companies/SCOM.md)
 - [TOTL — TotalEnergies Marketing Kenya PLC](companies/TOTL.md)
+
+- [Valuation and layout transition framework](VALUATION-FRAMEWORK.md)
