@@ -327,7 +327,8 @@
           "financial_year": 2023,
           "ordinary_dps": null,
           "special_dps": null,
-          "note": "No row on issuer history; do not infer zero without results confirmation."
+          "note": "Issuer AGM notice dated 1 May 2024 states directors do not recommend a dividend for FY2023.",
+          "decision_source_url": "https://kcbgroup.com/download-report?document=kcb-group-plc-53rd-agm-notice.pdf"
         },
         {
           "financial_year": 2024,
@@ -348,7 +349,17 @@
         "issuer_listed_payment_date": "2026-11-10",
         "settlement_confirmation": "not_independently_confirmed"
       },
-      "note": "Amounts and listed dates verified from issuer table; earnings alignment and complete historical coverage remain open."
+      "note": "Amounts and listed dates verified from issuer table; earnings alignment and complete historical coverage remain open.",
+      "earnings_alignment": {
+        "source": "KCB 2025 integrated report, Shareholder Value section",
+        "source_url": "https://www.kcbgroup.com/integrated-reports",
+        "eps_2025_rounded": 20.8,
+        "eps_2024_rounded": 18.7,
+        "ordinary_payout_pct_2025_calculated": 19.2,
+        "total_payout_pct_2025_calculated": 33.7,
+        "ordinary_payout_pct_2024_calculated": 16.0,
+        "note": "Calculated using rounded reported EPS, not normalized recurring earnings. Special dividends linked by issuer to NBK sale. Ratios do not establish future affordability."
+      }
     }
   },
   "capabilities": {

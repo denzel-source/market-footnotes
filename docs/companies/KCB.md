@@ -56,3 +56,9 @@ For each item record: observed date; event date; reporting period; public source
 ### 2026-11-26 primary-source review
 
 Read https://kcbgroup.com/dividends . FY2025 ordinary DPS = 2 interim + 2 final = 4; specials = 2 + 1 = 3; total = 7. FY2024 ordinary = 1.5 + 1.5 = 3; FY2022 = 1 + 1 = 2. No 2023 row: absence is not proof of zero. Interim 2026 amount 3, books 2 September, issuer-listed payment 10 November. Date verified; independent settlement confirmation unresolved. Stored separately from event coverage; did not upgrade total-return eligibility. Next: annual-report attributable EPS, capital and 2023 distribution decision.
+
+### 2026-11-26 earnings alignment
+
+Read FY2025 integrated report Shareholder Value section through issuer report listing https://www.kcbgroup.com/integrated-reports . Report gives rounded EPS 20.80 (2025), 18.70 (2024), ordinary DPS 4 and special DPS 3 linked to NBK sale; reported total payout approximately 34%. Calculations: 4/20.80 = 19.2% ordinary; 7/20.80 = 33.7% total; 3/18.70 = 16.0% FY2024. Rounded EPS used deliberately; not a recurring-profit normalization. Capital headroom and disposal-accounting impacts remain to be assessed before sustainability conclusions.
+
+- FY2023 decision verified from 53rd AGM notice dated 1 May 2024: directors recommend no dividend for the financial year. Source: https://kcbgroup.com/download-report?document=kcb-group-plc-53rd-agm-notice.pdf . Replaces inference from missing dividend-table row; not a claim about cash received in calendar 2023.
