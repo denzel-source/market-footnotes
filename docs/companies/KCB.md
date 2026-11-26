@@ -62,3 +62,21 @@ Read https://kcbgroup.com/dividends . FY2025 ordinary DPS = 2 interim + 2 final 
 Read FY2025 integrated report Shareholder Value section through issuer report listing https://www.kcbgroup.com/integrated-reports . Report gives rounded EPS 20.80 (2025), 18.70 (2024), ordinary DPS 4 and special DPS 3 linked to NBK sale; reported total payout approximately 34%. Calculations: 4/20.80 = 19.2% ordinary; 7/20.80 = 33.7% total; 3/18.70 = 16.0% FY2024. Rounded EPS used deliberately; not a recurring-profit normalization. Capital headroom and disposal-accounting impacts remain to be assessed before sustainability conclusions.
 
 - FY2023 decision verified from 53rd AGM notice dated 1 May 2024: directors recommend no dividend for the financial year. Source: https://kcbgroup.com/download-report?document=kcb-group-plc-53rd-agm-notice.pdf . Replaces inference from missing dividend-table row; not a claim about cash received in calendar 2023.
+
+## Consolidated pass — 26 November 2026
+
+| Area | Outcome | Remaining requirement |
+| --- | --- | --- |
+| Dividend history | FY2022–25 amounts reviewed; FY2023 no-dividend recommendation sourced; ordinary and special split established | Actual payment evidence and structural history remain distinct from declarations |
+| Earnings/payout | FY2024 and FY2025 ratios calculated using rounded reported EPS | Reconcile recurring earnings and disposal accounting before calling payouts sustainable |
+| Credit quality | H1 group NPL 15.1%, regulatory coverage 61.9%; cost of risk 1.7% sourced to H1 presentation slides 20/33 | Align peer definitions; do not equate collateral-inclusive coverage with cash provisions |
+| Funding | H1 deposits KES 1,710.8bn; net loans/deposits 72.5% | Peer scope alignment and multi-period resilience analysis |
+| Capital | Presentation slide 29 gives subsidiary-specific ratios; not a group measure | Keep group comparison cell missing until equivalent group ratio is reconciled; do not substitute KCB Kenya |
+| TBVPS | H1 statement accessible; presentation combines fixed/intangible assets | Reconcile attributable equity, intangible deductions, minority interests and shares before populating TBVPS; no unsupported deduction |
+| Valuation | Existing inputs remain a proxy sensitivity, not approved fair value | Official-index beta, required-return construction, growth assumptions and rights review cannot be cleared by issuer results alone |
+| Structural actions | No complete corporate-action audit established | Stable share counts in selected years do not prove absence of actions |
+| Freshness | Q3 2026 statements and presentation now listed | Separate latest-company update from matched H1 peer comparison |
+
+Sources accessed: https://kcbgroup.com/financial-statements (H1 and Q3 2026 statements), https://kcbgroup.com/investor-presentations (H1 slides 20, 29, 33, 34), previously recorded AGM/annual/dividend sources. Public metrics added only where group identity and period were clear. No inaccessible document requires a user upload at this stage. Remaining issues are reconciliation/model choices rather than merely missing links.
+
+Workflow from now on: process the whole company backlog in one pass; record resolved/partial/blocked outcomes, then update data, company narrative and sector comparison together. Stop for user input only where needed; do not require a new prompt per finding.

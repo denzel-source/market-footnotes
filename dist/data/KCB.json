@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1",
-  "publication_as_of": "2026-10-29",
+  "publication_as_of": "2026-11-26",
   "publication_state": "publish_with_warning",
   "identity": {
     "ticker": "KCB",
@@ -22,7 +22,11 @@
         "common_equity": 357000000000,
         "book_value_per_share": null,
         "tangible_book_value_per_share": null,
-        "gross_npl_ratio_pct": 15.1
+        "gross_npl_ratio_pct": 15.1,
+        "customer_deposits": 1710800000000,
+        "npl_regulatory_coverage_pct": 61.9,
+        "net_loans_to_deposits_pct": 72.5,
+        "cost_of_risk_pct": 1.7
       },
       "source": {
         "title": "KCB Group Plc H1 2026 unaudited investor presentation and financial statements",
@@ -36,6 +40,10 @@
           {
             "title": "KCB Group H1 2026 unaudited financial statements",
             "url": "https://kcbgroup.com/financial-statements"
+          },
+          {
+            "title": "KCB H1 2026 investor presentation, slides 20, 29, 33\u201334 (group metrics; capital slide is subsidiary-specific)",
+            "url": "https://kcbgroup.com/investor-presentations"
           }
         ]
       }
@@ -108,7 +116,7 @@
       "research_question": "Do KCB\u2019s H1 profitability and improving reported asset quality support a stronger view while valuation and historical income coverage remain unresolved?",
       "current_view": {
         "label": "Strong returns; valuation remains provisional",
-        "conclusion": "KCB reported H1 2026 return on average equity of 21.1% and a gross NPL ratio of 15.1%, down from 16.9% at FY2025. A candidate valuation range is now shown using FY2025 BVPS and a provisional internal-proxy beta; it is not an approved fair value, and no current-price comparison is shown. Dividend events are verified, while full historical coverage remains incomplete.",
+        "conclusion": "KCB\u2019s H1 2026 snapshot combines improving problem-loan measures with a remaining credit burden: gross NPL ratio 15.1% and regulatory coverage 61.9%. Ordinary payouts increased in FY2025, while NBK-sale special dividends lifted the total further. Candidate valuation assumptions remain unresolved. Q3 2026 filings are available; this peer comparison deliberately retains H1 until periods are aligned.",
         "confidence": "medium"
       },
       "evidence_for": [
@@ -305,7 +313,7 @@
         "subscription_price": null,
         "currency": "KES",
         "include_in_total_return": true,
-        "return_treatment": "Confirmed future cash return",
+        "return_treatment": "Issuer-listed payment date has passed; settlement not independently confirmed",
         "source": {
           "title": "KCB Group dividend history",
           "url": "https://kcbgroup.com/dividends"
@@ -376,12 +384,32 @@
     "Candidate valuation only: uses FY2025 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
     "No current price or implied upside is shown while publication-rights review remains open.",
     "H1 2026 tangible book value per share has not been verified; the displayed scenario uses FY2025 BVPS.",
-    "Three dividend events are verified, but historical coverage is not verified complete.",
-    "Structural-action history is not verified complete."
+    "Structural-action history is not verified complete.",
+    "Dividend amounts and ordinary/special history have been reviewed; actual-payment and structural-action completeness remain separate open checks.",
+    "Q3 2026 filings are available. Displayed operating metrics remain H1 2026 for matched-period comparison."
   ],
   "disclosures": [
     "Research information, not investment advice.",
     "Market-price history, technical analysis and implied returns are withheld pending publication-rights review.",
     "The KCB valuation range is a candidate scenario, not an approved fair value; it uses BVPS and a provisional proxy beta."
-  ]
+  ],
+  "review_pass": {
+    "as_of": "2026-11-26",
+    "scope": "All currently recorded KCB research gaps triaged; not all resolved",
+    "completed": [
+      "ordinary_special_payout_split",
+      "fy2023_no_dividend_recommendation",
+      "fy2024_2025_reported_eps_payout_alignment",
+      "h1_group_npl_coverage_and_funding"
+    ],
+    "unresolved": [
+      "actual_interim_settlement",
+      "complete_structural_action_history",
+      "attributable_tangible_book_reconciliation",
+      "official_index_beta_and_required_return_inputs",
+      "recurring_earnings_normalisation",
+      "matched_peer_capital_definitions"
+    ],
+    "new_filing": "Q3 2026 available; retain H1 comparison until peer periods reconciled"
+  }
 }

@@ -119,8 +119,8 @@
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
-          "value": null,
-          "state": "missing",
+          "value": 1710800000000,
+          "state": "reported_definition_check",
           "period": "H1 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
@@ -139,7 +139,7 @@
     "KCB": "Candidate uses FY2025 ordinary book value and a provisional beta, unlike the tangible-book inputs of the other two."
   },
   "findings": {
-    "business": "Equity reports higher ROE and a lower gross bad-loan ratio in this snapshot. This supports prioritising its operating evidence for further review, not declaring it safer: matched capital, provisioning coverage and metric definitions are missing.",
+    "business": "KCB\u2019s H1 gross bad-loan ratio fell to 15.1%, with regulatory coverage of 61.9%, but remains above Equity and NCBA in this snapshot. Equity reports the highest ROE and lowest gross bad-loan ratio; matched provisioning and capital definitions are still needed before judging relative safety. KCB Q3 filings are available but are not mixed into this H1 comparison.",
     "income": "Equity offers the clearest multi-year payout sequence in the existing records. NCBA provides a confirmed increase in its interim declaration; KCB combines ordinary and special events. These records support different follow-up questions, not an income ranking.",
     "value": "None of the three candidate models supports a dependable relative-value ranking yet. KCB\u2019s book-value basis and input period differ; comparing raw per-share ranges would be misleading."
   },

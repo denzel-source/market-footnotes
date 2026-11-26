@@ -6,8 +6,8 @@ Framework: question → required evidence → source → comparison impact → a
 
 | ID | Scope | Required addition | Evidence needed / acceptance test | Priority | Status |
 | --- | --- | --- | --- | --- | --- |
-| KCB-01 | KCB income | Resolve interim payment status | Issuer/exchange evidence distinguishes declaration, scheduled date and actual payment; do not infer payment from elapsed date | 1 | Open |
-| KCB-02 | KCB income | Complete ordinary vs special history | FY2022–FY2025 amounts tagged by financial year and payout type, with sources and coverage gaps | 1 | Open |
+| KCB-01 | KCB income | Resolve interim payment status | Issuer/exchange evidence distinguishes declaration, scheduled date and actual payment; do not infer payment from elapsed date | 1 | Partly resolved: issuer date verified; settlement unconfirmed |
+| KCB-02 | KCB income | Complete ordinary vs special history | FY2022–FY2025 amounts tagged by financial year and payout type, with sources and coverage gaps | 1 | Amounts reviewed; payment/coverage caveats retained |
 | NCBA-01 | NCBA income | Verify historical dividend dates | Reconcile supplied CSV against issuer notices; preserve amount/date verification separately | 1 | Partly reviewed |
 | EQTY-01 | Equity income | Match payout record to earnings | FY2022–FY2025 dividends aligned with attributable earnings/EPS and share basis | 1 | Open |
 | BANK-01 | Three-bank income comparison | Assess payout sustainability | Matched ordinary dividends, attributable earnings, payout ratios and retained capital; specials excluded from recurring baseline | 1 | Blocked by company evidence |
@@ -26,3 +26,5 @@ For each resolved item append the source, reporting period, date reviewed, affec
 - 2026-11-26: KCB-01 partly resolved: issuer-listed 10 November payment date confirmed, independent settlement remains open. KCB-02 partly resolved: ordinary/special totals reconstructed for FY2022, FY2024 and FY2025; FY2023 absence requires confirmation. Next phase aligns attributable EPS and capital before sustainability conclusions.
 
 - 2026-11-26: KCB FY2023 no-dividend recommendation sourced to AGM notice. FY2024/FY2025 payout ratios calculated using rounded reported EPS; ordinary/special split sourced to annual report. Recurring-earnings normalization and capital headroom remain open; no sustainability clearance.
+
+- 2026-11-26: Completed consolidated KCB gap triage; see company record for every category and unresolved dependency. Added group coverage/funding evidence, preserved missing group capital/TBVPS, and flagged Q3 availability without mixing peer periods. Company-level passes are now the default work unit.
