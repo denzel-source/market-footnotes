@@ -1,0 +1,24 @@
+# Research backlog
+
+Updated 2026-11-26. Manual tracker; not automatic monitoring. Working notes stay outside the published dist directory. Company records: docs/companies/. Sector record: docs/BANKING-PILOT.md. Public comparison inventory: dist/data/banking-evidence.json.
+
+Framework: question → required evidence → source → comparison impact → acceptance test → status → dated decision.
+
+| ID | Scope | Required addition | Evidence needed / acceptance test | Priority | Status |
+| --- | --- | --- | --- | --- | --- |
+| KCB-01 | KCB income | Resolve interim payment status | Issuer/exchange evidence distinguishes declaration, scheduled date and actual payment; do not infer payment from elapsed date | 1 | Open |
+| KCB-02 | KCB income | Complete ordinary vs special history | FY2022–FY2025 amounts tagged by financial year and payout type, with sources and coverage gaps | 1 | Open |
+| NCBA-01 | NCBA income | Verify historical dividend dates | Reconcile supplied CSV against issuer notices; preserve amount/date verification separately | 1 | Partly reviewed |
+| EQTY-01 | Equity income | Match payout record to earnings | FY2022–FY2025 dividends aligned with attributable earnings/EPS and share basis | 1 | Open |
+| BANK-01 | Three-bank income comparison | Assess payout sustainability | Matched ordinary dividends, attributable earnings, payout ratios and retained capital; specials excluded from recurring baseline | 1 | Blocked by company evidence |
+| BANK-02 | Three-bank resilience | Align return and loan-risk definitions | ROE annualisation, equity basis, group scope, problem-loan classification and provision coverage reconciled | 1 | Open |
+| BANK-03 | Three-bank capital | Fill comparable capital and funding measures | Same reporting dates and group/bank scope; no missing value treated as zero | 2 | Open |
+| BANK-04 | Three-bank valuation | Align model bases | Ordinary vs tangible book, input dates and required-return assumptions identified and reconciled | 2 | Open |
+| NCBA-02 | NCBA ownership | Assess post-acquisition implications | Public issuer disclosures on strategy, capital/distributions and ownership; separate confirmed changes from hypotheses | 2 | Open |
+| SITE-01 | Guided pages | Complete browser/mobile QA | Navigation, focus/horizon, chart, source links and narrow-screen overflow checked | 1 | Pending |
+
+For each resolved item append the source, reporting period, date reviewed, affected company/sector fields and decision. Update company data and sector findings together. Record rejected or insufficient evidence; do not erase the question. Complete this pilot's high-priority gaps before adding another comparable group, unless a new event changes priority.
+
+## Change log
+
+- 2026-11-26: Centralised company and sector dependencies. Moved KCB payment-refresh language out of the public income comparison; retained verification task KCB-01. No payment status upgraded.
