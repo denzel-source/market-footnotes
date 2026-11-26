@@ -85,11 +85,11 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "CANDIDATE ONLY \u00b7 BVPS basis; proxy beta",
+      "label": "SCENARIO \u00b7 BVPS basis; beta pending",
       "method": "justified_pb",
       "valuation_date": "2026-10-13",
       "currency": "KES",
-      "limitations": "Candidate scenario only; not an approved fair value. It uses FY2025 BVPS of KES 103.1494 instead of TBVPS, with a 3-year adjusted internal-proxy beta of 1.2056 pending an official-index beta. The model uses normalized ROE of 21.1%, a 12.7338% local risk-free rate, a 4.2% mature-market equity premium and 6%\u201310% terminal-growth sensitivity (8% base). The BVPS basis produces a higher value than a TBVPS basis. Market price and implied upside remain withheld.",
+      "limitations": "Illustrative BVPS-based scenario. Uses FY2025 BVPS of KES 103.1494 and the existing provisional internal-proxy beta of 1.2056; beta verification is pending. ROE is 21.1%, the risk-free assumption 12.7338%, equity premium 4.2%, and growth sensitivity 6%\u201310% (8% base). BVPS includes goodwill and other intangible assets. Latest equity/share-count reconciliation remains open. Market price and implied upside remain withheld.",
       "market_price_withheld": true,
       "scenario": {
         "low": 132.03,
@@ -97,7 +97,7 @@
         "high": 146.84
       },
       "assumptions": {
-        "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494; this scenario uses BVPS instead of tangible book value per share (TBVPS).",
+        "book_value_basis": "FY2025 book value per share (BVPS), KES 103.1494. Selected basis; includes goodwill and other intangible assets.",
         "normalized_roe_pct": 21.1,
         "beta": 1.205623,
         "beta_basis": "Adjusted 3-year beta from the internal NSE price proxy; not an official NSE-index beta.",
@@ -107,7 +107,8 @@
           6,
           8,
           10
-        ]
+        ],
+        "beta_status": "pending_verification"
       }
     },
     "decision_layer": {
@@ -176,7 +177,7 @@
         },
         {
           "title": "Candidate valuation uses provisional inputs",
-          "finding": "The displayed KES 132.03\u2013146.84 candidate range uses FY2025 BVPS rather than TBVPS and an adjusted 3-year internal-proxy beta. The range is not approved; H1 TBVPS and an official-index beta remain open.",
+          "finding": "The KES 132.03\u2013146.84 scenario uses FY2025 book value per share (BVPS). BVPS is the selected modelling basis. The existing internal-proxy beta remains pending verification, so this is an illustrative range.",
           "claim_type": "model_assessment",
           "evidence_state": "candidate_pending",
           "source_refs": [
@@ -201,7 +202,7 @@
         }
       ],
       "watch_items": [
-        "Verify H1 tangible book value per share and compare it with the BVPS-based sensitivity.",
+        "Reconcile the latest reported common equity and share count to refresh BVPS; tangible book value is an optional later refinement.",
         "Resolve the proxy-beta and market-data publication-rights review before treating the candidate range as decision-grade.",
         "Monitor NPL coverage, provisioning and recoveries as credit quality improves.",
         "Extend dividend verification far enough to establish a complete historical window."
@@ -225,7 +226,7 @@
           },
           {
             "label": "Valuation agreement",
-            "response": "A candidate range is visible, but it uses FY2025 BVPS rather than TBVPS and a proxy beta. I would treat it as provisional until H1 TBVPS, beta evidence and publication rights are resolved."
+            "response": "The range uses book value per share (BVPS), our selected scenario basis. Beta verification is pending; the range remains illustrative while the latest BVPS inputs and publication rights are checked."
           },
           {
             "label": "Longer dividend history",
@@ -383,7 +384,7 @@
   "warnings": [
     "Candidate valuation only: uses FY2025 BVPS instead of TBVPS and a provisional internal-proxy beta; it is not an approved fair value.",
     "No current price or implied upside is shown while publication-rights review remains open.",
-    "H1 2026 tangible book value per share has not been verified; the displayed scenario uses FY2025 BVPS.",
+    "The scenario uses FY2025 BVPS. Updating it requires reconciled common equity and share count; TBVPS is not required for this scenario.",
     "Structural-action history is not verified complete.",
     "Dividend amounts and ordinary/special history have been reviewed; actual-payment and structural-action completeness remain separate open checks.",
     "Q3 2026 filings are available. Displayed operating metrics remain H1 2026 for matched-period comparison."
@@ -405,11 +406,12 @@
     "unresolved": [
       "actual_interim_settlement",
       "complete_structural_action_history",
-      "attributable_tangible_book_reconciliation",
+      "latest_common_equity_and_share_count_for_bvps",
       "official_index_beta_and_required_return_inputs",
       "recurring_earnings_normalisation",
       "matched_peer_capital_definitions"
     ],
-    "new_filing": "Q3 2026 available; retain H1 comparison until peer periods reconciled"
+    "new_filing": "Q3 2026 available; retain H1 comparison until peer periods reconciled",
+    "modelling_decision": "2026-11-26: User selected BVPS as default scenario basis; TBVPS optional. Beta remains pending; existing proxy retained only for illustrative scenarios."
   }
 }

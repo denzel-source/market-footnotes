@@ -80,3 +80,7 @@ Read FY2025 integrated report Shareholder Value section through issuer report li
 Sources accessed: https://kcbgroup.com/financial-statements (H1 and Q3 2026 statements), https://kcbgroup.com/investor-presentations (H1 slides 20, 29, 33, 34), previously recorded AGM/annual/dividend sources. Public metrics added only where group identity and period were clear. No inaccessible document requires a user upload at this stage. Remaining issues are reconciliation/model choices rather than merely missing links.
 
 Workflow from now on: process the whole company backlog in one pass; record resolved/partial/blocked outcomes, then update data, company narrative and sector comparison together. Stop for user input only where needed; do not require a new prompt per finding.
+
+## BVPS scenario decision — 26 November 2026
+
+User selected BVPS as the default book-value basis for scenario work. TBVPS reconciliation is optional future research, not a prerequisite for these scenarios. Label P/B and BVPS accurately; retain source date, common-equity scope and share-count checks. Do not relabel existing TBVPS calculations as BVPS without recalculating. Beta verification is deferred and remains pending; existing proxy inputs are illustrative, not newly verified. KCB already uses BVPS, so its scenario amounts are unchanged. Latest BVPS reconciliation remains open.

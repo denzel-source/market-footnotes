@@ -28,3 +28,7 @@ For each resolved item append the source, reporting period, date reviewed, affec
 - 2026-11-26: KCB FY2023 no-dividend recommendation sourced to AGM notice. FY2024/FY2025 payout ratios calculated using rounded reported EPS; ordinary/special split sourced to annual report. Recurring-earnings normalization and capital headroom remain open; no sustainability clearance.
 
 - 2026-11-26: Completed consolidated KCB gap triage; see company record for every category and unresolved dependency. Added group coverage/funding evidence, preserved missing group capital/TBVPS, and flagged Q3 availability without mixing peer periods. Company-level passes are now the default work unit.
+
+## BVPS scenario decision — 26 November 2026
+
+User selected BVPS as the default book-value basis for scenario work. TBVPS reconciliation is optional future research, not a prerequisite for these scenarios. Label P/B and BVPS accurately; retain source date, common-equity scope and share-count checks. Do not relabel existing TBVPS calculations as BVPS without recalculating. Beta verification is deferred and remains pending; existing proxy inputs are illustrative, not newly verified. KCB already uses BVPS, so its scenario amounts are unchanged. Latest BVPS reconciliation remains open.
