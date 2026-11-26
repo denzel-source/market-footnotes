@@ -96,3 +96,12 @@ Status meanings: resolved = specified evidence question answered; usable with ca
 Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.
 
 Payment evidence: annual-report AGM notice says FY2025 interim KES 2.50 paid 2 October 2025. Completion evidence: https://ncbagroup.com/wp-content/uploads/2026/11/Partial-Pro-Rata-Offer-by-Nedbank-Group-Limited-to-Acquire-Circa-66-of-NCBA-Group-PLCs-Issued-Share-Capital-.pdf . Prefer formal 4 November notice specifying settlement 3 November over promotional October completion language. Economic effects remain hypotheses.
+
+### BVPS recalculation — 26 November 2026
+Executed research/notebooks/NCBA_BVPS_reviewed.ipynb. BVPS: 79.8433
+Required return (provisional): 18.25 %
+low 63.87 KES/share
+base 93.9 KES/share
+high 127.75 KES/share
+
+Replaces prior range with explicitly defined deterministic ROE sensitivity, not a mechanical rename of TBVPS. Original model archived in profile previous_model. Beta pending.

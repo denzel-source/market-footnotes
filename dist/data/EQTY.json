@@ -67,17 +67,47 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "Candidate only \u2014 review pending",
-      "method": "justified_ptbv",
-      "valuation_date": "2026-09-30",
+      "label": "BVPS sensitivity \u00b7 beta pending",
+      "method": "justified_pb",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
       "scenario": {
-        "low": 69.68,
-        "base": 106.68,
-        "high": 143.87
+        "low": 77.96,
+        "base": 122.51,
+        "high": 172.62
       },
-      "limitations": "Candidate \u2014 blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
-      "market_price_withheld": true
+      "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+      "market_price_withheld": true,
+      "assumptions": {
+        "book_value_basis": "H1 2026 common equity / issued shares; BVPS includes intangible assets",
+        "bvps": 87.9819,
+        "beta": 1.0,
+        "beta_status": "pending_verification",
+        "risk_free_rate_pct": 12.4,
+        "equity_premium_pct": 6.5,
+        "required_return_pct": 18.9,
+        "terminal_growth_pct": 11.0,
+        "roe_scenarios_pct": [
+          18.0,
+          22.0,
+          26.5
+        ]
+      },
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "Candidate only \u2014 review pending",
+        "method": "justified_ptbv",
+        "valuation_date": "2026-09-30",
+        "currency": "KES",
+        "scenario": {
+          "low": 69.68,
+          "base": 106.68,
+          "high": 143.87
+        },
+        "limitations": "Candidate \u2014 blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
+        "market_price_withheld": true
+      }
     },
     "decision_layer": {
       "status": "active",
@@ -385,8 +415,8 @@
       {
         "area": "Valuation",
         "status": "open",
-        "finding": "BVPS selected for future scenarios; existing TBVPS-based amounts retain their labels. Beta deferred.",
-        "next": "Recalculate from the reviewed model with BVPS and preserve input assumptions."
+        "finding": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast."
       },
       {
         "area": "Material developments",

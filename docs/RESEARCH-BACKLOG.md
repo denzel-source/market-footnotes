@@ -36,3 +36,6 @@ User selected BVPS as the default book-value basis for scenario work. TBVPS reco
 ## Peer review checkpoint — 26 November 2026
 
 Equity and NCBA use the same six-category review table in their company records. Annual payout calculations are now available: EQTY FY2022–25, NCBA FY2023–25. NCBA FY2025 interim payment date confirmed by issuer; full historical dates remain incomplete. Ownership completion is resolved; economic implications remain open. Capital comparability, recurring-earnings normalization and BVPS model recalculation remain shared dependencies. Beta stays deferred. Do not treat a completed review pass as every evidence gap closed.
+
+### 26 November: notebook recalculations
+EQTY and NCBA deterministic BVPS sensitivities executed and saved in research/notebooks. Beta deferred. Previous TBV ranges retained for audit, not relabelled. NCBA supplied 13-row dividend CSV retrieved: mixed verification statuses retained, structural bonus lead not counted as cash. Remaining date checks are targeted source checks, not missing user input.

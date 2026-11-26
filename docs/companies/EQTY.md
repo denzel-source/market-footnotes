@@ -71,3 +71,12 @@ Status meanings: resolved = specified evidence question answered; usable with ca
 Dividend per share divided by reported EPS for the same financial year. NCBA FY2023 EPS is rounded to one decimal. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.
 
 Freshness and developments: https://equitygroupholdings.com/investor-relations/ lists Q3 results dated 17 November 2026. The 24 June AGM announcement approves insurance subsidiaries subject to regulatory approvals; not evidence of operational launch.
+
+### BVPS recalculation — 26 November 2026
+Executed research/notebooks/EQTY_BVPS_reviewed.ipynb. BVPS: 87.9819
+Required return (provisional): 18.9 %
+low 77.96 KES/share
+base 122.51 KES/share
+high 172.62 KES/share
+
+Replaces prior range with explicitly defined deterministic ROE sensitivity, not a mechanical rename of TBVPS. Original model archived in profile previous_model. Beta pending.

@@ -28,7 +28,8 @@
         "capital_adequacy_total_pct": 21.7,
         "customer_deposits": 551000000000,
         "total_assets": 739000000000,
-        "tangible_book_value_per_share": 75.5139
+        "tangible_book_value_per_share": 75.5139,
+        "book_value_per_share": 79.8433
       },
       "source": {
         "title": "NCBA Group PLC H1 2026 results release",
@@ -86,17 +87,47 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "Candidate range \u2014 assumptions pending",
-      "method": "justified_ptbv",
-      "valuation_date": "2026-10-07",
+      "label": "BVPS sensitivity \u00b7 beta pending",
+      "method": "justified_pb",
+      "valuation_date": "2026-11-26",
       "currency": "KES",
       "scenario": {
-        "low": 63.99,
-        "base": 84.79,
-        "high": 113.01
+        "low": 63.87,
+        "base": 93.9,
+        "high": 127.75
       },
-      "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
-      "market_price_withheld": true
+      "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+      "market_price_withheld": true,
+      "assumptions": {
+        "book_value_basis": "H1 2026 common equity / issued shares; BVPS includes intangible assets",
+        "bvps": 79.8433,
+        "beta": 0.9,
+        "beta_status": "pending_verification",
+        "risk_free_rate_pct": 12.4,
+        "equity_premium_pct": 6.5,
+        "required_return_pct": 18.25,
+        "terminal_growth_pct": 12.0,
+        "roe_scenarios_pct": [
+          17.0,
+          19.35,
+          22.0
+        ]
+      },
+      "previous_model": {
+        "publication_state": "publish_with_warning",
+        "state": "candidate_pending",
+        "label": "Candidate range \u2014 assumptions pending",
+        "method": "justified_ptbv",
+        "valuation_date": "2026-10-07",
+        "currency": "KES",
+        "scenario": {
+          "low": 63.99,
+          "base": 84.79,
+          "high": 113.01
+        },
+        "limitations": "Candidate standalone justified P/TBV range from the reviewed banking valuation snapshot. True TBVPS replaces the submitted BVPS proxy. Beta, ERP, risk-free-rate source and terminal growth remain unapproved. The Nedbank partial offer is excluded and requires a separate transaction overlay. Market price and upside are withheld.",
+        "market_price_withheld": true
+      }
     },
     "decision_layer": {
       "status": "active",
@@ -175,7 +206,7 @@
       "investor_lenses": {
         "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
         "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
-        "Value": "The KES 63.99\u2013113.01 standalone P/TBV range is candidate-only; assumptions remain unapproved and the Nedbank transaction is excluded."
+        "Value": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
       },
       "judgement_prompt": {
         "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
@@ -265,6 +296,16 @@
         "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
         "note": "Annual-report AGM notice. This single confirmation does not complete the event history or establish individual eligibility."
       }
+    },
+    "submitted_history_review": {
+      "reviewed_at": "2026-11-26",
+      "row_count": 13,
+      "status_counts": {
+        "amount_verified_dates_secondary": 4,
+        "secondary_only": 6,
+        "verified": 3
+      },
+      "note": "Supplied history located and reviewed. Row-level statuses retained in private review notes; secondary dates are leads, not upgraded payment evidence. The 2019 zero-cash/bonus entry requires a separate structural-action check."
     }
   },
   "capabilities": {
@@ -279,7 +320,7 @@
   },
   "warnings": [
     "H1 2026 results are unaudited.",
-    "The KES 63.99\u2013113.01 standalone valuation range is candidate-only; common assumptions remain unapproved and no market price or upside is published.",
+    "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
     "Dividend-history and structural-action coverage have not been assessed.",
     "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
     "Market-price history, technical signals and upside are withheld pending publication-rights clearance."
@@ -316,8 +357,8 @@
       {
         "area": "Valuation",
         "status": "open",
-        "finding": "BVPS selected for future scenarios; existing TBVPS-based amounts retain their labels. Beta deferred.",
-        "next": "Recalculate from the reviewed model with BVPS and preserve input assumptions."
+        "finding": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
       },
       {
         "area": "Material developments",

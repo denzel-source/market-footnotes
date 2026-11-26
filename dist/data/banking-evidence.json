@@ -134,8 +134,8 @@
     "KCB": "Ordinary dividends rose from KES 3.00 in FY2024 to KES 4.00 in FY2025. The additional KES 3.00 special payout was linked to the NBK sale. Using rounded reported EPS, ordinary payouts were about 16% and 19% of earnings respectively; including specials, FY2025 was about 34%. These are reported-earnings comparisons, not proof of future sustainability."
   },
   "value": {
-    "NCBA": "Candidate uses tangible book value and excludes acquisition effects. Required-return and growth inputs remain unapproved.",
-    "EQTY": "Candidate uses tangible book value; core valuation assumptions remain unapproved.",
+    "NCBA": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
+    "EQTY": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
     "KCB": "Candidate uses FY2025 ordinary book value and a provisional beta, unlike the tangible-book inputs of the other two."
   },
   "findings": {
@@ -236,16 +236,16 @@
       "long": "Test lower sustainable returns and slower growth, as well as the central case.",
       "companies": {
         "NCBA": [
-          "A scenario range makes the effect of assumptions visible.",
-          "The existing model uses tangible book value; BVPS is now the chosen basis for future updates.",
-          "Recalculate on BVPS before comparing it with a BVPS-based model.",
+          "A reproducible notebook now calculates the BVPS sensitivity.",
+          "Beta and other market assumptions remain provisional; the range is not a price prediction.",
+          "Validate sustainable ROE, required returns and growth; BVPS recalculation is complete.",
           "The scenario holds up under more cautious assumptions.",
           "Lower returns materially reduce the modelled range."
         ],
         "EQTY": [
-          "The profile separates operating evidence from its candidate valuation.",
-          "A provisional model is not evidence that the shares are cheap.",
-          "Confirm the book-value basis, input dates and required-return assumptions.",
+          "A reproducible notebook now calculates the BVPS sensitivity.",
+          "Beta and other market assumptions remain provisional; the range is not a price prediction.",
+          "Validate sustainable ROE, required returns and growth; BVPS recalculation is complete.",
           "A consistent model remains resilient to less favourable inputs.",
           "The result depends on optimistic returns or growth."
         ],
