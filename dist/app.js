@@ -896,6 +896,12 @@ function payoutReviewHtml(data) {
 
 async function renderCompany(ticker) {
   const data = await loadCompany(ticker);
+  if (['EQTY','KCB','NCBA'].includes(ticker)) {
+    showView('company');
+    document.title = `${ticker} · Market Footnotes`;
+    window.dispatchEvent(new CustomEvent('company-rendered', {detail:data}));
+    return;
+  }
   const { identity, research, income_return: income } = data;
   const f = research.fundamentals;
   const warnings = data.warnings || [];
@@ -932,6 +938,8 @@ async function renderCompany(ticker) {
 
 async function route() {
   const routeName = location.hash.slice(1).toUpperCase();
+  document.title = ({BANKING:'Three-bank comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
+  if (['ENERGY','STAPLES','AGRICULTURE','INDUSTRIALS'].includes(routeName)) return showView('home');
   if (!routeName || routeName === 'HOME') return showView('home');
   if (routeName === 'SCREENER') {
     try { await renderScreener(); } catch (error) { $('#screener-page').innerHTML = `<p>${escapeHtml(error.message)}</p>`; showView('screener'); }

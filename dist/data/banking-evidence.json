@@ -136,7 +136,7 @@
   "value": {
     "NCBA": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
     "EQTY": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
-    "KCB": "Candidate uses FY2025 ordinary book value and a provisional beta, unlike the tangible-book inputs of the other two."
+    "KCB": "H1 2026 BVPS sensitivity varies growth, with return on equity held fixed. Beta remains provisional, and a KES 2m statement-total extraction discrepancy needs confirmation."
   },
   "findings": {
     "business": "KCB\u2019s H1 gross bad-loan ratio fell to 15.1%, with regulatory coverage of 61.9%, but remains above Equity and NCBA in this snapshot. Equity reports the highest ROE and lowest gross bad-loan ratio; matched provisioning and capital definitions are still needed before judging relative safety. KCB Q3 filings are available but are not mixed into this H1 comparison.",
@@ -252,7 +252,7 @@
         "KCB": [
           "The existing range already uses BVPS, our selected scenario basis.",
           "Beta remains pending; the proxy makes this an illustration.",
-          "H1 2026 BVPS reconciled; beta and required-return assumptions still need review.",
+          "H1 BVPS refreshed; a KES 2m source-total discrepancy and provisional required-return inputs remain open.",
           "The range remains useful when returns and growth are reduced.",
           "The range changes materially with plausible required-return assumptions."
         ]
