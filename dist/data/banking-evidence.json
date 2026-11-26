@@ -1,0 +1,173 @@
+{
+  "as_of": "2026-11-26",
+  "basis": "Existing site profiles; not a fresh filing verification. Missing values do not mean zero.",
+  "companies": [
+    "NCBA",
+    "EQTY",
+    "KCB"
+  ],
+  "metrics": [
+    {
+      "key": "return_on_equity_pct",
+      "label": "Reported return on equity",
+      "unit": "%",
+      "comparison_state": "limited",
+      "limitation": "Annualisation and equity definitions need reconciliation.",
+      "cells": {
+        "NCBA": {
+          "value": 19.0,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
+        },
+        "EQTY": {
+          "value": 26.5,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+        },
+        "KCB": {
+          "value": 21.1,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.kcbgroup.com/investor-presentations"
+        }
+      }
+    },
+    {
+      "key": "gross_npl_ratio_pct",
+      "label": "Gross bad-loan ratio",
+      "unit": "%",
+      "comparison_state": "limited",
+      "limitation": "Group scope, classification and provisioning coverage need reconciliation.",
+      "cells": {
+        "NCBA": {
+          "value": 10.5,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
+        },
+        "EQTY": {
+          "value": 9.5,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+        },
+        "KCB": {
+          "value": 15.1,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.kcbgroup.com/investor-presentations"
+        }
+      }
+    },
+    {
+      "key": "capital_adequacy_total_pct",
+      "label": "Total capital adequacy",
+      "unit": "%",
+      "comparison_state": "incomplete",
+      "limitation": "Equivalent group capital measures are not populated for all three.",
+      "cells": {
+        "NCBA": {
+          "value": 21.7,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
+        },
+        "EQTY": {
+          "value": null,
+          "state": "missing",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+        },
+        "KCB": {
+          "value": null,
+          "state": "missing",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.kcbgroup.com/investor-presentations"
+        }
+      }
+    },
+    {
+      "key": "customer_deposits",
+      "label": "Customer deposits",
+      "unit": "KES",
+      "comparison_state": "incomplete",
+      "limitation": "Missing fields are evidence gaps, not zero deposits.",
+      "cells": {
+        "NCBA": {
+          "value": 551000000000,
+          "state": "reported_definition_check",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
+        },
+        "EQTY": {
+          "value": null,
+          "state": "missing",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+        },
+        "KCB": {
+          "value": null,
+          "state": "missing",
+          "period": "H1 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.kcbgroup.com/investor-presentations"
+        }
+      }
+    }
+  ],
+  "income": {
+    "NCBA": "KES 3.75 interim declared for 2026 versus KES 2.50 previously. Amount confirmed; dates and historical coverage remain incomplete.",
+    "EQTY": "Recorded FY2022\u2013FY2025 annual dividends: KES 4.00, 4.00, 4.25 and 5.75 per share. Coverage window: 10 October 2022\u201322 October 2026. This describes history, not future safety.",
+    "KCB": "Recorded FY2025 final KES 2.00 plus special KES 1.00; H1 2026 interim KES 3.00. A special payout must not be assumed recurring. The stored November payment status needs refreshing."
+  },
+  "value": {
+    "NCBA": "Candidate uses tangible book value and excludes acquisition effects. Required-return and growth inputs remain unapproved.",
+    "EQTY": "Candidate uses tangible book value; core valuation assumptions remain unapproved.",
+    "KCB": "Candidate uses FY2025 ordinary book value and a provisional beta, unlike the tangible-book inputs of the other two."
+  },
+  "findings": {
+    "business": "Equity reports higher ROE and a lower gross bad-loan ratio in this snapshot. This supports prioritising its operating evidence for further review, not declaring it safer: matched capital, provisioning coverage and metric definitions are missing.",
+    "income": "Equity offers the clearest multi-year payout sequence in the existing records. NCBA provides a confirmed increase in its interim declaration; KCB combines ordinary and special events. These records support different follow-up questions, not an income ranking.",
+    "value": "None of the three candidate models supports a dependable relative-value ranking yet. KCB\u2019s book-value basis and input period differ; comparing raw per-share ranges would be misleading."
+  },
+  "next_actions": [
+    {
+      "priority": 1,
+      "scope": "All three",
+      "action": "Align ROE annualisation and equity basis, gross NPL scope and provisioning coverage using matched issuer statements."
+    },
+    {
+      "priority": 1,
+      "scope": "Income",
+      "action": "Assemble FY2022\u2013FY2025 ordinary dividends, attributable earnings/EPS and payout ratios on an aligned basis; keep specials separate."
+    },
+    {
+      "priority": 1,
+      "scope": "KCB",
+      "action": "Recheck the November 2026 interim payment status; do not infer payment merely because the scheduled date passed."
+    },
+    {
+      "priority": 2,
+      "scope": "Capital and funding",
+      "action": "Populate matching group capital and funding measures; then assess retained capital alongside distributions."
+    },
+    {
+      "priority": 2,
+      "scope": "Valuation",
+      "action": "Align book-value definition, input date and required-return assumptions before comparing scenarios."
+    }
+  ]
+}

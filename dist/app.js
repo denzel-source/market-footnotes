@@ -712,7 +712,10 @@ async function renderIndustrialComparison() {
 
 async function renderBankingComparison() {
   const companies = await Promise.all(['NCBA','EQTY','KCB'].map(loadCompany));
-  window.renderBankingReader(companies, () => renderSectorComparison(sectorComparisons.banking));
+  const evidenceResponse = await fetch('data/banking-evidence.json');
+  if (!evidenceResponse.ok) throw new Error('Comparison evidence could not be loaded. Please retry.');
+  const evidence = await evidenceResponse.json();
+  window.renderBankingReader(companies, () => renderSectorComparison(sectorComparisons.banking), evidence);
   showView('banking');
 }
 
