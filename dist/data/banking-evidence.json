@@ -131,7 +131,7 @@
   "income": {
     "NCBA": "KES 3.75 interim declared for 2026 versus KES 2.50 previously. Amount confirmed; dates and historical coverage remain incomplete.",
     "EQTY": "Recorded FY2022\u2013FY2025 annual dividends: KES 4.00, 4.00, 4.25 and 5.75 per share. Coverage window: 10 October 2022\u201322 October 2026. This describes history, not future safety.",
-    "KCB": "The records include a FY2025 final dividend of KES 2.00 per share, a separate special dividend of KES 1.00, and an H1 2026 interim declaration of KES 3.00. The special dividend is an additional payout, not evidence of a recurring annual amount. This is not a complete full-year payout history."
+    "KCB": "The issuer lists FY2024 ordinary dividends of KES 3.00 per share and FY2025 ordinary dividends of KES 4.00 plus KES 3.00 in specials. The KES 7.00 total is not a recurring baseline. Its 2026 interim is KES 3.00; the listed payment date is 10 November."
   },
   "value": {
     "NCBA": "Candidate uses tangible book value and excludes acquisition effects. Required-return and growth inputs remain unapproved.",
@@ -169,5 +169,8 @@
       "scope": "Valuation",
       "action": "Align book-value definition, input date and required-return assumptions before comparing scenarios."
     }
-  ]
+  ],
+  "income_sources": {
+    "KCB": "https://kcbgroup.com/dividends"
+  }
 }

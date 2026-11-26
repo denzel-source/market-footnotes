@@ -22,3 +22,5 @@ For each resolved item append the source, reporting period, date reviewed, affec
 ## Change log
 
 - 2026-11-26: Centralised company and sector dependencies. Moved KCB payment-refresh language out of the public income comparison; retained verification task KCB-01. No payment status upgraded.
+
+- 2026-11-26: KCB-01 partly resolved: issuer-listed 10 November payment date confirmed, independent settlement remains open. KCB-02 partly resolved: ordinary/special totals reconstructed for FY2022, FY2024 and FY2025; FY2023 absence requires confirmation. Next phase aligns attributable EPS and capital before sustainability conclusions.

@@ -77,11 +77,11 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "CANDIDATE ONLY · BVPS basis; proxy beta",
+      "label": "CANDIDATE ONLY \u00b7 BVPS basis; proxy beta",
       "method": "justified_pb",
       "valuation_date": "2026-10-13",
       "currency": "KES",
-      "limitations": "Candidate scenario only; not an approved fair value. It uses FY2025 BVPS of KES 103.1494 instead of TBVPS, with a 3-year adjusted internal-proxy beta of 1.2056 pending an official-index beta. The model uses normalized ROE of 21.1%, a 12.7338% local risk-free rate, a 4.2% mature-market equity premium and 6%–10% terminal-growth sensitivity (8% base). The BVPS basis produces a higher value than a TBVPS basis. Market price and implied upside remain withheld.",
+      "limitations": "Candidate scenario only; not an approved fair value. It uses FY2025 BVPS of KES 103.1494 instead of TBVPS, with a 3-year adjusted internal-proxy beta of 1.2056 pending an official-index beta. The model uses normalized ROE of 21.1%, a 12.7338% local risk-free rate, a 4.2% mature-market equity premium and 6%\u201310% terminal-growth sensitivity (8% base). The BVPS basis produces a higher value than a TBVPS basis. Market price and implied upside remain withheld.",
       "market_price_withheld": true,
       "scenario": {
         "low": 132.03,
@@ -105,7 +105,7 @@
     "decision_layer": {
       "status": "active",
       "as_of": "2026-10-29",
-      "research_question": "Do KCB’s H1 profitability and improving reported asset quality support a stronger view while valuation and historical income coverage remain unresolved?",
+      "research_question": "Do KCB\u2019s H1 profitability and improving reported asset quality support a stronger view while valuation and historical income coverage remain unresolved?",
       "current_view": {
         "label": "Strong returns; valuation remains provisional",
         "conclusion": "KCB reported H1 2026 return on average equity of 21.1% and a gross NPL ratio of 15.1%, down from 16.9% at FY2025. A candidate valuation range is now shown using FY2025 BVPS and a provisional internal-proxy beta; it is not an approved fair value, and no current-price comparison is shown. Dividend events are verified, while full historical coverage remains incomplete.",
@@ -114,7 +114,7 @@
       "evidence_for": [
         {
           "title": "Strong verified profitability",
-          "finding": "H1 2026 return on average equity was 21.1%, above the platform’s 15% banking review threshold.",
+          "finding": "H1 2026 return on average equity was 21.1%, above the platform\u2019s 15% banking review threshold.",
           "claim_type": "source_fact",
           "evidence_state": "source_verified",
           "source_refs": [
@@ -168,14 +168,14 @@
         },
         {
           "title": "Candidate valuation uses provisional inputs",
-          "finding": "The displayed KES 132.03–146.84 candidate range uses FY2025 BVPS rather than TBVPS and an adjusted 3-year internal-proxy beta. The range is not approved; H1 TBVPS and an official-index beta remain open.",
+          "finding": "The displayed KES 132.03\u2013146.84 candidate range uses FY2025 BVPS rather than TBVPS and an adjusted 3-year internal-proxy beta. The range is not approved; H1 TBVPS and an official-index beta remain open.",
           "claim_type": "model_assessment",
           "evidence_state": "candidate_pending",
           "source_refs": [
             {
               "kind": "record",
               "title": "Banking common-assumption review",
-              "path": "Banking Review → Batch 1 policy valuation → KCB"
+              "path": "Banking Review \u2192 Batch 1 policy valuation \u2192 KCB"
             }
           ]
         },
@@ -312,7 +312,44 @@
         },
         "verification_status": "verified_primary_source"
       }
-    ]
+    ],
+    "historical_review": {
+      "reviewed_on": "2026-11-26",
+      "source_url": "https://kcbgroup.com/dividends",
+      "basis": "Issuer dividend history by financial year, not cash received during calendar year",
+      "annual_records": [
+        {
+          "financial_year": 2022,
+          "ordinary_dps": 2,
+          "special_dps": 0
+        },
+        {
+          "financial_year": 2023,
+          "ordinary_dps": null,
+          "special_dps": null,
+          "note": "No row on issuer history; do not infer zero without results confirmation."
+        },
+        {
+          "financial_year": 2024,
+          "ordinary_dps": 3,
+          "special_dps": 0
+        },
+        {
+          "financial_year": 2025,
+          "ordinary_dps": 4,
+          "special_dps": 3,
+          "total_dps": 7
+        }
+      ],
+      "latest_interim": {
+        "financial_year": 2026,
+        "amount": 3,
+        "book_closure_date": "2026-09-02",
+        "issuer_listed_payment_date": "2026-11-10",
+        "settlement_confirmation": "not_independently_confirmed"
+      },
+      "note": "Amounts and listed dates verified from issuer table; earnings alignment and complete historical coverage remain open."
+    }
   },
   "capabilities": {
     "fundamentals": "available",

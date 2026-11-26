@@ -52,3 +52,7 @@ For each item record: observed date; event date; reporting period; public source
 - 2026-11-25: Created baseline memory from existing site profile. No financial data changed.
 
 - 2026-11-26: KCB-01 tracks interim payment verification; KCB-02 tracks ordinary/special payout history. Public comparison now explains why a special dividend is not a recurring baseline, rather than displaying an internal refresh instruction. See ../RESEARCH-BACKLOG.md.
+
+### 2026-11-26 primary-source review
+
+Read https://kcbgroup.com/dividends . FY2025 ordinary DPS = 2 interim + 2 final = 4; specials = 2 + 1 = 3; total = 7. FY2024 ordinary = 1.5 + 1.5 = 3; FY2022 = 1 + 1 = 2. No 2023 row: absence is not proof of zero. Interim 2026 amount 3, books 2 September, issuer-listed payment 10 November. Date verified; independent settlement confirmation unresolved. Stored separately from event coverage; did not upgrade total-return eligibility. Next: annual-report attributable EPS, capital and 2023 distribution decision.
