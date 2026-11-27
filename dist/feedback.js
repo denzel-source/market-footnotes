@@ -12,8 +12,8 @@
   button.onclick=()=>{
    const opening=area.hidden;area.hidden=!opening;button.setAttribute('aria-expanded',String(opening));button.textContent=opening?'Close feedback':'Give feedback here';
    if(opening&&!area.firstChild){
-    const frame=document.createElement('iframe');frame.title='Market Footnotes feedback for '+context;frame.src=base+'?embedded=true&entry.2093153883='+encodeURIComponent(context);frame.loading='lazy';
-    const fallback=document.createElement('a');fallback.href=base+'?entry.2093153883='+encodeURIComponent(context);fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='Form not loading? Open it in a new tab';
+    const frame=document.createElement('iframe');frame.title='Market Footnotes feedback for '+context;frame.src=base+'?embedded=true';frame.loading='lazy';
+    const fallback=document.createElement('a');fallback.href=base;fallback.target='_blank';fallback.rel='noopener noreferrer';fallback.textContent='Form not loading? Open it in a new tab';
     area.append(frame,fallback);
    }
   };return card;
