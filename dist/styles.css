@@ -622,3 +622,10 @@ footer { padding: 28px clamp(22px,5vw,72px); border-top: 1px solid var(--line); 
  .wider-research {padding:1rem;}
  .wider-research .section-heading,.wider-research .recommendation-heading {display:block;}
 }
+
+/* Keep optional feedback compact until requested, including on phones. */
+.inline-feedback{margin-top:1.5rem;min-width:0;max-width:100%;}
+.inline-feedback iframe{display:block;width:100%;max-width:100%;height:440px;border:0;background:#fff;margin:1rem 0;}
+.inline-feedback [hidden]{display:none;}
+.feedback-cta{display:block;}
+.feedback-cta .inline-feedback{margin:0;}
