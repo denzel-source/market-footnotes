@@ -4,7 +4,10 @@ let indexData = null;
 const cache = new Map();
 const GA_MEASUREMENT_ID = 'G-6GSN8RJFT2';
 const LEGACY_ANALYTICS_CONSENT_KEY = 'nse-research-lab.analytics-consent';
-const ANALYTICS_CONSENT_KEY = 'market-footnotes.analytics-consent.v2';
+const PREVIOUS_ANALYTICS_CONSENT_KEY = 'market-footnotes.analytics-consent.v2';
+const ANALYTICS_CONSENT_KEY = 'market-footnotes.google-consent.v3';
+const BASIC_TRAFFIC_KEY = 'market-footnotes.basic-traffic';
+let sessionBasicTraffic = null;
 let vercelAnalyticsLoaded = false;
 let vercelAnalyticsLoading = false;
 let lastVercelPath = '';
@@ -19,34 +22,47 @@ function analyticsConsent() {
     const current = localStorage.getItem(ANALYTICS_CONSENT_KEY);
     if (current) return current;
     // Preserve earlier refusals; ask earlier GA-only consenters about the new provider.
-    return localStorage.getItem(LEGACY_ANALYTICS_CONSENT_KEY) === 'denied' ? 'denied' : null;
+    return localStorage.getItem(PREVIOUS_ANALYTICS_CONSENT_KEY) || (localStorage.getItem(LEGACY_ANALYTICS_CONSENT_KEY) === 'denied' ? 'denied' : null);
   } catch { return null; }
 }
 
-// Hash navigation is reported as named virtual pages; no free-text URL data is sent.
-function vercelPagePath() {
-  const route = window.location.hash.slice(1).toUpperCase();
-  return ({NCBA:'/company/NCBA', EQTY:'/company/EQTY', KCB:'/company/KCB',
-    BANKING:'/banking', SCREENER:'/screener', METHODOLOGY:'/methodology'})[route] || '/';
+// Basic, cookie-free traffic: one root page view per document load, no reading trail.
+function basicTrafficEnabled() {
+  if (sessionBasicTraffic !== null) return sessionBasicTraffic;
+  try {
+    const choice = localStorage.getItem(BASIC_TRAFFIC_KEY);
+    if (choice !== null) return choice === 'enabled';
+    return ![PREVIOUS_ANALYTICS_CONSENT_KEY, LEGACY_ANALYTICS_CONSENT_KEY]
+      .some(key => localStorage.getItem(key) === 'denied');
+  } catch { return true; }
 }
+function updateBasicTrafficButton() {
+  $('#basic-traffic-choice').textContent = basicTrafficEnabled()
+    ? 'Turn off basic visit counting' : 'Turn on basic visit counting';
+}
+function toggleBasicTraffic() {
+  sessionBasicTraffic = !basicTrafficEnabled();
+  try { localStorage.setItem(BASIC_TRAFFIC_KEY, sessionBasicTraffic ? 'enabled' : 'disabled'); } catch {}
+  if (sessionBasicTraffic) startVercelAnalytics();
+  updateBasicTrafficButton();
+}
+function vercelPagePath() { return '/'; }
 function sendVercelPageView() {
-  if (!vercelAnalyticsLoaded || analyticsConsent() !== 'granted') return;
+  if (!vercelAnalyticsLoaded || !basicTrafficEnabled()) return;
   const path = vercelPagePath();
   if (lastVercelPath === path) return;
   lastVercelPath = path;
   window.va('pageview', {path, route:path});
 }
 function startVercelAnalytics() {
-  if (analyticsConsent() !== 'granted') return;
+  if (!basicTrafficEnabled()) return;
   if (vercelAnalyticsLoaded) { sendVercelPageView(); return; }
   if (vercelAnalyticsLoading) return;
   vercelAnalyticsLoading = true;
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
   window.va('beforeSend', event => {
-    if (analyticsConsent() !== 'granted') return null;
-    const url = new URL(event.url, window.location.origin);
-    url.search = ''; url.hash = '';
-    return {...event, url:url.href};
+    if (!basicTrafficEnabled() || event.type !== 'pageview') return null;
+    return {...event, url:window.location.origin + '/'};
   });
   const script = document.createElement('script');
   script.src = '/_vercel/insights/script.js';
@@ -68,7 +84,6 @@ function sendAnalyticsPageView() {
 }
 
 function startAnalytics() {
-  startVercelAnalytics();
   if (analyticsLoaded) {
     window.gtag?.('consent', 'update', {analytics_storage:'granted'});
     window[`ga-disable-${GA_MEASUREMENT_ID}`] = false;
@@ -104,7 +119,6 @@ function setAnalyticsConsent(choice) {
   else {
     window[`ga-disable-${GA_MEASUREMENT_ID}`] = true;
     clearAnalyticsCookies();
-    lastVercelPath = '';
     window.gtag?.('consent', 'update', {analytics_storage:'denied'});
   }
 }
@@ -113,6 +127,9 @@ function showAnalyticsConsent() {
   $('#analytics-consent').hidden = false;
 }
 
+startVercelAnalytics();
+updateBasicTrafficButton();
+$('#basic-traffic-choice').addEventListener('click', toggleBasicTraffic);
 if (analyticsConsent() === 'granted') startAnalytics();
 else if (analyticsConsent() !== 'denied') showAnalyticsConsent();
 $('#analytics-accept').addEventListener('click', () => setAnalyticsConsent('granted'));
@@ -1025,5 +1042,5 @@ $('#back-button').addEventListener('click', () => location.hash = 'home');
 document.querySelectorAll('[data-home]').forEach(button => button.addEventListener('click', () => location.hash = 'home'));
 window.addEventListener('hashchange', route);
 window.addEventListener('hashchange', sendAnalyticsPageView);
-window.addEventListener('hashchange', sendVercelPageView);
+
 fetch('data/index.json').then(response => response.json()).then(data => { indexData = data; renderCards(); renderRecommendationSnapshot().catch(() => { const host=$('#recommendation-table'); if (host) host.innerHTML='<p class="recommendation-loading">The reviewed views could not be loaded.</p>'; }); route(); });
