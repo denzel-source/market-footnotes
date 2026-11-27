@@ -958,7 +958,7 @@ function sourceHtml(source, layer) {
 function payoutReviewHtml(data) {
   const review=data.income_return?.payout_review;
   if(!review)return '';
-  return `<details class="panel"><summary>Dividends in relation to earnings</summary><p>${escapeHtml(review.summary)}</p><div class="bank-pilot-cards">${review.records.map(r=>`<article><h3>FY${r.financial_year}</h3><p>Dividend: KES ${r.dividend_per_share.toFixed(2)} per share</p><p>Reported earnings: KES ${r.reported_eps.toFixed(2)} per share</p><p>Calculated payout: ${Math.round(r.calculated_payout_pct)}%</p><a href="${escapeHtml(r.source_url)}" target="_blank" rel="noopener noreferrer">Annual report ↗</a></article>`).join('')}</div><p>${escapeHtml(review.basis)}</p>${review.payment_confirmation?`<p>The annual report confirms the FY2025 interim dividend of KES 2.50 was paid on 2 October 2025. Other payment dates remain under review.</p>`:''}</details>`;
+  return `<details class="panel"><summary>Dividends in relation to earnings</summary><p>${escapeHtml(review.summary)}</p><div class="bank-pilot-cards">${review.records.map(r=>`<article><h3>FY${r.financial_year}</h3><p>Dividend: KES ${r.dividend_per_share.toFixed(2)} per share</p><p>Reported earnings: KES ${r.reported_eps.toFixed(2)} per share</p><p>About KES ${Math.round(r.calculated_payout_pct)} in dividends per KES 100 of reported earnings</p><a href="${escapeHtml(r.source_url)}" target="_blank" rel="noopener noreferrer">Annual report ↗</a></article>`).join('')}</div><p>${escapeHtml(review.basis)}</p>${review.payment_confirmation?`<p>The annual report confirms the FY2025 interim dividend of KES 2.50 was paid on 2 October 2025. Other payment dates remain under review.</p>`:''}</details>`;
 }
 
 async function renderCompany(ticker) {

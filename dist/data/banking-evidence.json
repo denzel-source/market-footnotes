@@ -12,10 +12,10 @@
       "label": "Reported return on equity",
       "unit": "%",
       "comparison_state": "limited",
-      "limitation": "Annualisation and equity definitions need reconciliation.",
+      "limitation": "Banks may calculate annualised profit and shareholder equity differently. These are reported rates, not investor returns.",
       "cells": {
         "NCBA": {
-          "value": 19.0,
+          "value": 19,
           "state": "reported_definition_check",
           "period": "H1 2026",
           "period_end": "2026-06-30",
@@ -42,7 +42,7 @@
       "label": "Gross bad-loan ratio",
       "unit": "%",
       "comparison_state": "limited",
-      "limitation": "Group scope, classification and provisioning coverage need reconciliation.",
+      "limitation": "The groups lend in different markets. Loan classifications and the protection against losses need to be compared on the same basis.",
       "cells": {
         "NCBA": {
           "value": 10.5,
@@ -72,7 +72,7 @@
       "label": "Total capital adequacy",
       "unit": "%",
       "comparison_state": "incomplete",
-      "limitation": "Equivalent group capital measures are not populated for all three.",
+      "limitation": "A comparable capital figure has not yet been added for every bank. Missing does not mean no capital.",
       "cells": {
         "NCBA": {
           "value": 21.7,
@@ -102,7 +102,7 @@
       "label": "Customer deposits",
       "unit": "KES",
       "comparison_state": "incomplete",
-      "limitation": "Missing fields are evidence gaps, not zero deposits.",
+      "limitation": "Some deposit figures have not yet been added. Deposit size alone does not show funding stability.",
       "cells": {
         "NCBA": {
           "value": 551000000000,
@@ -129,19 +129,19 @@
     }
   ],
   "income": {
-    "NCBA": "FY2023\u201325 calculated payout rose from about 37% to 41% to 50%. The issuer confirms the FY2025 interim payment; full historical dates remain incomplete.",
-    "EQTY": "FY2022\u201325 dividends are matched to reported EPS. Calculated payout: about 34%, 36%, 34% and 30%. Recurring earnings and retained capital still need review.",
-    "KCB": "Ordinary dividends rose from KES 3.00 in FY2024 to KES 4.00 in FY2025. The additional KES 3.00 special payout was linked to the NBK sale. Using rounded reported EPS, ordinary payouts were about 16% and 19% of earnings respectively; including specials, FY2025 was about 34%. These are reported-earnings comparisons, not proof of future sustainability."
+    "NCBA": "For every KES 100 of reported annual earnings, NCBA distributed about KES 37 in FY2023, KES 41 in FY2024 and KES 50 in FY2025. A larger share went to dividends; future earnings and capital needs matter.",
+    "EQTY": "Equity distributed about KES 30 per KES 100 of reported earnings in FY2025, down from KES 34 in FY2024. Earnings grew faster than the dividend, leaving a larger share retained in the business.",
+    "KCB": "KCB’s ordinary dividend rose from KES 3 per share in FY2024 to KES 4 in FY2025. A separate KES 3 special dividend related to the National Bank of Kenya sale should not be assumed to repeat."
   },
   "value": {
-    "NCBA": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
-    "EQTY": "Recalculated BVPS sensitivity using H1 common equity and issued shares. Beta remains pending. Selected ROE scenarios are assumptions, not probability bounds.",
-    "KCB": "H1 2026 BVPS sensitivity varies growth, with return on equity held fixed. Beta remains provisional, and a KES 2m statement-total extraction discrepancy needs confirmation."
+    "NCBA": "The model tests lower and higher profitability using net assets per share. The estimate depends on future returns, growth and the return investors require; it excludes acquisition effects.",
+    "EQTY": "The model tests lower and higher profitability using net assets per share. Strong reported returns do not establish that the highest assumed return can last.",
+    "KCB": "The model varies growth while holding profitability fixed. This differs from the Equity and NCBA tests, so comparing their price ranges directly would be misleading."
   },
   "findings": {
-    "business": "KCB\u2019s H1 gross bad-loan ratio fell to 15.1%, with regulatory coverage of 61.9%, but remains above Equity and NCBA in this snapshot. Equity reports the highest ROE and lowest gross bad-loan ratio; matched provisioning and capital definitions are still needed before judging relative safety. KCB Q3 filings are available but are not mixed into this H1 comparison.",
-    "income": "The payout stories differ: Equity\u2019s FY2025 dividend grew more slowly than reported EPS; NCBA distributed a larger share of earnings; KCB\u2019s special dividends must be separated from ordinary payouts. These observations do not rank dividend safety.",
-    "value": "None of the three candidate models supports a dependable relative-value ranking yet. KCB\u2019s book-value basis and input period differ; comparing raw per-share ranges would be misleading."
+    "business": "KCB’s H1 gross bad-loan ratio fell to 15.1%, with regulatory coverage of 61.9%, but remains above Equity and NCBA in this snapshot. Equity reports the highest ROE and lowest gross bad-loan ratio; matched provisioning and capital definitions are still needed before judging relative safety. KCB Q3 filings are available but are not mixed into this H1 comparison.",
+    "income": "The payout stories differ: Equity’s FY2025 dividend grew more slowly than reported EPS; NCBA distributed a larger share of earnings; KCB’s special dividends must be separated from ordinary payouts. These observations do not rank dividend safety.",
+    "value": "All three models start with net assets per share, but use different assumptions and sensitivity tests. Their ranges cannot establish which shares offer better value."
   },
   "next_actions": [
     {
@@ -152,7 +152,7 @@
     {
       "priority": 1,
       "scope": "Income",
-      "action": "Assemble FY2022\u2013FY2025 ordinary dividends, attributable earnings/EPS and payout ratios on an aligned basis; keep specials separate."
+      "action": "Assemble FY2022–FY2025 ordinary dividends, attributable earnings/EPS and payout ratios on an aligned basis; keep specials separate."
     },
     {
       "priority": 1,
@@ -180,7 +180,7 @@
       "long": "Look for returns supported by sound lending, funding and capital across several years.",
       "companies": {
         "NCBA": [
-          "The profile reports profit growth alongside a larger lending business.",
+          "Profit rose 12.2%, but expected loan-loss costs rose faster. The business is growing while facing a tougher lending test.",
           "Expected loan-loss costs are rising.",
           "Whether earnings growth can absorb credit costs over several periods.",
           "Profit growth keeps pace with credit costs.",
@@ -188,13 +188,13 @@
         ],
         "EQTY": [
           "The H1 snapshot reports strong returns and a lower bad-loan ratio.",
-          "A single reporting period cannot establish lasting resilience.",
+          "Even with a 9.5% bad-loan ratio, some lending remains troubled. We need comparable loss provisions and capital figures before judging how well those risks are covered.",
           "Matched coverage and capital measures across the peer group.",
           "Returns persist alongside sound lending and capital.",
           "Credit costs rise or capital weakens despite headline profit growth."
         ],
         "KCB": [
-          "The profile records improvement in problem loans from FY2025.",
+          "The bad-loan ratio fell from 16.9% at year-end 2025 to 15.1% in June 2026. A smaller share of lending was classified as troubled.",
           "Problem loans remain a material burden.",
           "Comparable group capital and multi-period credit measures.",
           "Problem loans improve without weakening coverage or capital.",
@@ -208,23 +208,23 @@
       "long": "Compare ordinary payouts with recurring earnings and capital retained over several years.",
       "companies": {
         "NCBA": [
-          "FY2023\u201325 calculated payout rose from about 37% to 41% to 50%. The issuer confirms the FY2025 interim payment; full historical dates remain incomplete.",
+          "For every KES 100 of reported annual earnings, NCBA distributed about KES 37 in FY2023, KES 41 in FY2024 and KES 50 in FY2025. A larger share went to dividends; future earnings and capital needs matter.",
           "A rising share of earnings is being distributed; future earnings and capital needs matter.",
-          "Recurring earnings, retained capital and remaining payment-date checks; annual earnings matching is now available.",
+          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
           "Ordinary payouts remain supported by earnings and capital.",
           "Credit costs squeeze earnings available for distributions."
         ],
         "EQTY": [
-          "FY2022\u201325 dividends are matched to reported EPS. Calculated payout: about 34%, 36%, 34% and 30%. Recurring earnings and retained capital still need review.",
+          "Equity distributed about KES 30 per KES 100 of reported earnings in FY2025, down from KES 34 in FY2024. Earnings grew faster than the dividend, leaving a larger share retained in the business.",
           "Reported earnings coverage is useful, but may change as credit costs and investment needs change.",
-          "Recurring earnings, retained capital and remaining payment-date checks; annual earnings matching is now available.",
+          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
           "A matched record shows ordinary payouts supported through weaker years.",
           "Payouts rise while recurring earnings or capital weaken."
         ],
         "KCB": [
-          "Ordinary and special dividends are now separated in the reviewed history.",
-          "NBK-sale special dividends should not set the recurring income expectation.",
-          "Recurring earnings, retained capital and interim payment confirmation.",
+          "KCB’s ordinary dividend rose from KES 3 per share in FY2024 to KES 4 in FY2025. A separate KES 3 special dividend related to the National Bank of Kenya sale should not be assumed to repeat.",
+          "A one-off dividend from selling National Bank of Kenya is not a dependable annual income source.",
+          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
           "Ordinary payouts remain covered after exceptional gains are removed.",
           "The ordinary payout relies increasingly on exceptional income."
         ]
@@ -236,25 +236,25 @@
       "long": "Test lower sustainable returns and slower growth, as well as the central case.",
       "companies": {
         "NCBA": [
-          "A reproducible notebook now calculates the BVPS sensitivity.",
-          "Beta and other market assumptions remain provisional; the range is not a price prediction.",
-          "Validate sustainable ROE, required returns and growth; BVPS recalculation is complete.",
-          "The scenario holds up under more cautious assumptions.",
-          "Lower returns materially reduce the modelled range."
+          "The model tests lower and higher profitability using net assets per share. The estimate depends on future returns, growth and the return investors require; it excludes acquisition effects.",
+          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
+          "Whether assumed profitability and growth can last, and what return investors would require.",
+          "Later results show sustained profitability without weakening loan quality or capital.",
+          "Loan losses reduce earnings, or growth requires more capital than assumed."
         ],
         "EQTY": [
-          "A reproducible notebook now calculates the BVPS sensitivity.",
-          "Beta and other market assumptions remain provisional; the range is not a price prediction.",
-          "Validate sustainable ROE, required returns and growth; BVPS recalculation is complete.",
-          "A consistent model remains resilient to less favourable inputs.",
-          "The result depends on optimistic returns or growth."
+          "The model tests lower and higher profitability using net assets per share. Strong reported returns do not establish that the highest assumed return can last.",
+          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
+          "Whether assumed profitability and growth can last, and what return investors would require.",
+          "Later results show sustained profitability without weakening loan quality or capital.",
+          "Loan losses reduce earnings, or growth requires more capital than assumed."
         ],
         "KCB": [
-          "The existing range already uses BVPS, our selected scenario basis.",
-          "Beta remains pending; the proxy makes this an illustration.",
-          "H1 BVPS refreshed; a KES 2m source-total discrepancy and provisional required-return inputs remain open.",
-          "The range remains useful when returns and growth are reduced.",
-          "The range changes materially with plausible required-return assumptions."
+          "The model varies growth while holding profitability fixed. This differs from the Equity and NCBA tests, so comparing their price ranges directly would be misleading.",
+          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
+          "Required-return assumptions remain provisional. A KES 2m mismatch in extracted statement totals still needs checking; the model uses the stated shareholders’ funds line.",
+          "Later results show sustained profitability without weakening loan quality or capital.",
+          "Loan losses reduce earnings, or growth requires more capital than assumed."
         ]
       }
     }
