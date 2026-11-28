@@ -4,7 +4,7 @@
   const prompts = {
     business: {long: 'Can profits keep growing if more borrowers struggle to repay?', near: 'Do the next results show profit growth keeping pace with credit costs?'},
     income: {long: 'Can profits support dividends while the bank keeps enough protection against losses?', near: 'Which dividends are declared and verified, and what remains uncertain?'},
-    value: {long: 'What returns and growth must persist for the valuation assumptions to hold?', near: 'How much does the estimate change when we use more cautious assumptions?'}
+    value: {long: 'Which assumptions about future profits make the biggest difference to what the shares might be worth?', near: 'What can a valuation range tell you when there is no dated share price to compare it with?'}
   };
   let company = null;
   const names = {business:'How strong is the business?',income:'Can dividends last?',value:'What might it be worth?'};
