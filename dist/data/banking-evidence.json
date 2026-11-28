@@ -17,21 +17,21 @@
         "NCBA": {
           "value": 19,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
           "value": 26.5,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
           "value": 21.1,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
         }
@@ -47,21 +47,21 @@
         "NCBA": {
           "value": 10.5,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
           "value": 9.5,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
           "value": 15.1,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
         }
@@ -77,21 +77,21 @@
         "NCBA": {
           "value": 21.7,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
           "value": null,
           "state": "missing",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
           "value": null,
           "state": "missing",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
         }
@@ -107,21 +107,21 @@
         "NCBA": {
           "value": 551000000000,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
           "value": null,
           "state": "missing",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
           "value": 1710800000000,
           "state": "reported_definition_check",
-          "period": "H1 2026",
+          "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
         }
@@ -162,7 +162,7 @@
     {
       "priority": 2,
       "scope": "Capital and funding",
-      "action": "Populate matching group capital and funding measures; then assess retained capital alongside distributions."
+      "action": "Populate matching group capital and funding measures; then assess retained capital alongside dividends."
     },
     {
       "priority": 2,
@@ -187,8 +187,8 @@
           "Loan losses absorb more of the operating improvement."
         ],
         "EQTY": [
-          "The H1 snapshot reports strong returns and a lower bad-loan ratio.",
-          "Even with a 9.5% bad-loan ratio, some lending remains troubled. We need comparable loss provisions and capital figures before judging how well those risks are covered.",
+          "Return on equity of 26.5% and a 9.5% bad-loan ratio, the best of the three on both.",
+          "If Equity’s bad-loan ratio climbs back toward the 13.7% it previously reported, setting aside more money for loan losses could eat into profits.",
           "Whether its protection against loan losses and capital cushion remain strong if borrowers face harder conditions.",
           "Returns persist alongside sound lending and capital.",
           "Credit costs rise or capital weakens despite headline profit growth."
@@ -212,7 +212,7 @@
           "A rising share of earnings is being distributed; future earnings and capital needs matter.",
           "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
           "Ordinary payouts remain supported by earnings and capital.",
-          "Credit costs squeeze earnings available for distributions."
+          "Credit costs squeeze earnings available for dividends."
         ],
         "EQTY": [
           "Equity distributed about KES 30 per KES 100 of reported earnings in FY2025, down from KES 34 in FY2024. Earnings grew faster than the dividend, leaving a larger share retained in the business.",
