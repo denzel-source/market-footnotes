@@ -3,11 +3,11 @@
   const horizon = document.getElementById('reading-horizon');
   const prompts = {
     business: {long: 'Can earnings growth endure without a persistent rise in loan losses?', near: 'Do the next results show profit growth keeping pace with credit costs?'},
-    income: {long: 'Can recurring earnings and capital support distributions through a weaker credit cycle?', near: 'Which dividends are declared and verified, and what remains uncertain?'},
-    value: {long: 'What returns and growth must persist for the valuation assumptions to hold?', near: 'How sensitive is the scenario to credit costs and the dated reference price?'}
+    income: {long: 'Can profits support dividends while the bank keeps enough protection against losses?', near: 'Which dividends are declared and verified, and what remains uncertain?'},
+    value: {long: 'What returns and growth must persist for the valuation assumptions to hold?', near: 'How much does the estimate change when we use more cautious assumptions?'}
   };
   let company = null;
-  const names = {business:'Business resilience',income:'Dividend durability',value:'Valuation assumptions'};
+  const names = {business:'How strong is the business?',income:'Can dividends last?',value:'What might it be worth?'};
   const esc = value => String(value ?? 'Not recorded').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function personalize() {
     if (!company) return;

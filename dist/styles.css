@@ -629,3 +629,13 @@ footer { padding: 28px clamp(22px,5vw,72px); border-top: 1px solid var(--line); 
 .inline-feedback [hidden]{display:none;}
 .feedback-cta{display:block;}
 .feedback-cta .inline-feedback{margin:0;}
+
+/* Compact first-visit notice; equal choices and full privacy detail remain available. */
+@media(max-width:600px){
+ .analytics-consent{padding:12px;gap:8px;max-height:42svh;overflow-y:auto;}
+ .analytics-consent .eyebrow{display:none;}
+ .analytics-consent h2{font-size:18px;}
+ .analytics-consent p:not(.eyebrow){font-size:12px;line-height:1.35;}
+ .analytics-consent .basic-count-note{font-size:11px;}
+ .analytics-consent-actions button{min-height:44px;flex:1;background:var(--white);color:var(--teal);}
+}

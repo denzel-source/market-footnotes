@@ -810,10 +810,10 @@ function renderCards() {
   const company = indexData.companies[activeIndex];
   $('#company-cards').innerHTML = `
     <button class="company-card tone-${sectorTone(company.sector)}" data-ticker="${escapeHtml(company.ticker)}" type="button">
-      <div class="card-top"><span class="ticker">${escapeHtml(company.ticker)}</span><span class="status-chip">${escapeHtml(company.publication_state.replaceAll('_',' '))}</span></div>
+      <div class="card-top"><span class="ticker">${escapeHtml(company.ticker)}</span><span class="status-chip">Research guide</span></div>
       <h3>${escapeHtml(company.company)}</h3><p class="company-sector-label">${escapeHtml(company.sector)}</p>
-      ${company.thesis_state ? `<p class="card-thesis"><span>Current view</span>${escapeHtml(company.thesis_state)}</p>` : '<p class="card-thesis pending"><span>Current view</span>Interpretation layer pending</p>'}
-      <div class="card-foot"><span>Valuation: ${escapeHtml(company.valuation_state.replaceAll('_',' '))}</span><span>Open research →</span></div>
+      <p class="card-thesis"><span>The story</span>${escapeHtml(({NCBA:'A bigger dividend, with rising expected loan losses.',EQTY:'Strong profitability. Can it last as lending risks change?',KCB:'Improving loan quality, with more problem loans still to resolve.'})[company.ticker] || 'Explore the business, its risks and the evidence.')}</p>
+      <div class="card-foot"><span>Explore estimates and assumptions</span><span>Open research →</span></div>
     </button>`;
   $('#carousel-position').textContent = `${activeIndex + 1} of ${indexData.companies.length}`;
   progress.setAttribute('aria-valuemax', String(indexData.companies.length));
