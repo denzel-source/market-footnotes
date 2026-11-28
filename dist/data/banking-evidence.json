@@ -204,27 +204,27 @@
     },
     "income": {
       "question": "Can ordinary dividends last without weakening the bank?",
-      "near": "Separate a dividend declaration, eligibility date and confirmed payment.",
+      "near": "Will the next ordinary dividend still be covered by profit, without relying on a one-off gain?",
       "long": "Compare ordinary payouts with recurring earnings and capital retained over several years.",
       "companies": {
         "NCBA": [
           "For every KES 100 of reported annual earnings, NCBA distributed about KES 37 in FY2023, KES 41 in FY2024 and KES 50 in FY2025. A larger share went to dividends; future earnings and capital needs matter.",
           "A rising share of earnings is being distributed; future earnings and capital needs matter.",
-          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
+          "Can profits keep covering a rising payout now that about half of FY2025 earnings went to dividends?",
           "Ordinary payouts remain supported by earnings and capital.",
           "Credit costs squeeze earnings available for dividends."
         ],
         "EQTY": [
           "Equity distributed about KES 30 per KES 100 of reported earnings in FY2025, down from KES 34 in FY2024. Earnings grew faster than the dividend, leaving a larger share retained in the business.",
           "Reported earnings coverage is useful, but may change as credit costs and investment needs change.",
-          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
+          "Equity kept about KES 70 of every KES 100 it earned in FY2025. Will it use that room to raise the dividend or reinvest?",
           "A matched record shows ordinary payouts supported through weaker years.",
           "Payouts rise while recurring earnings or capital weaken."
         ],
         "KCB": [
           "KCB’s ordinary dividend rose from KES 3 per share in FY2024 to KES 4 in FY2025. A separate KES 3 special dividend related to the National Bank of Kenya sale should not be assumed to repeat.",
           "A one-off dividend from selling National Bank of Kenya is not a dependable annual income source.",
-          "How much profit can recur, how much capital the bank needs, and which declared dividends have been paid.",
+          "Can ordinary dividends keep growing without the one-off gain from selling National Bank of Kenya?",
           "Ordinary payouts remain covered after exceptional gains are removed.",
           "The ordinary payout relies increasingly on exceptional income."
         ]
@@ -232,29 +232,29 @@
     },
     "value": {
       "question": "What assumptions must hold for the scenario to make sense?",
-      "near": "Check the book-value date and provisional inputs before interpreting the range.",
-      "long": "Test lower sustainable returns and slower growth, as well as the central case.",
+      "near": "Without a dated share price, what can these scenarios tell you—and what can’t they tell you about whether a share is cheap?",
+      "long": "Which bank could better sustain the profits or growth its estimate depends on if lending gets tougher?",
       "companies": {
         "NCBA": [
           "The model tests lower and higher profitability using net assets per share. The estimate depends on future returns, growth and the return investors require; it excludes acquisition effects.",
-          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
-          "Whether assumed profitability and growth can last, and what return investors would require.",
-          "Later results show sustained profitability without weakening loan quality or capital.",
-          "Loan losses reduce earnings, or growth requires more capital than assumed."
+          "Higher loan-loss costs could pull profitability below what the estimate assumes.",
+          "The range excludes changes that Nedbank’s ownership could bring.",
+          "Profits hold up even as the bank sets aside money for troubled loans.",
+          "Credit costs keep rising and take a larger bite out of profit."
         ],
         "EQTY": [
           "The model tests lower and higher profitability using net assets per share. Strong reported returns do not establish that the highest assumed return can last.",
-          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
-          "Whether assumed profitability and growth can last, and what return investors would require.",
-          "Later results show sustained profitability without weakening loan quality or capital.",
-          "Loan losses reduce earnings, or growth requires more capital than assumed."
+          "The high case depends on strong returns lasting; a rebound in bad loans could drag those returns down.",
+          "One strong half-year doesn’t tell us what Equity can earn through a full lending cycle.",
+          "Equity keeps strong returns while the bad-loan ratio stays near its improved level.",
+          "Bad loans move back toward 13.7%, squeezing profits."
         ],
         "KCB": [
           "The model varies growth while holding profitability fixed. This differs from the Equity and NCBA tests, so comparing their price ranges directly would be misleading.",
-          "Small changes in profitability, growth or the return investors require can materially change the estimate.",
-          "Required-return assumptions remain provisional. A KES 2m mismatch in extracted statement totals still needs checking; the model uses the stated shareholders’ funds line.",
-          "Later results show sustained profitability without weakening loan quality or capital.",
-          "Loan losses reduce earnings, or growth requires more capital than assumed."
+          "The range holds profitability steady, even though KCB has the highest bad-loan ratio of these three.",
+          "The range varies growth only. It does not show how lower profitability or a higher required return would affect the estimate.",
+          "Fewer troubled loans leave more recurring profit to support growth.",
+          "Persistently high bad loans make the assumed profitability harder to sustain."
         ]
       }
     }
