@@ -24,7 +24,7 @@
     </a>
     <nav aria-label="Primary navigation">
       <a href="#home">Research</a>
-      <a href="#screener">Screener</a>
+
       <a href="#banking">Banking</a>
       <a href="#methodology">Methodology</a>
       
@@ -75,7 +75,7 @@
 <noscript><p>This guided pilot needs JavaScript. Research covers NCBA, Equity and KCB. Source reports: <a href="https://ncbagroup.com/investor-relations/">NCBA</a>, <a href="https://equitygroupholdings.com/investor-relations/">Equity</a>, <a href="https://kcbgroup.com/financial-statements">KCB</a>.</p></noscript>
       </section>
 
-      <details class="panel wider-research"><summary>Explore the three-bank research tools</summary><p><a href="#screener">Filter the pilot companies →</a> · <a href="#banking">Compare the three banks →</a></p><p>Valuation scenarios sit within each company story, alongside their assumptions. Coverage of other companies will return after this pilot.</p></details>
+      <details class="panel wider-research"><summary>Explore the three-bank research tools</summary><p><a href="#banking">Compare the three banks →</a></p><p>Valuation scenarios sit within each company story, alongside their assumptions. Coverage of other companies will return after this pilot.</p></details>
       <section class="feedback-cta" aria-labelledby="feedback-heading">
         <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>Could you explain how these banks differ? Tell us which section helped, what remained unclear, and what evidence you still need. Feedback is optional; the form does not ask for your email.</p></div>
         <a class="feedback-link" href="https://forms.gle/uE35e9rHM5a6S6NP6" target="_blank" rel="noopener noreferrer">Share feedback <span aria-hidden="true">↗</span></a>
@@ -83,8 +83,7 @@
     </section>
 
     <section id="screener-view" class="view hidden" aria-live="polite">
-      <div id="screener-page"></div>
-    </section>
+      <div id="screener-page"></div></section>
 
     <section id="company-view" class="view hidden" aria-live="polite">
       <button id="back-button" class="back-button" type="button">← All companies</button>
@@ -98,19 +97,17 @@
 
     <section id="methodology-view" class="view hidden methodology">
       <p class="eyebrow">How to read this prototype</p>
-      <h1>Research states are part of the result.</h1>
+      <h1>How to read our labels</h1>
       <div class="method-grid">
-        <article><span class="state-dot verified"></span><h2>Publish</h2><p>Source-checked facts and calculations with traceable inputs.</p></article>
-        <article><span class="state-dot warning"></span><h2>Publish with warning</h2><p>Useful research that carries unresolved assumptions or incomplete modules.</p></article>
-        <article><span class="state-dot withheld"></span><h2>Withhold</h2><p>Private information, restricted market data and structurally invalid values.</p></article>
+        <article><span class="state-dot verified"></span><h2>Checked</h2><p>We checked the figures against the cited sources. You can follow the links to see where they came from.</p></article>
+        <article><span class="state-dot warning"></span><h2>Checked, with gaps</h2><p>Some evidence is checked, but missing figures or uncertain assumptions limit what it can tell you.</p></article>
+        <article><span class="state-dot withheld"></span><h2>Not shown</h2><p>We leave out private data, data we do not have permission to share, and figures we cannot use reliably.</p></article>
       </div>
       <div class="method-copy">
         <h2>What this pilot deliberately excludes</h2>
         <p>Raw market-price history, volume charts and technical indicators are withheld while publication rights are resolved. Where a research view uses a market price, it is a dated, delayed point-in-time quote with a named source—not a live market feed.</p>
-        <h2>Sector-aware quality</h2>
-        <p>The same research interface can use different decision-useful measures. For banks, ROE and asset quality can replace industrial ROIC and net-debt ratios. Every substitution is named and explained.</p>
-        <h2>How the quality screener matches</h2>
-        <p>The screener groups the published characteristics into broad research lenses, then returns the underlying company evidence and its current state. “Pass” means the stated review guide is met within that profile; it is not an overall company score. Review, fail and not-applicable states remain visible, and results are never ranked.</p>
+        <h2>Why banks use different measures</h2>
+        <p>Taking deposits and making loans is a bank’s business. We look at what the bank earns on shareholders’ money, how many loans are troubled, and how much protection it has against losses.</p>
         <h2>Structural corporate actions</h2>
         <p>Verified splits, bonus issues and consolidations restate earlier prices and volumes onto the latest share basis before technical analysis. Rights issues remain review-only because entitlement, subscription price and investor participation affect the result. “No verified event recorded” is not presented as proof that no event occurred.</p>
       </div>
