@@ -366,7 +366,7 @@
           "status": "reported_annual_amounts; not payment-date verification"
         }
       ],
-      "basis": "Dividend per share divided by reported EPS for the same financial year. Reported earnings are not normalized recurring earnings. The undistributed fraction is not regulatory capital headroom. Annual dividend totals do not prove individual payment dates.",
+      "basis": "Based on reported profit, which can include one-off gains.",
       "summary": "Equity\u2019s reported payout was about 30% in FY2025, versus 34% in FY2024. Earnings per share grew faster than the dividend; this supports coverage on reported earnings, not a guarantee of future payments."
     }
   },
