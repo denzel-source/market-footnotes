@@ -36,7 +36,7 @@
           "source_url": "https://www.kcbgroup.com/investor-presentations"
         },
         "COOP": {
-          "value": 22.02,
+          "value": 22.0,
           "state": "reported_definition_check",
           "period": "first half of 2026",
           "period_end": "2026-06-30",
@@ -243,7 +243,7 @@
           "Loan losses absorb more of the operating improvement."
         ],
         "EQTY": [
-          "Return on equity of 26.5% and a 9.5% bad-loan ratio, the best of the three on both.",
+          "Return on equity of 26.5% and a 9.5% bad-loan ratio, the highest return and lowest bad-loan ratio in this five-bank set.",
           "If Equity’s bad-loan ratio climbs back toward the 13.7% it previously reported, setting aside more money for loan losses could eat into profits.",
           "Whether its protection against loan losses and capital cushion remain strong if borrowers face harder conditions.",
           "Returns persist alongside sound lending and capital.",
@@ -251,7 +251,7 @@
         ],
         "KCB": [
           "The bad-loan ratio fell from 16.9% at year-end 2025 to 15.1% in June 2026.",
-          "About KES 15 of every KES 100 lent is classified as non-performing—the highest reported ratio of these three banks.",
+          "About KES 15 of every KES 100 lent is classified as non-performing—the highest reported ratio of these five banks.",
           "Whether recoveries reduce problem loans while enough capital remains to absorb further losses.",
           "Fewer loans go bad, and KCB still has enough set aside for losses and enough capital to absorb a shock.",
           "More loans go bad, or KCB has less set aside relative to its troubled loans."
@@ -264,7 +264,7 @@
           "Troubled loans rise after the recent lending expansion."
         ],
         "ABSA": [
-          "Interest expense fell 18%, reducing the cost of funding.",
+          "Interest expense fell 18%, but income fell 7% and profit after tax dropped 10% to KES 10.5bn.",
           "Operating costs rose 6%; funding may not keep getting cheaper.",
           "How much profit can Absa keep if both costs rise?",
           "Profit grows even after interest expense stops falling.",
@@ -335,13 +335,13 @@
         ],
         "KCB": [
           "The model varies growth while holding profitability fixed. This differs from the Equity and NCBA tests, so comparing their price ranges directly would be misleading.",
-          "The range holds profitability steady, even though KCB has the highest bad-loan ratio of these three.",
+          "The range holds profitability steady, even though KCB has the highest bad-loan ratio of these five.",
           "The range doesn’t show what would happen if KCB earned less on shareholders’ money or investors demanded a higher return.",
           "Fewer troubled loans leave more recurring profit to support growth.",
           "Persistently high bad loans make the assumed profitability harder to sustain."
         ],
         "COOP": [
-          "A 22.02% return on equity is a starting point; no comparable range is shown.",
+          "A 22.0% return on equity is a starting point; no comparable range is shown.",
           "Today’s lower loan-loss costs may not last.",
           "What return can Co-op earn when credit costs normalise?",
           "Returns hold up even when loan-loss charges rebound.",
