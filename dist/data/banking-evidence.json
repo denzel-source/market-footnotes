@@ -82,18 +82,18 @@
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
-          "value": null,
-          "state": "missing",
+          "value": 18.7,
+          "state": "reported_definition_check",
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
         },
         "KCB": {
-          "value": null,
-          "state": "missing",
+          "value": 21,
+          "state": "reported_definition_check",
           "period": "first half of 2026",
           "period_end": "2026-06-30",
-          "source_url": "https://www.kcbgroup.com/investor-presentations"
+          "source_url": "https://kcbgroup.com/download/eyJpdiI6Inl2SVlFUWpyMW5QU1JzWnFqQkRMWVE9PSIsInZhbHVlIjoiRjlMWU8rREhZNTZVa1lyLzI0V2ZBUG5ONVBoYUpSOWxKMTZkY0dHejBHbjBOV2dJU2sxa3NzQ05UY3VKYkdEUXhWc2RSMk5waWw0RHdwZThkVkhLTUE9PSIsIm1hYyI6ImI5ZTFmNTMwNDgzNmEzMjY2YjcxY2RjNGJiZTJmMzg2NTM3YzgxODVkMmMyZmMxMjBlZTllNDA4ODdkZThlOWQiLCJ0YWciOiIifQ%3D%3D?signature=663c5e68e4b0f4be273f7499de98c8439526761792266bf55dfd56df23787d0c"
         }
       }
     },
@@ -112,8 +112,8 @@
           "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
         },
         "EQTY": {
-          "value": null,
-          "state": "missing",
+          "value": 1589419802000,
+          "state": "reported_definition_check",
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
@@ -197,8 +197,8 @@
           "The bad-loan ratio fell from 16.9% at year-end 2025 to 15.1% in June 2026. A smaller share of lending was classified as troubled.",
           "About KES 15 of every KES 100 lent is classified as non-performing—the highest reported ratio of these three banks.",
           "Whether recoveries reduce problem loans while enough capital remains to absorb further losses.",
-          "Problem loans improve without weakening coverage or capital.",
-          "Credit losses rise or coverage deteriorates."
+          "Fewer loans go bad, and KCB still has enough set aside for losses and enough capital to absorb a shock.",
+          "More loans go bad, or KCB has less set aside relative to its troubled loans."
         ]
       }
     },
@@ -209,16 +209,16 @@
       "companies": {
         "NCBA": [
           "For every KES 100 of reported annual earnings, NCBA distributed about KES 37 in FY2023, KES 41 in FY2024 and KES 50 in FY2025. A larger share went to dividends; future earnings and capital needs matter.",
-          "A rising share of earnings is being distributed; future earnings and capital needs matter.",
+          "If expected loan losses keep rising faster than profit, NCBA could have less room to keep raising the dividend.",
           "Can profits keep covering a rising payout now that about half of FY2025 earnings went to dividends?",
           "Ordinary payouts remain supported by earnings and capital.",
           "Credit costs squeeze earnings available for dividends."
         ],
         "EQTY": [
           "Equity distributed about KES 30 per KES 100 of reported earnings in FY2025, down from KES 34 in FY2024. Earnings grew faster than the dividend, leaving a larger share retained in the business.",
-          "Reported earnings coverage is useful, but may change as credit costs and investment needs change.",
+          "The smaller share paid out leaves more profit in the business, but more bad loans could shrink the profit available for future dividends.",
           "Equity kept about KES 70 of every KES 100 it earned in FY2025. Will it use that room to raise the dividend or reinvest?",
-          "A matched record shows ordinary payouts supported through weaker years.",
+          "Equity can keep paying ordinary dividends even in a year when bad loans cost more.",
           "Payouts rise while recurring earnings or capital weaken."
         ],
         "KCB": [
