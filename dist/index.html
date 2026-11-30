@@ -25,7 +25,7 @@
     <nav aria-label="Primary navigation">
       <a href="#home">Research</a>
 
-      <a href="#banking">Banking</a>
+      <a href="#sectors">Sectors</a>
       <a href="#methodology">Methodology</a>
       
     </nav>
@@ -40,8 +40,8 @@
           <p class="hero-copy">Understand how Kenyan listed companies earn, what is changing, and what could challenge the investment case. Follow a guided story, then inspect the evidence.</p>
         </div>
         <div class="hero-note">
-          <span id="company-count" class="note-number">3</span>
-          <p>banks in this focused pilot</p>
+          <span id="company-count" class="note-number">4</span>
+          <p>companies across <span id="sector-count">2</span> sectors</p>
           <hr>
           <p class="eyebrow hero-note-eyebrow">A current evidence point · NCBA</p>
           <p class="hero-finding"><strong>January–June profit rose 12.2%</strong>; expected loan-loss costs increased to KES 5.2bn from KES 3.2bn.</p>
@@ -52,9 +52,9 @@
 
       <section class="journey panel" aria-labelledby="journey-title">
         <p class="eyebrow">Start with your question</p><h2 id="journey-title">What are you trying to understand?</h2>
-        <p>Start with one company or compare three banks, using your chosen focus and time horizon.</p>
+        <p>Explore a company or pick a sector, using your chosen focus and time horizon.</p>
         <div class="journey-controls"><label>Research focus<select id="reading-focus"><option value="business">How strong is the business?</option><option value="income">Can dividends last?</option><option value="value">What might it be worth?</option></select></label><label>Time horizon<select id="reading-horizon"><option value="long">Longer term · 3+ years</option><option value="near">Next 12 months</option></select></label></div>
-        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#banking">Compare three banks →</a><button id="reading-reset" type="button">Reset choices</button></div>
+        <p id="reading-result" aria-live="polite"></p><div class="journey-actions"><a href="#NCBA">Read NCBA’s story →</a><a href="#sectors">Explore sectors →</a><button id="reading-reset" type="button">Reset choices</button></div>
         <small>These choices guide your reading, not a recommendation. They stay in this page’s memory and reset when you reload.</small>
       </section>
       <section class="research-index" aria-labelledby="coverage-heading">
@@ -64,7 +64,7 @@
         </div>
         <div class="company-carousel" aria-label="Company research carousel" tabindex="0">
           <button id="company-prev" class="carousel-arrow" type="button" aria-label="Previous company">←</button>
-          <div id="company-cards" class="company-carousel-stage" aria-live="polite"></div><p><a href="#SCOM">Safaricom · telecoms preview →</a></p>
+          <div id="company-cards" class="company-carousel-stage" aria-live="polite"></div>
           <button id="company-next" class="carousel-arrow" type="button" aria-label="Next company">→</button>
           <div class="carousel-status">
             <span id="carousel-position" aria-live="polite"></span>
@@ -75,9 +75,9 @@
 <noscript><p>This guided pilot needs JavaScript. Research covers NCBA, Equity and KCB. Source reports: <a href="https://ncbagroup.com/investor-relations/">NCBA</a>, <a href="https://equitygroupholdings.com/investor-relations/">Equity</a>, <a href="https://kcbgroup.com/financial-statements">KCB</a>.</p></noscript>
       </section>
 
-      <details class="panel wider-research"><summary>Explore the three-bank research tools</summary><p><a href="#banking">Compare the three banks →</a></p><p>Valuation scenarios sit within each company story, alongside their assumptions. Coverage of other companies will return after this pilot.</p></details>
+      <details class="panel wider-research"><summary>Explore the research tools</summary><p><a href="#sectors">Browse sectors and companies →</a> · <a href="#banking">Compare the banks →</a></p></details>
       <section class="feedback-cta" aria-labelledby="feedback-heading">
-        <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>Could you explain how these banks differ? Tell us which section helped, what remained unclear, and what evidence you still need. Feedback is optional; the form does not ask for your email.</p></div>
+        <div><p class="eyebrow">Help improve the research</p><h2 id="feedback-heading">What would make this clearer?</h2><p>What helped you understand the company? Tell us which section helped, what remained unclear, and what evidence you still need. Feedback is optional; the form does not ask for your email.</p></div>
         <a class="feedback-link" href="https://forms.gle/uE35e9rHM5a6S6NP6" target="_blank" rel="noopener noreferrer">Share feedback <span aria-hidden="true">↗</span></a>
       </section>
     </section>
@@ -90,6 +90,7 @@
       <div id="company-page"></div>
     </section>
 
+    <section id="sectors-view" class="view hidden" aria-live="polite"><h1>Sectors</h1><p>Choose a company or compare peers where a comparison is available.</p><div id="sector-directory"></div></section>
     <section id="banking-view" class="view hidden" aria-live="polite">
       <button class="back-button" type="button" data-home>← All companies</button>
       <div id="banking-page"></div>
