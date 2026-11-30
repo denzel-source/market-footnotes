@@ -34,6 +34,18 @@
       "company": "Safaricom PLC",
       "sector": "Telecoms",
       "publication_state": "publish_with_warning"
+    },
+    {
+      "ticker": "COOP",
+      "company": "Co-operative Bank of Kenya",
+      "sector": "Banking",
+      "publication_state": "publish_with_warning"
+    },
+    {
+      "ticker": "ABSA",
+      "company": "Absa Bank Kenya",
+      "sector": "Banking",
+      "publication_state": "publish_with_warning"
     }
   ]
 }
