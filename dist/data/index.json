@@ -28,6 +28,12 @@
       "valuation_state": "candidate_pending",
       "total_return_eligible": false,
       "thesis_state": "Strong operating update; transaction and credit risk matter"
+    },
+    {
+      "ticker": "SCOM",
+      "company": "Safaricom PLC",
+      "sector": "Telecoms",
+      "publication_state": "publish_with_warning"
     }
   ]
 }
