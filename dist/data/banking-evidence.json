@@ -34,6 +34,20 @@
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
+        },
+        "COOP": {
+          "value": 22.02,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+        },
+        "ABSA": {
+          "value": 21.7,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
         }
       }
     },
@@ -64,6 +78,20 @@
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
+        },
+        "COOP": {
+          "value": 13.9,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+        },
+        "ABSA": {
+          "value": 10.1,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
         }
       }
     },
@@ -94,6 +122,20 @@
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://kcbgroup.com/download/eyJpdiI6Inl2SVlFUWpyMW5QU1JzWnFqQkRMWVE9PSIsInZhbHVlIjoiRjlMWU8rREhZNTZVa1lyLzI0V2ZBUG5ONVBoYUpSOWxKMTZkY0dHejBHbjBOV2dJU2sxa3NzQ05UY3VKYkdEUXhWc2RSMk5waWw0RHdwZThkVkhLTUE9PSIsIm1hYyI6ImI5ZTFmNTMwNDgzNmEzMjY2YjcxY2RjNGJiZTJmMzg2NTM3YzgxODVkMmMyZmMxMjBlZTllNDA4ODdkZThlOWQiLCJ0YWciOiIifQ%3D%3D?signature=663c5e68e4b0f4be273f7499de98c8439526761792266bf55dfd56df23787d0c"
+        },
+        "COOP": {
+          "value": 22.9,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+        },
+        "ABSA": {
+          "value": null,
+          "state": "missing",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
         }
       }
     },
@@ -124,6 +166,20 @@
           "period": "first half of 2026",
           "period_end": "2026-06-30",
           "source_url": "https://www.kcbgroup.com/investor-presentations"
+        },
+        "COOP": {
+          "value": 621271969000,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
+        },
+        "ABSA": {
+          "value": 380700000000,
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
         }
       }
     }
@@ -199,6 +255,20 @@
           "Whether recoveries reduce problem loans while enough capital remains to absorb further losses.",
           "Fewer loans go bad, and KCB still has enough set aside for losses and enough capital to absorb a shock.",
           "More loans go bad, or KCB has less set aside relative to its troubled loans."
+        ],
+        "COOP": [
+          "Profit rose 28% while loan-loss charges fell 17.5%.",
+          "Rapid loan growth could mean more losses when those loans mature.",
+          "Will the loans added this year perform as well as the older book?",
+          "Loan-loss charges stay low even as new loans mature.",
+          "Troubled loans rise after the recent lending expansion."
+        ],
+        "ABSA": [
+          "Interest expense fell 18%, reducing the cost of funding.",
+          "Operating costs rose 6%; funding may not keep getting cheaper.",
+          "How much profit can Absa keep if both costs rise?",
+          "Profit grows even after interest expense stops falling.",
+          "Funding and operating costs rise together, squeezing profit."
         ]
       }
     },
@@ -227,6 +297,20 @@
           "Can ordinary dividends keep growing without the one-off gain from selling National Bank of Kenya?",
           "Ordinary payouts remain covered after exceptional gains are removed.",
           "The ordinary payout relies increasingly on exceptional income."
+        ],
+        "COOP": [
+          "FY2025 ordinary dividends used about KES 50 of each KES 100 in earnings.",
+          "Faster lending growth may require keeping more profit in the bank.",
+          "Can recurring profits cover both the dividend and lending growth?",
+          "Profit covers the higher payout while lending capital holds up.",
+          "Dividends rise faster than earnings while capital weakens."
+        ],
+        "ABSA": [
+          "FY2025 ordinary dividends used about KES 49 of each KES 100 in earnings.",
+          "The same payout could be harder to afford if deposit costs rise.",
+          "Will earnings grow enough to support a higher annual dividend?",
+          "Ordinary dividends remain covered when deposits cost more.",
+          "Higher funding costs cut the profit available for dividends."
         ]
       }
     },
@@ -255,6 +339,20 @@
           "The range doesn’t show what would happen if KCB earned less on shareholders’ money or investors demanded a higher return.",
           "Fewer troubled loans leave more recurring profit to support growth.",
           "Persistently high bad loans make the assumed profitability harder to sustain."
+        ],
+        "COOP": [
+          "A 22.02% return on equity is a starting point; no comparable range is shown.",
+          "Today’s lower loan-loss costs may not last.",
+          "What return can Co-op earn when credit costs normalise?",
+          "Returns hold up even when loan-loss charges rebound.",
+          "Higher losses erase much of the recent profit improvement."
+        ],
+        "ABSA": [
+          "Reported return on equity was 21.7%; no comparable range is shown.",
+          "Part of the profit story rests on cheaper funding.",
+          "What can the bank earn through a full funding-cost cycle?",
+          "Returns hold up even without cheaper funding.",
+          "Returns fall as deposit costs move back up."
         ]
       }
     }
