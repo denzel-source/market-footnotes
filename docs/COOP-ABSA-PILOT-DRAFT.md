@@ -11,7 +11,7 @@ Co-op earns interest on loans and fees from banking services. Its loans grew 18.
 - **Return on shareholders’ money:** 22.02% reported return on average equity. About KES 22 on every KES 100 of average shareholders’ equity at the reported annualised rate.
 - **Bad loans:** 13.9% as reported. About KES 14 of every KES 100 in the relevant gross loan measure was classified as troubled; that does not mean all of it will be lost.
 - **Capital adequacy:** 22.9%. About KES 23 in qualifying capital per KES 100 of exposures adjusted for risk.
-- **Dividend payout:** calculate annual ordinary dividend divided by earnings per share for the same full year before publishing. Do not mix the newer interim dividend with the half-year comparison.
+- **Dividend payout:** FY2025 KES 2.50 ordinary dividend ÷ KES 5.04 group earnings per share = 49.6%, or about KES 50 per KES 100 earned. The FY2026 interim belongs to a separate period.
 
 Group profit after tax rose 28% to KES 18.0bn and expected loan-loss charges fell 17.5%. Watch whether the loans added during this growth period repay as expected. At June 2026, CBK’s Kenya-wide benchmarks were 14.8% bad loans and 20.0% total capital adequacy; keep those as context, not a group-to-sector ranking.
 
@@ -32,8 +32,8 @@ Sources: [half-year statements](https://www.co-opbank.co.ke/wp-content/uploads/2
 Absa lends to households and businesses and earns fees from banking services. In the first half of 2026, interest expense fell 18% while operating expenses rose 6%; group profit after tax was about KES 10.5bn.
 
 - **Return on shareholders’ money:** 21.7% reported return on equity. Show the issuer’s stated definition and annualisation before using it for direct comparisons.
-- **Bad loans and capital adequacy:** transcribe the correct 30 June 2026 group column from the issuer statements. Do not substitute loan-loss charges for the bad-loan ratio or use a bank-only capital ratio as a group figure.
-- **Dividend payout:** calculate using full-year ordinary dividends and earnings per share for that same year. The KES 0.50 interim dividend was scheduled for 15 October 2026 for shareholders on the register at 18 September. A scheduled date does not establish receipt.
+- **Bad loans and capital adequacy:** 10.1% gross bad-loan ratio as reported in the investor briefing (about KES 10 per KES 100 in gross loans). Total capital adequacy was 19.4% for Absa Bank Kenya on a bank-only regulatory basis (about KES 19 per KES 100 in risk-weighted exposures). Do not populate a group-only capital table with this figure; label it separately.
+- **Dividend payout:** FY2025 KES 2.05 ordinary dividend ÷ KES 4.22 group earnings per share = 48.6%, or about KES 49 per KES 100 earned. The KES 0.50 interim dividend was scheduled for 15 October 2026 for shareholders on the register at 18 September. A scheduled date does not establish receipt.
 
 The good news is cheaper funding and slightly lower loan-loss charges. The worry is that a rebound in funding costs, alongside higher operating costs, could narrow the benefit. Apply the same CBK benchmark caveat as for Co-op.
 
@@ -47,7 +47,12 @@ Sources: [Absa’s half-year statements](https://www.absabank.co.ke/content/dam/
 
 ## Release checks
 
-- Confirm annual payout calculations and Absa’s group bad-loan and capital measures. Check each bank’s share-count events against issuer or exchange notices.
+- Annual payout calculations checked. Absa’s reported bad-loan ratio is sourced; its bank-only capital figure must stay separate from group ratios. Check each bank’s share-count events against issuer or exchange notices.
 - Validate existing scenarios’ assumptions and use a common sensitivity before showing ranges side by side. Do not infer assumptions from the published ranges.
 - Add both to the refresh calendar: FY2026 reporting window March–April 2027 is a planning check, not a confirmed date; log each subsequent dividend declaration and scheduled date.
 - Wire the two guided readers and comparison entries in preview. Check all six paths per bank, focus carryover, 375px layout and console before enabling public routes. No price charts.
+
+## Additional evidence
+
+- [Co-op audited FY2025 financial statements](https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf) (group earnings per share) and [issuer FY2025 release](https://www.co-opbank.co.ke/wp-content/uploads/2026/03/Press-Release-Co-opBank-FY-2025.pdf) (annual dividend).
+- [Absa half-year investor briefing](https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf) (reported gross bad-loan ratio); half-year statements also show FY2025 earnings and dividends in the December group column, and label the Capital Strength disclosure Bank.
