@@ -39,10 +39,23 @@ M-PESA revenue in Kenya rose 13.6% to KES 100.07bn. Ethiopia’s reported EBITDA
 
 ## Before adding a public route
 
-- Confirm the FY2026 final-dividend approval and event dates from an issuer or exchange notice; check current declarations and distinguish scheduled from paid. Keep book-closure and payment dates separate.
-- Complete the structural actions check against issuer/exchange records; do not infer there were no splits or bonus issues merely because none appear in the results booklet.
+- FY2026 dividend approval and dates checked; see event notes below. A scheduled date is not treated as proof of payment.
+- Recent share-capital cross-check complete for the displayed period; comprehensive exchange event history remains open. Keep historical price series out of this release.
 - If showing values later, document separate Kenya and Ethiopia cash-flow assumptions and use a consistent telecom sensitivity before placing ranges side by side. No dated share price is shown, so this isn’t a cheap-or-expensive signal.
 - Next refresh: FY2027 full-year results for year ending 31 March 2027; release date not verified. Add the issuer’s date to the calendar when announced.
 - Require all six specific reader questions, run the jargon check, and test all six paths, phone width and console before enabling the route.
 
 Sources: [Safaricom unaudited results booklet, six months to 30 September 2026](https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf) (issuer document, mirrored); [Safaricom FY2026 annual report](https://docs.publicnow.com/viewDoc?filename=33864%5CEXT%5C59892D6AFAB73C19EC695A433453CD7C82C1A1DA_A93AF5154F30F1DC47683BBE0E59E54A6003F7B0.PDF) (issuer document, mirrored).
+
+## Release evidence — 30 November 2026
+
+| FY2026 ordinary dividend | KES per share | Register / book closure | Scheduled payment |
+| --- | ---: | --- | --- |
+| Interim | 0.85 | 25 February 2026 | 31 March 2026 |
+| Final | 1.15 | 4 August 2026 | On or about 4 September 2026 |
+
+The interim dates are listed in the [CMA quarterly statistical bulletin](https://mwangocapital.com/wp-content/uploads/2026/04/Capital-Markets-Authority-CMA-Quarterly-Statistics.pdf). The [issuer’s AGM statement](https://www.publicnow.com/view/F3E67EAAFFC078D762CCA77DE2601E0FFEA44C91) confirms shareholders approved the final dividend on 31 July. The group’s September results show a KES 46.075bn final-dividend movement consistent with KES 1.15 per share; that does not establish an exact settlement day. Show the scheduled dates, not “paid on” those dates.
+
+The September results show unchanged reported share capital (KES 2,003.3m) across the displayed comparisons. This is a cross-check, not proof that no split, bonus issue or rights offer occurred historically. The draft contains no historical price or shareholder-return series requiring adjustment.
+
+Public route not enabled; browser tests for all six reading paths and mobile layout still outstanding.
