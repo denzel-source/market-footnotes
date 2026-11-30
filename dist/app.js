@@ -1008,10 +1008,7 @@ async function route() {
   document.title = ({BANKING:'Three-bank comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
   if (['ENERGY','STAPLES','AGRICULTURE','INDUSTRIALS'].includes(routeName)) return showView('home');
   if (!routeName || routeName === 'HOME') return showView('home');
-  if (routeName === 'SCREENER') {
-    try { await renderScreener(); } catch (error) { $('#screener-page').innerHTML = `<p>${escapeHtml(error.message)}</p>`; showView('screener'); }
-    return;
-  }
+  if (routeName === 'SCREENER') { location.replace('#banking'); return; }
   if (routeName === 'BANKING') {
     try { await renderBankingComparison(); } catch (error) { $('#banking-page').innerHTML = `<p>${escapeHtml(error.message)}</p>`; showView('banking'); }
     return;
