@@ -1003,10 +1003,44 @@ async function renderCompany(ticker) {
   window.dispatchEvent(new CustomEvent('company-rendered', {detail:data}));
 }
 
+
+function renderSafaricomPilot() {
+  const host = $('#company-page'), focus = $('#reading-focus'), horizon = $('#reading-horizon');
+  const questions = {
+    business: {near:'Does M-PESA keep growing without Kenya’s margins slipping?',long:'Can Ethiopia cover its operating costs without relying on favourable currency movements?'},
+    income: {near:'After network spending, is there enough cash to support a dividend near KES 2 per share?',long:'Can Kenya’s cash generation fund both dividends and the network build-out in Ethiopia?'},
+    value: {near:'Is Ethiopia’s improvement coming from stronger operations or smaller currency losses?',long:'How much of Safaricom’s value depends on Ethiopia producing cash after network spending?'}
+  };
+  const source='https://mwangocapital.com/wp-content/uploads/2026/11/Safaricom-PLC-HY27-Financials.pdf';
+  const sections=[
+    '<h2>M-PESA keeps growing. Can Ethiopia cover its costs?</h2><p>Safaricom earns money from mobile and internet services and M-PESA. Kenya is the larger business; Ethiopia is still building its network and customer base.</p>',
+    '<h2>Four numbers that matter</h2><div class="reader-numbers"><article><h3>Group service revenue</h3><strong>KES 226.06bn</strong><p>Up 13.1%. For every KES 100 earned from services a year earlier, Safaricom earned about KES 113 this time.</p></article><article><h3>M-PESA in Kenya</h3><strong>46.3%</strong><p>About KES 46 in every KES 100 of Kenya service revenue came from M-PESA. Calculated as KES 100.07bn divided by KES 215.96bn.</p></article><article><h3>Group operating margin</h3><strong>39.0%</strong><p>About KES 39 in every KES 100 of group revenue remained as operating profit, up from KES 32 a year earlier.</p></article><article><h3>Annual dividend payout</h3><strong>About 80%</strong><p>For the year to March 2026, about KES 80 in every KES 100 of group profit attributable to owners went to dividends. KES 2.00 per share, up from KES 1.20.</p></article></div><p>Operating figures are for the six months to September 2026. The dividend is a full-year figure. No like-for-like telecom benchmark is shown.</p>',
+    '<h2>The good news and the worry</h2><p>Kenya’s M-PESA revenue rose 13.6%. Ethiopia’s reported operating earnings before financing, tax and depreciation were still negative: a margin of −3.9%.</p><p><strong>Stronger case:</strong> Ethiopia covers its running costs even when currencies move against it. <strong>Weaker case:</strong> Ethiopia’s losses widen while Kenya’s margins fall.</p>',
+    '<h2>What we don’t know yet</h2><ul><li>Can Ethiopia turn customer growth into cash after network spending?</li><li>Can the dividend hold up if Safaricom has to reinvest more?</li></ul>',
+    '<h2>Read it your way</h2><div class="journey-controls"><label>Focus<select id="scom-focus"><option value="business">How strong is the business?</option><option value="income">Can dividends last?</option><option value="value">What might it be worth?</option></select></label><label>Horizon<select id="scom-horizon"><option value="long">3+ years</option><option value="near">Next 12 months</option></select></label></div><p id="scom-question" aria-live="polite"></p><details><summary>FY2026 ordinary dividends</summary><ul><li>KES 0.85 interim: register closed 25 February 2026; scheduled payment 31 March 2026.</li><li>KES 1.15 final: register closed 4 August 2026; scheduled payment on or about 4 September 2026.</li></ul><p>Dates are the published schedule, not confirmation of receipt. Payout is based on reported profit, which can include one-off gains.</p><p><a href="https://mwangocapital.com/wp-content/uploads/2026/04/Capital-Markets-Authority-CMA-Quarterly-Statistics.pdf">CMA interim dividend bulletin</a> · <a href="https://www.publicnow.com/view/F3E67EAAFFC078D762CCA77DE2601E0FFEA44C91">Safaricom AGM statement</a></p></details><p>No price or valuation range is shown.</p>'
+  ];
+  host.innerHTML='<header class="reader-header"><p class="eyebrow">Telecoms · Preview</p><h1>Safaricom</h1><p>Six months to 30 September 2026 · Unaudited operating results</p></header><section class="panel ncba-reader"><nav class="reader-steps" aria-label="Reading sections">'+['The story','Four numbers','Good news and worry','Know the gaps','Read it your way'].map((label,i)=>'<button type="button" data-scom-step="'+i+'">'+(i+1)+'. '+label+'</button>').join('')+'</nav><div id="scom-content"></div><div class="reader-controls"><button type="button" id="scom-back">← Back</button><button type="button" id="scom-next">Next →</button></div></section><p><a href="'+source+'">Safaricom half-year results booklet</a></p>';
+  let step=0;
+  function render(move=false){
+    const body=$('#scom-content');body.innerHTML=sections[step];
+    host.querySelectorAll('[data-scom-step]').forEach(b=>{if(+b.dataset.scomStep===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
+    $('#scom-back').disabled=step===0;$('#scom-next').disabled=step===4;
+    if(step===4){const f=$('#scom-focus'),h=$('#scom-horizon');f.value=focus.value;h.value=horizon.value;
+      const update=()=>{$('#scom-question').textContent=questions[f.value][h.value];};update();
+      f.onchange=()=>{focus.value=f.value;update();};h.onchange=()=>{horizon.value=h.value;update();};
+    }
+    if(move){const heading=body.querySelector('h2');heading.tabIndex=-1;heading.focus();}
+  }
+  host.querySelectorAll('[data-scom-step]').forEach(b=>b.onclick=()=>{step=+b.dataset.scomStep;render(true);});
+  $('#scom-back').onclick=()=>{if(step>0){step--;render(true);}};$('#scom-next').onclick=()=>{if(step<4){step++;render(true);}};render();showView('company');
+  document.title='Safaricom · Market Footnotes preview';
+}
+
 async function route() {
   const routeName = location.hash.slice(1).toUpperCase();
   document.title = ({BANKING:'Three-bank comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
   if (['ENERGY','STAPLES','AGRICULTURE','INDUSTRIALS'].includes(routeName)) return showView('home');
+  if (routeName === 'SCOM') return renderSafaricomPilot();
   if (!routeName || routeName === 'HOME') return showView('home');
   if (routeName === 'SCREENER') { location.replace('#banking'); return; }
   if (routeName === 'BANKING') {
