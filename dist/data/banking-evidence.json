@@ -72,7 +72,7 @@
       "label": "Total capital adequacy",
       "unit": "%",
       "comparison_state": "incomplete",
-      "limitation": "A comparable capital figure has not yet been added for every bank. Missing does not mean no capital.",
+      "limitation": "These are reported group ratios. Regulatory definitions and the mix of risks can differ; this is not a safety ranking.",
       "cells": {
         "NCBA": {
           "value": 21.7,
@@ -102,7 +102,7 @@
       "label": "Customer deposits",
       "unit": "KES",
       "comparison_state": "incomplete",
-      "limitation": "Some deposit figures have not yet been added. Deposit size alone does not show funding stability.",
+      "limitation": "Larger deposits show the scale of funding, not how stable or inexpensive it is.",
       "cells": {
         "NCBA": {
           "value": 551000000000,
