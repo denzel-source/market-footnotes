@@ -778,7 +778,7 @@ async function renderIndustrialComparison() {
 }
 
 async function renderBankingComparison() {
-  const companies = await Promise.all(['NCBA','EQTY','KCB'].map(loadCompany));
+  const companies = await Promise.all(['NCBA','EQTY','KCB','COOP','ABSA'].map(loadCompany));
   const evidenceResponse = await fetch('data/banking-evidence.json');
   if (!evidenceResponse.ok) throw new Error('Comparison evidence could not be loaded. Please retry.');
   const evidence = await evidenceResponse.json();
@@ -813,7 +813,7 @@ function renderCards() {
     <button class="company-card tone-${sectorTone(company.sector)}" data-ticker="${escapeHtml(company.ticker)}" type="button">
       <div class="card-top"><span class="ticker">${escapeHtml(company.ticker)}</span><span class="status-chip">Research guide</span></div>
       <h3>${escapeHtml(company.company)}</h3><p class="company-sector-label">${escapeHtml(company.sector)}</p>
-      <p class="card-thesis"><span>The story</span>${escapeHtml(({SCOM:'M-PESA keeps growing. Can Ethiopia cover its costs?',NCBA:'A bigger dividend, with rising expected loan losses.',EQTY:'Strong profitability. Can it last as lending risks change?',KCB:'Improving loan quality, with more problem loans still to resolve.'})[company.ticker] || 'Explore the business, its risks and the evidence.')}</p>
+      <p class="card-thesis"><span>The story</span>${escapeHtml(({COOP:'Profits rose as loan losses fell.',ABSA:'Funding got cheaper. Can profit keep growing?',SCOM:'M-PESA keeps growing. Can Ethiopia cover its costs?',NCBA:'A bigger dividend, with rising expected loan losses.',EQTY:'Strong profitability. Can it last as lending risks change?',KCB:'Improving loan quality, with more problem loans still to resolve.'})[company.ticker] || 'Explore the business, its risks and the evidence.')}</p>
       <div class="card-foot"><span>Explore estimates and assumptions</span><span>Open research →</span></div>
     </button>`;
   $('#carousel-position').textContent = `${activeIndex + 1} of ${indexData.companies.length}`;
@@ -1038,9 +1038,31 @@ function renderSafaricomPilot() {
   document.title='Safaricom · Market Footnotes preview';
 }
 
+
+const newBankProfiles={"COOP":{"name":"Co-operative Bank of Kenya","story":"Profits rose as loan losses fell. Can both trends last as lending expands?","roe":"22.02%","bad":"13.9%","cap":"22.9%","payout":"49.6%","dps":"KES 2.50","eps":"KES 5.04","good":"Group profit after tax rose 28% to KES 18.0bn, and loan-loss charges fell 17.5%.","risk":"Loans grew 18.1%. If more of those borrowers fall behind, loan-loss charges could rise again.","gap":"How well will the loans added during this expansion hold up if borrowers face tougher conditions?","div":"KES 1.50 interim: register closed 25 November 2026; scheduled payment 4 December 2026.","source":"https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf","divSource":"https://www.co-opbank.co.ke/wp-content/uploads/2026/11/Press-Release-Coop-Bank-Q3-2026-Financials.pdf","fy":"https://www.co-opbank.co.ke/wp-content/uploads/2026/03/CO-OP-Bank-Financials-2025.pdf","qs":[["Can Co-op keep earning strong returns after the loans made during this expansion go through a weaker cycle?","Will loan-loss charges stay lower after lending grew 18.1%?"],["Can Co-op sustain higher dividends while keeping enough capital to expand lending?","Will full-year profit grow enough to support the higher interim payout?"],["What happens to the value case if return on equity settles below its reported 22%?","How much of the profit improvement would remain if loan-loss charges returned to last year’s level?"]]},"ABSA":{"name":"Absa Bank Kenya","story":"Funding got cheaper. Can profit keep growing when that benefit fades?","roe":"21.7%","bad":"10.1%","cap":"19.4% (bank only)","payout":"48.6%","dps":"KES 2.05","eps":"KES 4.22","good":"Interest expense fell 18%, and group profit after tax was about KES 10.5bn.","risk":"Operating expenses rose 6%. If funding costs rebound too, profit could come under pressure.","gap":"How much of the improvement can Absa keep if deposits become more expensive again?","div":"KES 0.50 interim: register closed 18 September 2026; payable on or about 15 October 2026.","source":"https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf","divSource":"https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/unaudited-results-for-period-ended-30-June-2026.pdf","fy":"https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/unaudited-results-for-period-ended-30-June-2026.pdf","qs":[["Can Absa keep lending profitably when deposits become more expensive and loan losses rise?","Can Absa grow profit if interest expense stops falling?"],["Can ordinary dividends hold up through a cycle of higher funding and loan-loss costs?","Does full-year profit support a larger payout after the KES 0.50 interim?"],["Can Absa keep earning enough to justify a value above net assets per share through a full lending cycle?","How much does the profit outlook change if operating costs keep rising and funding costs stop falling?"]]}};
+function renderNewBank(ticker){
+ const d=newBankProfiles[ticker],host=$('#company-page'),homeFocus=$('#reading-focus'),homeHorizon=$('#reading-horizon');
+ const titles=['The story','Four numbers','Good news and worry','Know the gaps','Read it your way'];
+ const pages=[
+ '<h2>'+d.story+'</h2><p>Like other banks, '+d.name+' earns money from lending and banking services. Its profits depend on the cost of funding and how well borrowers repay.</p>',
+ '<h2>Four numbers that matter</h2><div class="reader-numbers">'+[['Return on equity',d.roe,'Annualised profit relative to shareholders’ money.'],['Gross bad-loan ratio',d.bad,'The share of gross loans classified as troubled, not the amount permanently lost.'],['Total capital adequacy',d.cap,'Capital available to absorb losses relative to exposures adjusted for risk.'+(ticker==='ABSA'?' This is a bank-only figure, not a group ratio.':'')],['Ordinary dividend payout',d.payout,'FY2025: '+d.dps+' in dividends divided by '+d.eps+' in reported earnings per share.']].map(([label,v,n])=>'<article><h3>'+label+'</h3><strong>'+v+'</strong><p>'+n+'</p></article>').join('')+'</div><p><a href="'+d.source+'">Half-year source</a> · <a href="'+d.fy+'">FY2025 earnings source</a></p>',
+ '<h2>The good news and the worry</h2><div class="reader-balance"><article><h3>The good news</h3><p>'+d.good+'</p></article><article><h3>The worry</h3><p>'+d.risk+'</p></article></div>',
+ '<h2>What we don’t know yet</h2><p>'+d.gap+'</p><p>No dated share price or comparable valuation range is shown in this preview.</p>',
+ '<h2>Read it your way</h2><div class="journey-controls"><label>Focus<select id="new-bank-focus"><option value="business">How strong is the business?</option><option value="income">Can dividends last?</option><option value="value">What might it be worth?</option></select></label><label>Horizon<select id="new-bank-horizon"><option value="long">3+ years</option><option value="near">Next 12 months</option></select></label></div><p id="new-bank-question" aria-live="polite"></p><details><summary>Latest dividend on this profile</summary><p>'+d.div+'</p><a href="'+d.divSource+'">Dividend source ↗</a></details>'
+ ];
+ host.innerHTML='<header class="reader-header"><p class="eyebrow">Banking · Preview</p><h1>'+d.name+'</h1><p>Six months to 30 June 2026 · Unaudited</p></header><section class="panel ncba-reader"><nav class="reader-steps" aria-label="Reading sections">'+titles.map((t,i)=>'<button type="button" data-new-step="'+i+'">'+(i+1)+'. '+t+'</button>').join('')+'</nav><p id="new-bank-progress" role="status"></p><div id="new-bank-copy"></div><div class="reader-controls"><button id="new-bank-back" type="button">← Back</button><button id="new-bank-next" type="button">Next →</button></div></section><p><a href="#banking">Compare the banks →</a></p>';
+ let step=0;
+ function render(move=false){const body=$('#new-bank-copy');body.innerHTML=pages[step];$('#new-bank-progress').textContent=(step+1)+' of 5';$('#new-bank-back').disabled=step===0;$('#new-bank-next').disabled=step===4;
+ host.querySelectorAll('[data-new-step]').forEach(b=>{if(+b.dataset.newStep===step)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
+ if(step===4){const f=$('#new-bank-focus'),h=$('#new-bank-horizon');f.value=homeFocus.value;h.value=homeHorizon.value;const update=()=>{$('#new-bank-question').textContent=d.qs[['business','income','value'].indexOf(f.value)][h.value==='near'?1:0];};f.onchange=()=>{homeFocus.value=f.value;update();};h.onchange=()=>{homeHorizon.value=h.value;update();};update();}
+ if(move){const title=body.querySelector('h2');title.tabIndex=-1;title.focus();}
+ }
+ host.querySelectorAll('[data-new-step]').forEach(b=>b.onclick=()=>{step=+b.dataset.newStep;render(true);});$('#new-bank-back').onclick=()=>{if(step>0){step--;render(true);}};$('#new-bank-next').onclick=()=>{if(step<4){step++;render(true);}};render();showView('company');document.title=d.name+' · Market Footnotes preview';
+}
+
 async function route() {
   const routeName = location.hash.slice(1).toUpperCase();
-  document.title = ({BANKING:'Three-bank comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
+  document.title = ({BANKING:'Banking comparison',SCREENER:'Pilot screener',METHODOLOGY:'Methodology'}[routeName] || 'Research') + ' · Market Footnotes';
   if (['ENERGY','STAPLES','AGRICULTURE','INDUSTRIALS'].includes(routeName)) return showView('home');
   if (routeName === 'SECTORS') {
     const groups = new Map();
@@ -1048,6 +1070,7 @@ async function route() {
     $('#sector-directory').innerHTML = Array.from(groups, ([sector, companies]) => '<article class="panel"><h2>'+escapeHtml(sector)+'</h2><ul>'+companies.map(c => '<li><a href="#'+encodeURIComponent(c.ticker)+'">'+escapeHtml(c.company)+'</a></li>').join('')+'</ul>'+(sector==='Banking'?'<a href="#banking">Compare the banks →</a>':'')+'</article>').join('');
     document.title='Sectors · Market Footnotes'; return showView('sectors');
   }
+  if (Object.hasOwn(newBankProfiles,routeName)) return renderNewBank(routeName);
   if (routeName === 'SCOM') return renderSafaricomPilot();
   if (!routeName || routeName === 'HOME') return showView('home');
   if (routeName === 'SCREENER') { location.replace('#banking'); return; }
