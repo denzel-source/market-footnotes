@@ -181,7 +181,7 @@
       "companies": {
         "NCBA": [
           "Profit rose 12.2%, but expected loan-loss costs rose faster. The business is growing while facing a tougher lending test.",
-          "Expected loan-loss costs are rising.",
+          "NCBA set aside KES 5.2bn for expected loan losses, up from KES 3.2bn a year earlier.",
           "Whether earnings growth can absorb credit costs over several periods.",
           "Profit growth keeps pace with credit costs.",
           "Loan losses absorb more of the operating improvement."
@@ -194,7 +194,7 @@
           "Credit costs rise or capital weakens despite headline profit growth."
         ],
         "KCB": [
-          "The bad-loan ratio fell from 16.9% at year-end 2025 to 15.1% in June 2026. A smaller share of lending was classified as troubled.",
+          "The bad-loan ratio fell from 16.9% at year-end 2025 to 15.1% in June 2026.",
           "About KES 15 of every KES 100 lent is classified as non-performing—the highest reported ratio of these three banks.",
           "Whether recoveries reduce problem loans while enough capital remains to absorb further losses.",
           "Fewer loans go bad, and KCB still has enough set aside for losses and enough capital to absorb a shock.",
@@ -252,7 +252,7 @@
         "KCB": [
           "The model varies growth while holding profitability fixed. This differs from the Equity and NCBA tests, so comparing their price ranges directly would be misleading.",
           "The range holds profitability steady, even though KCB has the highest bad-loan ratio of these three.",
-          "The range varies growth only. It does not show how lower profitability or a higher required return would affect the estimate.",
+          "The range doesn’t show what would happen if KCB earned less on shareholders’ money or investors demanded a higher return.",
           "Fewer troubled loans leave more recurring profit to support growth.",
           "Persistently high bad loans make the assumed profitability harder to sustain."
         ]
