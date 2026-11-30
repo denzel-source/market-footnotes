@@ -2,8 +2,8 @@
   const focus = document.getElementById('reading-focus');
   const horizon = document.getElementById('reading-horizon');
   const prompts = {
-    business: {long: 'Can profits keep growing if more borrowers struggle to repay?', near: 'Do the next results show profit growth keeping pace with credit costs?'},
-    income: {long: 'Can profits support dividends while the bank keeps enough protection against losses?', near: 'Which dividends are declared and verified, and what remains uncertain?'},
+    business: {long: 'Can profits keep growing if business conditions get tougher?', near: 'Do the next results show profits growing faster than costs?'},
+    income: {long: 'Can profits support dividends while the business keeps enough money to reinvest?', near: 'Will the next results show enough profit and cash to support the dividend?'},
     value: {long: 'Which assumptions about future profits make the biggest difference to what the shares might be worth?', near: 'What can a valuation range tell you when there is no dated share price to compare it with?'}
   };
   let company = null;
