@@ -1,5 +1,15 @@
-.vercel/
+# build output
+dist/
+# generated types
+.astro/
+# dependencies
 node_modules/
+# logs
+npm-debug.log*
+# environment
 .env
 .env.*
 !.env.example
+.vercel/
+.DS_Store
+.idea/

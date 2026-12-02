@@ -1,0 +1,93 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PostCard from '@/components/PostCard.astro';
+import FeedbackCard from '@/components/FeedbackCard.astro';
+import { Badge } from '@/components/ui/badge';
+import { buttonVariants } from '@/components/ui/button';
+import { formatDate, isSafeUrl } from '@/lib/format';
+import { coveredCompanies, getCompany, getPosts, postsForTicker, companyStory } from '@/lib/site';
+
+export async function getStaticPaths() {
+  return coveredCompanies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { coverage: c } }));
+}
+
+const { coverage } = Astro.props;
+const company = await getCompany(coverage.ticker);
+const stories = postsForTicker(await getPosts(), coverage.ticker);
+const [lead, ...older] = stories;
+
+/*
+ * Only approved source links are rendered from the research profile.
+ * The profile JSON also holds working values (candidate valuation ranges, interim
+ * conclusions, internal warnings) that are deliberately not published. Review them
+ * with the researcher before rendering any more of the profile here.
+ */
+const source = company?.data.research.fundamentals.source;
+const refs = [...(source?.approved_references ?? []), ...(source?.url ? [{ title: source.title, url: source.url }] : [])];
+const sources = [...new Map(refs.filter((r) => isSafeUrl(r.url)).map((r) => [r.url, r])).values()];
+const isBank = coverage.sector === 'Banking';
+---
+<BaseLayout title={`${coverage.company} (${coverage.ticker})`} description={companyStory[coverage.ticker] ?? `Research on ${coverage.company}.`}>
+  <header class="mx-auto max-w-6xl px-5 pt-12 pb-10 sm:px-8 sm:pt-16">
+    <a href="/" class="text-sm font-semibold text-muted-foreground hover:text-foreground">← All companies</a>
+    <div class="mt-6 flex flex-wrap items-center gap-2">
+      <span class="eyebrow">{coverage.sector}</span>
+      <Badge variant="outline">Published · open checks</Badge>
+    </div>
+    <h1 class="mt-3 font-serif text-6xl sm:text-7xl">{coverage.ticker}</h1>
+    <p class="mt-2 text-xl font-semibold">{coverage.company}</p>
+    {companyStory[coverage.ticker] && <p class="mt-4 max-w-2xl text-lg text-muted-foreground">{companyStory[coverage.ticker]}</p>}
+  </header>
+
+  <div class="mx-auto grid max-w-6xl gap-10 px-5 sm:px-8 lg:grid-cols-[minmax(0,1fr)_300px]">
+    <div class="space-y-10">
+      {lead ? (
+        <section aria-labelledby="lead-heading" class="rounded-3xl border bg-card p-6 sm:p-8">
+          <p class="eyebrow mb-3">Latest story · {formatDate(lead.data.pubDate)}</p>
+          <h2 id="lead-heading" class="font-serif text-4xl leading-tight">{lead.data.title}</h2>
+          {lead.data.period && <p class="mt-3 text-muted-foreground">{lead.data.period}</p>}
+          <p class="mt-4 text-lg">{lead.data.description}</p>
+          <a href={`/blog/${lead.id}`} class={buttonVariants({ size: 'lg', className: 'mt-6 h-11 px-5 text-base' })}>Read the story →</a>
+        </section>
+      ) : (
+        <p>No published story for this company yet.</p>
+      )}
+      {older.length > 0 && (
+        <section aria-labelledby="older-heading">
+          <h2 id="older-heading" class="mb-5 font-serif text-3xl">Earlier posts</h2>
+          <div class="grid gap-5 md:grid-cols-2">{older.map((p) => <PostCard post={p} />)}</div>
+        </section>
+      )}
+    </div>
+
+    <aside class="space-y-6">
+      <section class="rounded-2xl border bg-card p-5">
+        <p class="eyebrow mb-3">Sources</p>
+        <h2 class="font-serif text-2xl">Trace the facts</h2>
+        {sources.length ? (
+          <ul class="mt-4 space-y-3 text-sm">
+            {sources.map((r) => <li><a href={r.url} target="_blank" rel="noopener noreferrer" class="text-primary underline">{r.title || r.url} ↗</a></li>)}
+          </ul>
+        ) : (
+          <p class="mt-3 text-sm">No public source links are available for this profile yet.</p>
+        )}
+        {company && <p class="mt-4 text-xs text-muted-foreground">Profile updated {formatDate(company.data.publication_as_of)}</p>}
+      </section>
+      {isBank && (
+        <a href="/sectors/banking" class="block rounded-2xl border bg-teal-soft/60 p-5 no-underline hover:shadow-md">
+          <p class="eyebrow mb-2">Sector context</p>
+          <p class="font-serif text-xl">Compare the five banks →</p>
+          <p class="mt-2 text-sm">NCBA, Equity, KCB, Co-op and Absa side by side. No overall winner is implied.</p>
+        </a>
+      )}
+      <div class="rounded-2xl border bg-paper-deep/60 p-5 text-sm">
+        <strong>Why there is no price chart</strong>
+        <p class="mt-2">Raw market history and technical indicators are withheld pending publication-rights clearance. Any displayed reference price is dated, delayed and source-labelled.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="mx-auto mt-16 max-w-6xl px-5 sm:px-8">
+    <FeedbackCard context={coverage.ticker} />
+  </div>
+</BaseLayout>

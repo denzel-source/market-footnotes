@@ -1,0 +1,25 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import { buttonVariants } from '@/components/ui/button';
+import { SITE } from '@/lib/site';
+---
+<BaseLayout title="Privacy notice" description="How Market Footnotes handles analytics, cookies and feedback.">
+  <PageHeader eyebrow="Privacy" title="Privacy and analytics" />
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="article max-w-3xl">
+      <p><strong>Optional feedback:</strong> Opening the embedded feedback form connects to Google Forms. Your answers and the prefilled page context are submitted to the site owner through Google. No email is requested. Please do not include account details or sensitive personal information.</p>
+      <p><strong>Who operates this site:</strong> Market Footnotes is an independent research project. For a privacy question or request, use the site’s <a href={SITE.feedbackUrl} target="_blank" rel="noopener noreferrer">feedback form</a>.</p>
+      <p><strong>What analytics collect:</strong> Only after you choose “Allow Google Analytics,” Google Analytics measures page and company views, scroll activity, outside-link clicks, and clicks on the feedback form link. It may process browser and device details. Google says it uses IP addresses for coarse location, spam detection, and routing, then discards raw IP addresses after use without associating them with user identifiers. Analytics data may be processed outside Kenya. See Google’s <a href="https://support.google.com/analytics/answer/16871531" target="_blank" rel="noopener noreferrer">explanation of IP address use</a>.</p>
+      <p><strong>Basic visit counting:</strong> Vercel Web Analytics runs by default without an opt-in or analytics cookies. We send one site-level page view when a page loads, using “/” as its label; we do not send which company or article you read, or click events, to Vercel. Moving between pages and reloading can add page views. Vercel processes request information and provides aggregate statistics, including device, browser, referring site and approximate location. Its visitor identifier is request-derived and resets daily; counts are estimates rather than identifiable people. Processing may occur outside Kenya. Earlier “Reject analytics” choices remain respected. You may turn off basic counting below; this affects future events, not counts already recorded. See <a href="https://vercel.com/docs/analytics/privacy-policy" target="_blank" rel="noopener noreferrer">Vercel’s privacy explanation</a>.</p>
+    </div>
+    <div class="my-6 flex flex-wrap gap-3">
+      <button type="button" data-basic-traffic class={buttonVariants({ variant: 'outline', size: 'lg' })}>Turn off basic visit counting</button>
+      <button type="button" data-privacy-choices class={buttonVariants({ variant: 'outline', size: 'lg' })}>Change Google Analytics choice</button>
+    </div>
+    <div class="article max-w-3xl">
+      <p><strong>Cookies and your choice:</strong> Google Analytics uses first-party cookies to distinguish browsers and sessions. Your choice is stored in this browser. Choose “No Google Analytics” to stop Google Analytics; use the separate basic-counting control above for Vercel, or reopen <strong>Privacy choices</strong> in the footer to change your choice. If you withdraw consent, analytics cookies on this site are cleared where the browser permits.</p>
+      <p><strong>Use and retention:</strong> Market Footnotes uses analytics to understand which research pages are useful and improve the site. It is not used by this project for advertising. Google’s data handling is subject to its <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>. Analytics retention follows the setting configured in the Google Analytics property.</p>
+    </div>
+  </div>
+</BaseLayout>

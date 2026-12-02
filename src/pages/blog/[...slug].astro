@@ -1,0 +1,78 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import FeedbackCard from '@/components/FeedbackCard.astro';
+import PostCard from '@/components/PostCard.astro';
+import { Badge } from '@/components/ui/badge';
+import * as mdx from '@/components/mdx';
+import { formatDate } from '@/lib/format';
+import { getPosts, isCovered } from '@/lib/site';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post, posts } }));
+}
+
+const { post, posts } = Astro.props;
+const { Content, headings } = await render(post);
+const { title, description, pubDate, updatedDate, eyebrow, period, tickers, tags, draft } = post.data;
+const toc = headings.filter((h) => h.depth === 2);
+const related = posts
+  .filter(
+    (p) =>
+      p.id !== post.id &&
+      (p.data.tickers.some((t) => tickers.includes(t)) || (!!p.data.sector && p.data.sector === post.data.sector)),
+  )
+  .slice(0, 3);
+---
+<BaseLayout title={title} description={description} type="article">
+  <article class="mx-auto max-w-6xl px-5 pt-12 sm:px-8 sm:pt-16">
+    <header class="max-w-3xl">
+      <a href="/blog" class="text-sm font-semibold text-muted-foreground hover:text-foreground">← All posts</a>
+      <div class="mt-6 flex flex-wrap items-center gap-2">
+        {draft && <Badge variant="destructive">Draft — not published</Badge>}
+        {eyebrow && <span class="eyebrow">{eyebrow}</span>}
+      </div>
+      <h1 class="mt-4 font-serif text-4xl leading-[1.08] sm:text-5xl">{title}</h1>
+      {period && <p class="mt-4 text-lg text-muted-foreground">{period}</p>}
+      <p class="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm">
+        <time datetime={pubDate.toISOString()}>Published {formatDate(pubDate)}</time>
+        {updatedDate && <span>· Updated {formatDate(updatedDate)}</span>}
+        {tickers.map((t) =>
+          isCovered(t) ? (
+            <a href={`/companies/${t.toLowerCase()}`}><Badge variant="secondary" className="font-bold">{t}</Badge></a>
+          ) : (
+            <Badge variant="secondary" className="font-bold">{t}</Badge>
+          ),
+        )}
+        {tags.map((tag) => <Badge variant="outline">{tag}</Badge>)}
+      </p>
+    </header>
+
+    <div class="mt-10 grid gap-12 lg:grid-cols-[minmax(0,1fr)_220px]">
+      <div class="article max-w-3xl">
+        <Content components={mdx} />
+      </div>
+      {toc.length > 2 && (
+        <nav aria-label="On this page" class="hidden lg:block">
+          <div class="sticky top-28 border-l pl-5 text-sm">
+            <p class="eyebrow mb-3">On this page</p>
+            <ol class="space-y-2">
+              {toc.map((h) => <li><a href={`#${h.slug}`} class="text-muted-foreground hover:text-foreground">{h.text}</a></li>)}
+            </ol>
+          </div>
+        </nav>
+      )}
+    </div>
+  </article>
+
+  <div class="mx-auto mt-16 max-w-6xl space-y-16 px-5 sm:px-8">
+    <FeedbackCard context={tickers[0] ?? title} />
+    {related.length > 0 && (
+      <section aria-labelledby="related-heading">
+        <h2 id="related-heading" class="mb-6 font-serif text-3xl">Keep reading</h2>
+        <div class="grid gap-5 md:grid-cols-3">{related.map((p) => <PostCard post={p} />)}</div>
+      </section>
+    )}
+  </div>
+</BaseLayout>

@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import FeedbackCard from '@/components/FeedbackCard.astro';
+import BankingCompare from '@/components/BankingCompare';
+import evidence from '@/data/banking-evidence.json';
+import { getCompany, isCovered } from '@/lib/site';
+
+// Order and display names for the comparison. Figures come from src/data/banking-evidence.json.
+const BANKS = [
+  { ticker: 'NCBA', name: 'NCBA' },
+  { ticker: 'EQTY', name: 'Equity' },
+  { ticker: 'KCB', name: 'KCB' },
+  { ticker: 'COOP', name: 'Co-op' },
+  { ticker: 'ABSA', name: 'Absa' },
+];
+const banks = await Promise.all(
+  BANKS.map(async (b) => {
+    const c = await getCompany(b.ticker);
+    return {
+      ...b,
+      sourceUrl: c?.data.research.fundamentals.source?.url,
+      href: isCovered(b.ticker) ? `/companies/${b.ticker.toLowerCase()}` : undefined,
+    };
+  }),
+);
+---
+<BaseLayout title="Banking comparison" description="Compare NCBA, Equity, KCB, Co-op and Absa using results from the first half of 2026. No overall winner is implied.">
+  <PageHeader
+    eyebrow="Banking · five-company preview"
+    title="Same sector. Different questions."
+    lede="Compare NCBA, Equity, KCB, Co-op and Absa using results from the first half of 2026. No overall winner is implied."
+  />
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <BankingCompare client:load banks={banks} paths={evidence.decision_paths as any} metrics={evidence.metrics as any} />
+    <p class="mt-8 text-sm text-muted-foreground">{evidence.basis} Evidence as of {evidence.as_of}.</p>
+    <div class="mt-16"><FeedbackCard context="Banking comparison" /></div>
+  </div>
+</BaseLayout>

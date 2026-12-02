@@ -1,0 +1,21 @@
+---
+/**
+ * A highlighted note.
+ *   <Callout title="Comparison limit" tone="warning">…</Callout>
+ * tone: "info" (default), "warning", "caution"
+ */
+interface Props {
+  title?: string;
+  tone?: 'info' | 'warning' | 'caution';
+}
+const { title, tone = 'info' } = Astro.props;
+const tones = {
+  info: 'border-teal/30 bg-teal-soft/50',
+  warning: 'border-gold/40 bg-gold-soft/70',
+  caution: 'border-red/30 bg-red-soft/60',
+};
+---
+<aside class:list={['not-prose my-8 rounded-xl border-l-4 p-5 leading-relaxed', tones[tone]]}>
+  {title && <p class="mb-2 font-semibold">{title}</p>}
+  <div class="space-y-2 [&_a]:font-medium [&_a]:text-primary [&_a]:underline"><slot /></div>
+</aside>
