@@ -1,0 +1,21 @@
+---
+/**
+ * A collapsible "read more" section.
+ *   <More title="Words used here">…</More>
+ * Add `open` to show it expanded by default.
+ */
+interface Props {
+  title: string;
+  open?: boolean;
+}
+const { title, open = false } = Astro.props;
+---
+<details open={open} class="group my-6 rounded-xl border bg-card px-5 not-prose">
+  <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold [&::-webkit-details-marker]:hidden">
+    {title}
+    <span aria-hidden="true" class="text-gold transition-transform group-open:rotate-45">+</span>
+  </summary>
+  <div class="article prose-base pb-5 [&>*:first-child]:mt-0">
+    <slot />
+  </div>
+</details>

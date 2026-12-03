@@ -1,0 +1,32 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+
+const labels = [
+  { tone: 'bg-teal', title: 'Checked', copy: 'We checked the figures against the cited sources. You can follow the links to see where they came from.' },
+  { tone: 'bg-gold', title: 'Checked, with gaps', copy: 'Some evidence is checked, but missing figures or uncertain assumptions limit what it can tell you.' },
+  { tone: 'bg-red', title: 'Not shown', copy: 'We leave out private data, data we do not have permission to share, and figures we cannot use reliably.' },
+];
+---
+<BaseLayout title="Methodology" description="How to read Market Footnotes research labels, and what the research deliberately excludes.">
+  <PageHeader eyebrow="How to read our research" title="How to read our labels" />
+  <div class="mx-auto max-w-site px-5 sm:px-8">
+    <div class="grid gap-5 md:grid-cols-3">
+      {labels.map((l) => (
+        <article class="rounded-2xl border bg-card p-6">
+          <span class:list={['block size-3 rounded-full', l.tone]} aria-hidden="true"></span>
+          <h2 class="mt-4 font-serif text-2xl">{l.title}</h2>
+          <p class="mt-2">{l.copy}</p>
+        </article>
+      ))}
+    </div>
+    <div class="article mt-14 max-w-3xl">
+      <h2>What this research deliberately excludes</h2>
+      <p>Raw market-price history, volume charts and technical indicators are withheld while publication rights are resolved. Where a research view uses a market price, it is a dated, delayed point-in-time quote with a named source—not a live market feed.</p>
+      <h2>Why banks use different measures</h2>
+      <p>Taking deposits and making loans is a bank’s business. We look at what the bank earns on shareholders’ money, how many loans are troubled, and how much protection it has against losses.</p>
+      <h2>When the number of shares changes</h2>
+      <p>Splits, bonus shares and share consolidations change the number of shares, so we adjust earlier prices and trading volumes before comparing them. Rights offers are different: the effect depends on the offer price and whether shareholders buy the new shares. If we haven’t found a record of an event, that doesn’t mean it never happened.</p>
+    </div>
+  </div>
+</BaseLayout>

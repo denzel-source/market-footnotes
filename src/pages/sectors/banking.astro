@@ -1,0 +1,55 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import FeedbackCard from '@/components/FeedbackCard.astro';
+import BankingCompare from '@/components/BankingCompare';
+import evidence from '@/data/banking-evidence.json';
+import { getCompany, isCovered } from '@/lib/site';
+import { BANKS, SECTOR_BENCHMARK, bankIncome, bankIncomeSources, bankMetrics } from '@/lib/banking';
+import { formatDate } from '@/lib/format';
+
+const banks = await Promise.all(
+  BANKS.map(async (b) => {
+    const c = await getCompany(b.ticker);
+    return {
+      ...b,
+      sourceUrl: c?.data.research.fundamentals.source?.url,
+      href: isCovered(b.ticker) ? `/companies/${b.ticker.toLowerCase()}` : undefined,
+    };
+  }),
+);
+---
+<BaseLayout title="Compare Kenyan banks" description="Compare NCBA, Equity, KCB, Co-op and Absa on profitability, loan quality, capital and dividends using results from the first half of 2026. No overall winner is implied.">
+  <header class="mx-auto max-w-site px-5 pt-8 pb-10 sm:px-8 sm:pt-10">
+    <nav aria-label="Breadcrumb" class="text-sm">
+      <ol class="flex items-center gap-2 text-muted-foreground">
+        <li><a href="/sectors" class="hover:text-foreground">Sectors</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page" class="font-semibold text-foreground">Banking</li>
+      </ol>
+    </nav>
+    <div class="mt-5 grid gap-8 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-end">
+      <div>
+        <h1 class="font-serif text-5xl leading-[1.05] sm:text-6xl">Compare Kenyan banks</h1>
+        <p class="mt-4 max-w-2xl text-lg text-muted-foreground sm:text-xl">See how five banks compare on profitability, loan quality, capital and dividends, using results from the first half of 2026. No overall winner is implied.</p>
+      </div>
+      <aside class="panel-dark rounded-2xl p-6">
+        <h2 class="font-serif text-2xl">How to read this comparison</h2>
+        <p class="mt-2 text-white/85">Start with one measure, then open any bank to see the evidence behind it. Then read the comparison by question.</p>
+        <a href="#questions" class="mt-3 inline-block text-sm font-semibold">Jump to the questions ↓</a>
+      </aside>
+    </div>
+  </header>
+  <div class="mx-auto max-w-site px-5 sm:px-8">
+    <BankingCompare
+      client:load
+      banks={banks}
+      paths={evidence.decision_paths as any}
+      metrics={bankMetrics}
+      income={bankIncome}
+      incomeSources={bankIncomeSources}
+      benchmark={SECTOR_BENCHMARK}
+    />
+    <p class="mt-10 border-t pt-6 text-sm text-muted-foreground">{evidence.basis} Evidence as of {formatDate(evidence.as_of)}.</p>
+    <div class="mt-16"><FeedbackCard context="Banking comparison" /></div>
+  </div>
+</BaseLayout>

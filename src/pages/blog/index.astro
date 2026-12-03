@@ -1,0 +1,17 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import PostCard from '@/components/PostCard.astro';
+import { getPosts } from '@/lib/site';
+
+const posts = await getPosts();
+---
+<BaseLayout title="Blog" description="Company stories and research notes on NSE-listed companies, with sources and open questions.">
+  <PageHeader eyebrow="Research notes" title="The blog" lede="Plain-language company stories: what the business does, the numbers that matter, the good news, the worry, and what we still don’t know." />
+  <section class="mx-auto max-w-site px-5 sm:px-8">
+    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+      {posts.map((post) => <PostCard post={post} headingLevel="h2" />)}
+    </div>
+    {posts.length === 0 && <p>No posts yet.</p>}
+  </section>
+</BaseLayout>

@@ -1,0 +1,25 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+import { sectorsFromCoverage } from '@/lib/site';
+
+const sectors = sectorsFromCoverage();
+// Sectors with a full comparison page. Add an entry when a new comparison page is built.
+const comparisons: Record<string, string> = { Banking: '/sectors/banking' };
+---
+<BaseLayout title="Sectors" description="Companies grouped by sector, with comparisons where matched evidence is available.">
+  <PageHeader eyebrow="Coverage" title="Sectors" lede="Choose a company or compare peers where a comparison is available." />
+  <div class="mx-auto grid max-w-site gap-5 px-5 sm:px-8 md:grid-cols-2">
+    {sectors.map((s) => (
+      <article class="rounded-2xl border bg-card p-6">
+        <h2 class="font-serif text-3xl">{s.name}</h2>
+        <ul class="mt-4 space-y-2">
+          {s.companies.map((c) => (
+            <li><a href={`/companies/${c.ticker.toLowerCase()}`} class="font-semibold hover:text-primary"><span class="mr-2 inline-block w-14 text-muted-foreground">{c.ticker}</span>{c.company}</a></li>
+          ))}
+        </ul>
+        {comparisons[s.name] && <a href={comparisons[s.name]} class="mt-5 inline-block font-semibold text-primary">Compare the {s.name.toLowerCase()} companies →</a>}
+      </article>
+    ))}
+  </div>
+</BaseLayout>

@@ -4,7 +4,7 @@ Updated: 2026-11-25 (Africa/Nairobi).
 
 Framework: question → evidence for and against → interpretation and confidence → tests and watch items → next action → validation → dated change log.
 
-These records are internal working notes in the private repository, outside `dist`, which is the only published directory. Do not put credentials, personal records, private notebook extracts or confidential documents here. Use approved public sources and concise research references. A private repository is still accessible to authorised GitHub/Vercel integrations.
+These records are internal working notes in the private repository, outside `src/content` and `src/data`, which hold the published site content. Do not put credentials, personal records, private notebook extracts or confidential documents here. Use approved public sources and concise research references. A private repository is still accessible to authorised GitHub/Vercel integrations.
 
 On every company update: read its record, verify the new source and reporting period, record what changed and what did not, assess the existing tests, update the public profile only after review, and append a dated change entry. Never silently replace prior conclusions. Separate fact, interpretation, hypothesis and proposed UI work. Unconfirmed developments are watch items, not facts. This is a manual workflow, not an automated monitoring service.
 

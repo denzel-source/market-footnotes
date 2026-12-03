@@ -1,0 +1,46 @@
+---
+/**
+ * Low/base/high valuation bar chart, drawn from a company profile so figures stay in sync.
+ *   <Scenarios ticker="NCBA" />
+ * Add `showBookMultiple` to print "x× book value" under each bar.
+ */
+import { getEntry } from 'astro:content';
+import { money } from '@/lib/format';
+
+interface Props {
+  ticker: string;
+  caption?: string;
+  showBookMultiple?: boolean;
+}
+const { ticker, caption = 'Draft valuation scenarios · KES per share', showBookMultiple = false } = Astro.props;
+const company = await getEntry('companies', ticker.toLowerCase());
+const scenario = company?.data.research.valuation.scenario;
+const book = company?.data.research.fundamentals.metrics.book_value_per_share ?? null;
+const keys = ['low', 'base', 'high'] as const;
+const valid = scenario && keys.every((k) => Number.isFinite(scenario[k]) && scenario[k] > 0);
+const max = valid ? Math.max(...keys.map((k) => scenario![k])) : 1;
+---
+{valid ? (
+  <figure class="not-prose my-8 rounded-xl border bg-card p-5">
+    <figcaption class="mb-4 text-sm font-semibold text-muted-foreground">{caption}</figcaption>
+    <div class="space-y-3">
+      {keys.map((k) => (
+        <div class="grid grid-cols-[3.5rem_1fr_auto] items-center gap-3">
+          <span class="text-sm font-semibold capitalize">{k}</span>
+          <div class="h-3 overflow-hidden rounded-full bg-muted" aria-hidden="true">
+            <span class="block h-full rounded-full bg-primary" style={`width:${(scenario![k] / max) * 100}%`}></span>
+          </div>
+          <strong class="text-right tabular-nums">
+            KES {money.format(scenario![k])}
+            {showBookMultiple && book ? (
+              <small class="block text-xs font-normal text-muted-foreground">{(scenario![k] / book).toFixed(2)}× book value</small>
+            ) : null}
+          </strong>
+        </div>
+      ))}
+    </div>
+    <p class="mt-4 text-sm text-muted-foreground">Same scale, starting at zero. These are model outcomes, not probabilities or price forecasts. No current-price comparison is shown.</p>
+  </figure>
+) : (
+  <p>Scenario figures are unavailable for this profile.</p>
+)}

@@ -1,0 +1,35 @@
+---
+/**
+ * Dividends vs earnings table, read from the company profile's income_return.payout_review.
+ *   <PayoutReview ticker="NCBA" />
+ */
+import { getEntry } from 'astro:content';
+interface Props { ticker: string; title?: string }
+const { ticker, title = 'Dividends in relation to earnings' } = Astro.props;
+const company = await getEntry('companies', ticker.toLowerCase());
+const review = company?.data.income_return.payout_review;
+const paid = (review as any)?.payment_confirmation;
+---
+{review && (
+  <details class="group my-6 rounded-xl border bg-card px-5 not-prose">
+    <summary class="flex cursor-pointer list-none items-center justify-between gap-4 py-4 font-semibold [&::-webkit-details-marker]:hidden">
+      {title}<span aria-hidden="true" class="text-gold transition-transform group-open:rotate-45">+</span>
+    </summary>
+    <div class="space-y-4 pb-5">
+      <p>{review.summary}</p>
+      <div class="grid gap-3 sm:grid-cols-3">
+        {review.records.map((r) => (
+          <article class="rounded-lg border bg-background p-4 text-sm">
+            <h4 class="font-serif text-lg">FY{r.financial_year}</h4>
+            <p>Dividend: KES {r.dividend_per_share.toFixed(2)} per share</p>
+            <p>Reported earnings: KES {r.reported_eps.toFixed(2)} per share</p>
+            <p class="mt-2">About KES {Math.round(r.calculated_payout_pct)} in dividends per KES 100 of reported earnings</p>
+            <a class="mt-2 inline-block font-medium text-primary underline" href={r.source_url} target="_blank" rel="noopener noreferrer">Annual report ↗</a>
+          </article>
+        ))}
+      </div>
+      <p class="text-sm text-muted-foreground">{review.basis}</p>
+      {paid && <p class="text-sm">The annual report confirms the FY{paid.financial_year} {paid.type} dividend of KES {paid.amount.toFixed(2)} was paid on {new Date(paid.payment_date + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.</p>}
+    </div>
+  </details>
+)}

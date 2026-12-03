@@ -1,0 +1,9 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PageHeader from '@/components/PageHeader.astro';
+---
+<BaseLayout title="Page not found">
+  <PageHeader eyebrow="404" title="We couldn’t find that page." lede="It may have moved when the site was reorganised.">
+    <p class="mt-6"><a href="/" class="font-semibold text-primary">Go to the homepage →</a> · <a href="/blog" class="font-semibold text-primary">Browse the blog →</a></p>
+  </PageHeader>
+</BaseLayout>

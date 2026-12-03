@@ -1,0 +1,186 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import PostCard from '@/components/PostCard.astro';
+import FeedbackCard from '@/components/FeedbackCard.astro';
+import { Badge } from '@/components/ui/badge';
+import { buttonVariants } from '@/components/ui/button';
+import { formatDate, isSafeUrl } from '@/lib/format';
+import { coveredCompanies, getCompany, getPosts, postsForTicker, companyStory } from '@/lib/site';
+import { bankFigure, bankIncome, bankIncomeSources, bankMetrics, formatBankValue, isComparedBank } from '@/lib/banking';
+import PeerBars from '@/components/PeerBars.astro';
+
+export async function getStaticPaths() {
+  return coveredCompanies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { coverage: c } }));
+}
+
+const { coverage } = Astro.props;
+const company = await getCompany(coverage.ticker);
+const stories = postsForTicker(await getPosts(), coverage.ticker);
+const [lead, ...older] = stories;
+
+/*
+ * Only approved source links are rendered from the research profile.
+ * The profile JSON also holds working values (candidate valuation ranges, interim
+ * conclusions, internal warnings) that are deliberately not published. Review them
+ * with the researcher before rendering any more of the profile here.
+ */
+const source = company?.data.research.fundamentals.source;
+const refs = [...(source?.approved_references ?? []), ...(source?.url ? [{ title: source.title, url: source.url }] : [])];
+const sources = [...new Map(refs.filter((r) => isSafeUrl(r.url)).map((r) => [r.url, r])).values()];
+const isBank = coverage.sector === 'Banking' && isComparedBank(coverage.ticker);
+const income = bankIncome[coverage.ticker];
+const incomeSource = bankIncomeSources[coverage.ticker];
+const nplLimitation = bankMetrics.find((m) => m.key === 'gross_npl_ratio_pct')?.limitation;
+const KEY_FIGURES: [string, string][] = [
+  ['return_on_equity_pct', 'Return on equity'],
+  ['gross_npl_ratio_pct', 'Bad-loan ratio'],
+  ['capital_adequacy_total_pct', 'Total capital adequacy'],
+];
+const sections = [
+  { id: 'story', label: 'Latest story' },
+  ...(isBank ? [{ id: 'loan-quality', label: 'Loan quality' }] : []),
+  ...(income ? [{ id: 'dividends', label: 'Dividends' }] : []),
+  { id: 'sources', label: 'Sources' },
+];
+---
+<BaseLayout title={`${coverage.company} (${coverage.ticker})`} description={companyStory[coverage.ticker] ?? `Research on ${coverage.company}.`}>
+  <header class="mx-auto max-w-site px-5 pt-8 pb-10 sm:px-8 sm:pt-10">
+    <nav aria-label="Breadcrumb" class="text-sm">
+      <ol class="flex flex-wrap items-center gap-2 text-muted-foreground">
+        <li><a href="/#coverage-heading" class="hover:text-foreground">Research</a></li>
+        <li aria-hidden="true">/</li>
+        <li><a href={isBank ? '/sectors/banking' : '/sectors'} class="hover:text-foreground">{coverage.sector}</a></li>
+        <li aria-hidden="true">/</li>
+        <li aria-current="page" class="font-semibold text-foreground">{coverage.ticker}</li>
+      </ol>
+    </nav>
+    <h1 class="mt-5 font-serif text-5xl leading-[1.05] sm:text-6xl">{coverage.company}</h1>
+    <p class="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1 text-lg">
+      <span class="font-semibold">{coverage.ticker}</span><span aria-hidden="true">·</span><span>{coverage.sector}</span>
+      <Badge variant="outline" className="ml-2">Published · open checks</Badge>
+    </p>
+
+    <div class="mt-10 grid gap-10 lg:grid-cols-[minmax(0,1fr)_400px] lg:items-start">
+      <div>
+        <span class="inline-block bg-gold px-3 py-1 text-xs font-bold tracking-[0.18em] text-white uppercase">The story</span>
+        <p class="mt-4 font-serif text-4xl leading-tight sm:text-5xl">{companyStory[coverage.ticker] ?? `What drives ${coverage.company}?`}</p>
+        {lead && <p class="mt-5 max-w-2xl text-lg text-muted-foreground">{lead.data.description}</p>}
+        {lead && <a href={`/blog/${lead.id}`} class={buttonVariants({ size: 'lg', className: 'mt-6 h-11 px-5 text-base' })}>Read the full story →</a>}
+      </div>
+
+      <aside class="panel-dark rounded-2xl p-6 sm:p-7" aria-labelledby="figures-heading">
+        <h2 id="figures-heading" class="font-serif text-3xl">{isBank ? 'Key figures' : 'At a glance'}</h2>
+        {isBank ? (
+          <>
+            <dl class="mt-4 divide-y divide-white/15 border-y border-white/15">
+              {KEY_FIGURES.map(([key, label]) => (
+                <div class="flex items-baseline justify-between gap-4 py-3">
+                  <dt class="text-white/85">{label}</dt>
+                  <dd class="font-serif text-2xl tabular-nums">{formatBankValue(key, bankFigure(key, coverage.ticker)?.value, coverage.ticker)}</dd>
+                </div>
+              ))}
+            </dl>
+            <p class="mt-3 text-sm text-white/70 italic">First half of 2026 · group figures as reported by the company. A dash means the figure is not yet added, not zero.</p>
+          </>
+        ) : (
+          <dl class="mt-4 divide-y divide-white/15 border-y border-white/15">
+            {lead?.data.period && <div class="py-3"><dt class="text-sm text-white/70">Latest results covered</dt><dd class="mt-1">{lead.data.period}</dd></div>}
+            {lead && <div class="py-3"><dt class="text-sm text-white/70">Latest story published</dt><dd class="mt-1">{formatDate(lead.data.pubDate)}</dd></div>}
+          </dl>
+        )}
+        <div class="mt-5 rounded-lg bg-white/8 p-4 text-sm">
+          <p class="eyebrow mb-1">Valuation</p>
+          <p>Scenario work is under review. No fair value or share-price gap is published yet.</p>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <nav aria-label="On this page" class="sticky top-18 z-20 border-y bg-background/95 backdrop-blur-md">
+    <ul class="mx-auto flex max-w-site gap-6 overflow-x-auto px-5 text-sm font-semibold whitespace-nowrap sm:gap-10 sm:px-8">
+      {sections.map((s) => (
+        <li><a href={`#${s.id}`} class="block border-b-2 border-transparent py-4 text-muted-foreground no-underline hover:border-primary hover:text-foreground">{s.label}</a></li>
+      ))}
+    </ul>
+  </nav>
+
+  <div class="mx-auto max-w-site space-y-16 px-5 pt-12 sm:px-8">
+    <section id="story" aria-labelledby="lead-heading" class="scroll-mt-36">
+      {lead ? (
+        <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
+          <div class="rounded-2xl border bg-card p-6 sm:p-8">
+            <p class="eyebrow mb-3">Latest story · {formatDate(lead.data.pubDate)}</p>
+            <h2 id="lead-heading" class="font-serif text-4xl leading-tight">{lead.data.title}</h2>
+            {lead.data.period && <p class="mt-3 text-muted-foreground">{lead.data.period}</p>}
+            <p class="mt-4 text-lg">{lead.data.description}</p>
+            <a href={`/blog/${lead.id}`} class="mt-6 inline-block font-semibold text-primary">Read the story →</a>
+          </div>
+          {isBank && (
+            <a href="/sectors/banking" class="flex flex-col justify-between rounded-2xl border bg-teal-soft/60 p-6 text-foreground no-underline hover:shadow-md">
+              <div>
+                <p class="eyebrow mb-2">Sector context</p>
+                <p class="font-serif text-2xl">Compare the five banks</p>
+                <p class="mt-2 text-sm">NCBA, Equity, KCB, Co-op and Absa side by side. No overall winner is implied.</p>
+              </div>
+              <span class="mt-6 font-semibold text-primary">Open the comparison →</span>
+            </a>
+          )}
+        </div>
+      ) : (
+        <p id="lead-heading">No published story for this company yet.</p>
+      )}
+    </section>
+
+    {isBank && (
+      <section id="loan-quality" aria-labelledby="loan-quality-heading" class="grid scroll-mt-36 gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] lg:items-start">
+        <div>
+          <p class="eyebrow mb-2">Loan quality</p>
+          <h2 id="loan-quality-heading" class="font-serif text-4xl">How much of the loan book has gone bad?</h2>
+          <p class="mt-4 text-lg">The bad-loan ratio shows how much of the loan book is classified as non-performing. A lower figure means fewer problem loans, but it does not show how well those loans are covered by provisions.</p>
+          {nplLimitation && <p class="mt-4 text-muted-foreground">{nplLimitation}</p>}
+          <a href="/sectors/banking" class="mt-5 inline-block font-semibold text-primary underline underline-offset-4">Explore the banking comparison →</a>
+        </div>
+        <PeerBars metricKey="gross_npl_ratio_pct" highlight={coverage.ticker} caption="Bad-loan ratio" />
+      </section>
+    )}
+
+    {income && (
+      <section id="dividends" aria-labelledby="dividends-heading" class="scroll-mt-36 rounded-2xl border bg-card p-6 sm:p-8">
+        <p class="eyebrow mb-2">Dividends</p>
+        <h2 id="dividends-heading" class="font-serif text-3xl">How much profit reaches shareholders?</h2>
+        <p class="mt-4 max-w-3xl text-lg">{income}</p>
+        {isSafeUrl(incomeSource) && <a href={incomeSource} target="_blank" rel="noopener noreferrer" class="mt-4 inline-block text-sm text-primary underline">Dividend source ↗</a>}
+      </section>
+    )}
+
+    {older.length > 0 && (
+      <section aria-labelledby="older-heading">
+        <h2 id="older-heading" class="mb-5 font-serif text-3xl">Earlier posts</h2>
+        <div class="grid gap-5 md:grid-cols-2">{older.map((p) => <PostCard post={p} />)}</div>
+      </section>
+    )}
+
+    <section id="sources" aria-labelledby="sources-heading" class="grid scroll-mt-36 gap-6 md:grid-cols-2">
+      <div class="rounded-2xl border bg-card p-6">
+        <p class="eyebrow mb-3">Sources</p>
+        <h2 id="sources-heading" class="font-serif text-3xl">Trace the facts</h2>
+        {sources.length ? (
+          <ul class="mt-4 space-y-3">
+            {sources.map((r) => <li><a href={r.url} target="_blank" rel="noopener noreferrer" class="text-primary underline">{r.title || r.url} ↗</a></li>)}
+          </ul>
+        ) : (
+          <p class="mt-3">No public source links are available for this profile yet.</p>
+        )}
+        {company && <p class="mt-5 text-sm text-muted-foreground">Profile updated {formatDate(company.data.publication_as_of)}</p>}
+      </div>
+      <div class="self-start rounded-2xl border bg-paper-deep/60 p-6">
+        <h2 class="font-serif text-2xl">Why there is no price chart</h2>
+        <p class="mt-3">Raw market history and technical indicators are withheld pending publication-rights clearance. Any displayed reference price is dated, delayed and source-labelled.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="mx-auto mt-16 max-w-site px-5 sm:px-8">
+    <FeedbackCard context={coverage.ticker} />
+  </div>
+</BaseLayout>

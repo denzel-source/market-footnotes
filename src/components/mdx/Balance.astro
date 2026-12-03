@@ -1,0 +1,25 @@
+---
+/**
+ * "The good news and the worry" side-by-side panel.
+ *   <Balance good="Profit grew…" worry="Loan-loss costs rose…" />
+ * Or use the named slots for longer text with links:
+ *   <Balance><Fragment slot="good">…</Fragment><Fragment slot="worry">…</Fragment></Balance>
+ */
+interface Props {
+  good?: string;
+  worry?: string;
+  goodTitle?: string;
+  worryTitle?: string;
+}
+const { good, worry, goodTitle = 'The good news', worryTitle = 'The worry' } = Astro.props;
+---
+<div class="not-prose my-8 grid gap-4 md:grid-cols-2">
+  <article class="rounded-xl border border-teal/25 bg-teal-soft/60 p-5">
+    <h3 class="font-serif text-xl">{goodTitle}</h3>
+    <div class="mt-2 leading-relaxed">{good ?? <slot name="good" />}</div>
+  </article>
+  <article class="rounded-xl border border-red/25 bg-red-soft/60 p-5">
+    <h3 class="font-serif text-xl">{worryTitle}</h3>
+    <div class="mt-2 leading-relaxed">{worry ?? <slot name="worry" />}</div>
+  </article>
+</div>
