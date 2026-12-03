@@ -33,7 +33,7 @@ npx astro check    # type and content-schema check
 ## Publication rules carried over from the previous site
 
 - Only tickers in `src/data/coverage.json` get a company page.
-- Company pages render the published stories and approved source links only. Profiles also contain working values (candidate valuation ranges, interim conclusions, internal warnings) that were never shown publicly; review with the researcher before rendering more of a profile.
+- Company pages render the published stories and approved source links only. Profiles also contain working values and internal warnings. Some provisional valuation scenarios have been published as clearly labelled illustrations; this does not approve their assumptions. Exact scenario values are gated by `src/lib/valuation-publication.ts`. Review new outputs before exposing them.
 - Market-price history and technical indicators remain withheld.
 - Old hash links (`/#NCBA`, `/#banking`, …) redirect to the new pages.
 

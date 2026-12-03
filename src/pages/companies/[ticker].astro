@@ -8,6 +8,7 @@ import { formatDate, isSafeUrl } from '@/lib/format';
 import { coveredCompanies, getCompany, getPosts, postsForTicker, companyStory } from '@/lib/site';
 import { bankFigure, bankIncome, bankIncomeSources, bankMetrics, formatBankValue, isComparedBank } from '@/lib/banking';
 import PeerBars from '@/components/PeerBars.astro';
+import { canPublishScenarios } from '@/lib/valuation-publication';
 
 export async function getStaticPaths() {
   return coveredCompanies.map((c) => ({ params: { ticker: c.ticker.toLowerCase() }, props: { coverage: c } }));
@@ -29,6 +30,7 @@ const refs = [...(source?.approved_references ?? []), ...(source?.url ? [{ title
 const sources = [...new Map(refs.filter((r) => isSafeUrl(r.url)).map((r) => [r.url, r])).values()];
 const isBank = coverage.sector === 'Banking' && isComparedBank(coverage.ticker);
 const income = bankIncome[coverage.ticker];
+const hasPublishedScenarios = !!company && canPublishScenarios(coverage.ticker, company.data.research.valuation.scenario);
 const incomeSource = bankIncomeSources[coverage.ticker];
 const nplLimitation = bankMetrics.find((m) => m.key === 'gross_npl_ratio_pct')?.limitation;
 const KEY_FIGURES: [string, string][] = [
@@ -90,7 +92,7 @@ const sections = [
         )}
         <div class="mt-5 rounded-lg bg-white/8 p-4 text-sm">
           <p class="eyebrow mb-1">Valuation</p>
-          <p>Scenario work is under review. No fair value or share-price gap is published yet.</p>
+          <p>{hasPublishedScenarios ? 'Illustrative valuation scenarios are available in the research story. Their assumptions remain provisional; they are not price forecasts or a verified share-price comparison.' : 'Valuation work is still under review. No approved scenario range is shown on this overview.'}</p>
         </div>
       </aside>
     </div>

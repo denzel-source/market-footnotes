@@ -6,6 +6,7 @@
  */
 import { getEntry } from 'astro:content';
 import { money } from '@/lib/format';
+import { canPublishScenarios } from '@/lib/valuation-publication';
 
 interface Props {
   ticker: string;
@@ -17,7 +18,7 @@ const company = await getEntry('companies', ticker.toLowerCase());
 const scenario = company?.data.research.valuation.scenario;
 const book = company?.data.research.fundamentals.metrics.book_value_per_share ?? null;
 const keys = ['low', 'base', 'high'] as const;
-const valid = scenario && keys.every((k) => Number.isFinite(scenario[k]) && scenario[k] > 0);
+const valid = canPublishScenarios(ticker, scenario) && scenario && keys.every((k) => Number.isFinite(scenario[k]) && scenario[k] > 0);
 const max = valid ? Math.max(...keys.map((k) => scenario![k])) : 1;
 ---
 {valid ? (
@@ -42,5 +43,5 @@ const max = valid ? Math.max(...keys.map((k) => scenario![k])) : 1;
     <p class="mt-4 text-sm text-muted-foreground">Same scale, starting at zero. These are model outcomes, not probabilities or price forecasts. No current-price comparison is shown.</p>
   </figure>
 ) : (
-  <p>Scenario figures are unavailable for this profile.</p>
+  <p>A reviewed illustrative range is not available for this version of the research.</p>
 )}
