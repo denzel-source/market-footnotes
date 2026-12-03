@@ -26,7 +26,7 @@ const related = posts
   .slice(0, 3);
 ---
 <BaseLayout title={title} description={description} type="article">
-  <article class="mx-auto max-w-6xl px-5 pt-12 sm:px-8 sm:pt-16">
+  <article class="mx-auto max-w-site px-5 pt-12 sm:px-8 sm:pt-16">
     <header class="max-w-3xl">
       <a href="/blog" class="text-sm font-semibold text-muted-foreground hover:text-foreground">← All posts</a>
       <div class="mt-6 flex flex-wrap items-center gap-2">
@@ -66,7 +66,7 @@ const related = posts
     </div>
   </article>
 
-  <div class="mx-auto mt-16 max-w-6xl space-y-16 px-5 sm:px-8">
+  <div class="mx-auto mt-16 max-w-site space-y-16 px-5 sm:px-8">
     <FeedbackCard context={tickers[0] ?? title} />
     {related.length > 0 && (
       <section aria-labelledby="related-heading">

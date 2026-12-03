@@ -50,6 +50,9 @@
   --font-serif: "DM Serif Display", Georgia, serif;
   --font-heading: var(--font-serif);
 
+  /* Page container width: max-w-site. Change here to widen or narrow every page. */
+  --container-site: 90rem;
+
   --color-gold: var(--gold);
   --color-gold-soft: var(--gold-soft);
   --color-teal: var(--teal);
@@ -57,6 +60,9 @@
   --color-red: var(--red);
   --color-red-soft: var(--red-soft);
   --color-paper-deep: var(--paper-deep);
+  --color-ink: var(--ink);
+  --color-ink-panel: #0f3532;
+  --color-gold-light: #e2c07d;
 
   --color-ring: var(--ring);
   --color-input: var(--input);
@@ -98,6 +104,16 @@
 @layer components {
   .eyebrow {
     @apply text-[11px] font-bold uppercase tracking-[0.18em] text-gold;
+  }
+  /* Dark evidence panel used for headline figures. */
+  .panel-dark {
+    @apply bg-ink-panel text-[#f4f0e8];
+  }
+  .panel-dark .eyebrow {
+    @apply text-gold-light;
+  }
+  .panel-dark a {
+    @apply text-white underline decoration-gold-light/70 underline-offset-4 hover:decoration-white;
   }
   /* Long-form article styling for blog posts written in Markdown. */
   .article {

@@ -2,10 +2,10 @@
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import PostCard from '@/components/PostCard.astro';
 import FeedbackCard from '@/components/FeedbackCard.astro';
-import ReadingGuide from '@/components/mdx/ReadingGuide';
+import QuestionStarter from '@/components/QuestionStarter';
 import { Badge } from '@/components/ui/badge';
-import { buttonVariants } from '@/components/ui/button';
 import { coveredCompanies, companyStory, getPosts, sectorsFromCoverage } from '@/lib/site';
+import { bankFigure, formatBankValue, isComparedBank } from '@/lib/banking';
 
 const posts = await getPosts();
 const featured = posts.filter((p) => p.data.featured).slice(0, 2);
@@ -13,50 +13,34 @@ const latest = posts.filter((p) => !featured.includes(p)).slice(0, 6);
 const sectorCount = sectorsFromCoverage().length;
 ---
 <BaseLayout>
-  <section class="mx-auto grid max-w-6xl gap-12 px-5 pt-16 pb-16 sm:px-8 sm:pt-24 lg:grid-cols-[1fr_320px] lg:items-end">
+  <section class="mx-auto grid max-w-site gap-10 px-5 pt-14 pb-12 sm:px-8 sm:pt-20 lg:grid-cols-[1fr_340px] lg:items-center">
     <div>
       <p class="eyebrow mb-5">Evidence before confidence</p>
-      <h1 class="font-serif text-5xl leading-[1.02] sm:text-7xl">
+      <h1 class="font-serif text-5xl leading-[1.02] sm:text-6xl lg:text-[3.6rem]">
         Understand the business.<br /><em class="text-primary">Ask better investing questions.</em>
       </h1>
       <p class="mt-6 max-w-2xl text-lg text-muted-foreground sm:text-xl">
         Understand how Kenyan listed companies earn, what is changing, and what could challenge the investment case. Follow a guided story, then inspect the evidence.
       </p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a href="/blog" class={buttonVariants({ size: 'lg', className: 'h-11 px-5 text-base' })}>Read the latest research</a>
-        <a href="/sectors/banking" class={buttonVariants({ variant: 'outline', size: 'lg', className: 'h-11 border-foreground/30 px-5 text-base' })}>Compare the banks</a>
-      </div>
     </div>
-    <aside class="rounded-2xl border bg-card p-6">
-      <p class="font-serif text-6xl">{coveredCompanies.length}</p>
-      <p>companies across {sectorCount} sectors</p>
-      <hr class="my-5" />
+    <aside class="panel-dark rounded-2xl p-7 shadow-xl shadow-ink/10" aria-label="Coverage and a current evidence point">
+      <p class="font-serif text-7xl leading-none text-gold-light">{coveredCompanies.length}</p>
+      <p class="mt-2 text-lg">companies across {sectorCount} sectors</p>
+      <hr class="my-5 border-white/20" />
       <p class="eyebrow mb-3">A current evidence point · NCBA</p>
-      <p><strong>January–June profit rose 12.2%</strong>; expected loan-loss costs increased to KES 5.2bn from KES 3.2bn.</p>
-      <p class="mt-2 text-sm text-muted-foreground">Read the earnings growth alongside the higher credit cost.</p>
-      <a href="/blog/ncba-h1-2026" class="mt-4 inline-block font-semibold text-primary">Read the evidence →</a>
+      <p class="text-lg leading-snug"><strong>January–June profit rose 12.2%</strong>; expected loan-loss costs increased to KES 5.2bn from KES 3.2bn.</p>
+      <p class="mt-3 text-sm text-white/75">Read the earnings growth alongside the higher credit cost.</p>
+      <a href="/blog/ncba-h1-2026" class="mt-5 inline-block font-semibold">Read the evidence →</a>
     </aside>
   </section>
 
-  {featured.length > 0 && (
-    <section class="mx-auto max-w-6xl px-5 pb-16 sm:px-8" aria-labelledby="featured-heading">
-      <h2 id="featured-heading" class="eyebrow mb-5">Featured</h2>
-      <div class="grid gap-5 md:grid-cols-2">
-        {featured.map((post) => <PostCard post={post} />)}
-      </div>
-    </section>
-  )}
-
-  <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8" aria-labelledby="journey-title">
-    <div class="grid gap-8 rounded-3xl bg-paper-deep/60 p-6 sm:p-10 lg:grid-cols-[1fr_1.3fr] lg:items-center">
-      <div>
-        <p class="eyebrow mb-3">Start with your question</p>
-        <h2 id="journey-title" class="font-serif text-4xl">What are you trying to understand?</h2>
-        <p class="mt-4 text-muted-foreground">Pick a focus and time horizon, then take the question into any company story.</p>
-      </div>
-      <ReadingGuide
+  <section class="mx-auto max-w-site px-5 pb-16 sm:px-8" aria-labelledby="journey-title">
+    <div class="rounded-2xl border bg-card/70 p-6 shadow-sm sm:p-8">
+      <p class="eyebrow mb-2">Start with your question</p>
+      <h2 id="journey-title" class="font-serif text-3xl sm:text-4xl">What are you trying to understand?</h2>
+      <p class="mt-2 mb-6 text-muted-foreground">Pick a focus and time horizon, then take the question into the bank comparison or any company story.</p>
+      <QuestionStarter
         client:visible
-        heading="Take this question with you"
         questions={{
           business: { long: 'Can profits keep growing if business conditions get tougher?', near: 'Do the next results show profits growing faster than costs?' },
           income: { long: 'Can profits support dividends while the business keeps enough money to reinvest?', near: 'Will the next results show enough profit and cash to support the dividend?' },
@@ -66,34 +50,55 @@ const sectorCount = sectorsFromCoverage().length;
     </div>
   </section>
 
-  <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8" aria-labelledby="coverage-heading">
-    <div class="mb-8 flex flex-col gap-3 md:flex-row md:items-end md:justify-between">
+  <section class="mx-auto max-w-site scroll-mt-24 px-5 pb-20 sm:px-8" aria-labelledby="coverage-heading">
+    <div class="mb-8 flex flex-col gap-3 border-b pb-6 md:flex-row md:items-end md:justify-between">
       <div>
         <p class="eyebrow mb-3">Companies we cover</p>
-        <h2 id="coverage-heading" class="font-serif text-4xl">Choose a company</h2>
+        <h2 id="coverage-heading" class="scroll-mt-28 font-serif text-4xl">Choose a company</h2>
       </div>
       <p class="max-w-md text-muted-foreground">Open a company to see not only what is known, but what the evidence supports, what challenges it and what to watch next.</p>
     </div>
-    <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {coveredCompanies.map((c) => (
-        <a href={`/companies/${c.ticker.toLowerCase()}`} class="group flex flex-col rounded-2xl border bg-card p-6 no-underline transition hover:-translate-y-0.5 hover:shadow-lg">
-          <div class="flex items-center justify-between">
-            <span class="font-serif text-3xl">{c.ticker}</span>
-            <Badge variant="outline">{c.sector}</Badge>
+        <a href={`/companies/${c.ticker.toLowerCase()}`} class="group flex flex-col rounded-xl border border-t-4 border-t-primary bg-card p-6 text-foreground no-underline transition hover:-translate-y-0.5 hover:shadow-lg">
+          <div class="flex items-start justify-between gap-3">
+            <span class="font-serif text-4xl leading-none">{c.ticker}</span>
+            <Badge variant="secondary" className="bg-teal-soft text-[11px] font-semibold">{c.sector}</Badge>
           </div>
-          <p class="mt-2 font-semibold">{c.company}</p>
-          <p class="mt-4 text-muted-foreground">
-            <span class="eyebrow mb-1 block">The story</span>
-            {companyStory[c.ticker] ?? 'Explore the business, its risks and the evidence.'}
-          </p>
-          <span class="mt-auto pt-5 text-sm font-semibold text-primary">Open research →</span>
+          <p class="mt-3 font-serif text-xl">{c.company}</p>
+          <p class="eyebrow mt-5 mb-1">The story</p>
+          <p class="font-serif text-lg leading-snug">{companyStory[c.ticker] ?? 'Explore the business, its risks and the evidence.'}</p>
+          {isComparedBank(c.ticker) && (
+            <div class="mt-5 rounded-lg bg-paper-deep/50 px-4 py-3 text-sm">
+              <dl class="grid grid-cols-2 gap-3">
+                <div><dt class="text-muted-foreground">Return on equity</dt><dd class="font-semibold tabular-nums">{formatBankValue('return_on_equity_pct', bankFigure('return_on_equity_pct', c.ticker)?.value, c.ticker)}</dd></div>
+                <div><dt class="text-muted-foreground">Bad-loan ratio</dt><dd class="font-semibold tabular-nums">{formatBankValue('gross_npl_ratio_pct', bankFigure('gross_npl_ratio_pct', c.ticker)?.value, c.ticker)}</dd></div>
+              </dl>
+              <p class="mt-2 text-xs text-muted-foreground">First half of 2026 · company-reported</p>
+            </div>
+          )}
+          <div class="mt-auto pt-6">
+            <span class="flex items-center justify-between border-t pt-4 text-sm font-semibold text-primary">
+              Open research <span aria-hidden="true" class="transition group-hover:translate-x-1">→</span>
+            </span>
+          </div>
         </a>
       ))}
     </div>
   </section>
 
+  {featured.length > 0 && (
+    <section class="mx-auto max-w-site px-5 pb-20 sm:px-8" aria-labelledby="featured-heading">
+      <p class="eyebrow mb-3">Featured</p>
+      <h2 id="featured-heading" class="mb-8 font-serif text-4xl">Start with these stories</h2>
+      <div class="grid gap-5 md:grid-cols-2">
+        {featured.map((post) => <PostCard post={post} />)}
+      </div>
+    </section>
+  )}
+
   {latest.length > 0 && (
-    <section class="mx-auto max-w-6xl px-5 pb-20 sm:px-8" aria-labelledby="latest-heading">
+    <section class="mx-auto max-w-site px-5 pb-20 sm:px-8" aria-labelledby="latest-heading">
       <div class="mb-8 flex items-end justify-between">
         <h2 id="latest-heading" class="font-serif text-4xl">Latest research</h2>
         <a href="/blog" class="font-semibold text-primary">All posts →</a>
@@ -104,7 +109,7 @@ const sectorCount = sectorsFromCoverage().length;
     </section>
   )}
 
-  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+  <div class="mx-auto max-w-site px-5 sm:px-8">
     <FeedbackCard context="Homepage" />
   </div>
 
