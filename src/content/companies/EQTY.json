@@ -22,12 +22,52 @@
         "common_equity": 332015141000,
         "book_value_per_share": 87.9819,
         "tangible_book_value_per_share": 82.5794,
-        "gross_npl_ratio_pct": 9.5
+        "gross_npl_ratio_pct": 9.5,
+        "capital_adequacy_total_pct": 18.7,
+        "customer_deposits": 1589419802000
       },
       "source": {
         "title": "Equity Group official H1 2026 financial statements/results release",
         "url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
         "document_date": "2026-08-19"
+      },
+      "metric_metadata": {
+        "return_on_equity_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "gross_npl_ratio_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "capital_adequacy_total_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "customer_deposits": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf",
+          "unit": "KES",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        }
       }
     },
     "quality_assessment": [
@@ -67,7 +107,7 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "BVPS sensitivity \u00b7 beta pending",
+      "label": "BVPS sensitivity · beta pending",
       "method": "justified_pb",
       "valuation_date": "2026-11-26",
       "currency": "KES",
@@ -81,22 +121,22 @@
       "assumptions": {
         "book_value_basis": "H1 2026 common equity / issued shares; BVPS includes intangible assets",
         "bvps": 87.9819,
-        "beta": 1.0,
+        "beta": 1,
         "beta_status": "pending_verification",
         "risk_free_rate_pct": 12.4,
         "equity_premium_pct": 6.5,
         "required_return_pct": 18.9,
-        "terminal_growth_pct": 11.0,
+        "terminal_growth_pct": 11,
         "roe_scenarios_pct": [
-          18.0,
-          22.0,
+          18,
+          22,
           26.5
         ]
       },
       "previous_model": {
         "publication_state": "publish_with_warning",
         "state": "candidate_pending",
-        "label": "Candidate only \u2014 review pending",
+        "label": "Candidate only — review pending",
         "method": "justified_ptbv",
         "valuation_date": "2026-09-30",
         "currency": "KES",
@@ -105,7 +145,7 @@
           "base": 106.68,
           "high": 143.87
         },
-        "limitations": "Candidate \u2014 blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
+        "limitations": "Candidate — blocked by critical valuation inputs. True TBVPS replaces BVPS proxy; common equity and attributable PAT classifications are corrected. Beta, ERP, government-yield source, normalized ROE and terminal growth still require approval.",
         "market_price_withheld": true
       }
     },
@@ -146,7 +186,7 @@
         },
         {
           "title": "Income history is usable",
-          "finding": "Four ordinary cash dividends are verified across the current 2022\u20132026 coverage window, making historical income-return analysis eligible within that window.",
+          "finding": "Four ordinary cash dividends are verified across the current 2022–2026 coverage window, making historical income-return analysis eligible within that window.",
           "claim_type": "coverage_assessment",
           "evidence_state": "verified_complete_window",
           "source_refs": [
@@ -199,7 +239,7 @@
       ],
       "investor_lenses": {
         "quality": "Most informative lens today: verified profitability and asset-quality figures are available.",
-        "income": "Relevant within the verified 2022\u20132026 dividend window; future payments still require fresh evidence.",
+        "income": "Relevant within the verified 2022–2026 dividend window; future payments still require fresh evidence.",
         "valuation": "Not decision-grade yet because key assumptions remain pending approval."
       },
       "judgement_prompt": {
@@ -345,7 +385,7 @@
           "financial_year": 2023,
           "dividend_per_share": 4,
           "reported_eps": 11.12,
-          "calculated_payout_pct": 36.0,
+          "calculated_payout_pct": 36,
           "source_url": "https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf",
           "status": "reported_annual_amounts; not payment-date verification"
         },
@@ -367,7 +407,7 @@
         }
       ],
       "basis": "Based on reported profit, which can include one-off gains.",
-      "summary": "Equity\u2019s reported payout was about 30% in FY2025, versus 34% in FY2024. Earnings per share grew faster than the dividend; this supports coverage on reported earnings, not a guarantee of future payments."
+      "summary": "Equity’s reported payout was about 30% in FY2025, versus 34% in FY2024. Earnings per share grew faster than the dividend; this supports coverage on reported earnings, not a guarantee of future payments."
     }
   },
   "capabilities": {
@@ -381,7 +421,7 @@
     "decision_support": "available"
   },
   "warnings": [
-    "Candidate only \u2014 review pending",
+    "Candidate only — review pending",
     "Structural-action history is not verified complete",
     "Some quality characteristics require review or use a sector equivalent"
   ],
@@ -397,7 +437,7 @@
       {
         "area": "Dividends",
         "status": "usable_with_caveats",
-        "finding": "FY2022\u201325 annual dividends matched to reported EPS.",
+        "finding": "FY2022–25 annual dividends matched to reported EPS.",
         "next": "Verify payment status separately from declared annual amounts."
       },
       {
@@ -415,8 +455,8 @@
       {
         "area": "Valuation",
         "status": "open",
-        "finding": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast.",
-        "next": "BVPS sensitivity: KES 77.96\u2013172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast."
+        "finding": "BVPS sensitivity: KES 77.96–172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 77.96–172.62, base 122.51. Beta remains pending; this is illustrative, not a price forecast."
       },
       {
         "area": "Material developments",

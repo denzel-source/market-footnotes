@@ -1,6 +1,12 @@
 import evidence from '@/data/banking-evidence.json';
+import { assembleBankMetrics } from './bank-metrics.mjs';
+import NCBA from '@/content/companies/NCBA.json';
+import EQTY from '@/content/companies/EQTY.json';
+import KCB from '@/content/companies/KCB.json';
+import COOP from '@/content/companies/COOP.json';
+import ABSA from '@/content/companies/ABSA.json';
 
-/** Order and display names for the banking comparison. Figures come from src/data/banking-evidence.json. */
+/** Order and display names for the banking comparison. Figures come from company records; comparison definitions and narrative remain in banking-evidence.json. */
 export const BANKS = [
   { ticker: 'NCBA', name: 'NCBA', fullName: 'NCBA Group' },
   { ticker: 'EQTY', name: 'Equity', fullName: 'Equity Group' },
@@ -26,7 +32,7 @@ export const SECTOR_BENCHMARK = {
 export type MetricCell = { value: number | null; period: string; source_url: string };
 export type BankMetric = { key: string; label: string; unit: string; limitation: string; cells: Record<string, MetricCell> };
 
-export const bankMetrics = evidence.metrics as unknown as BankMetric[];
+export const bankMetrics = assembleBankMetrics(evidence.metrics, {NCBA, EQTY, KCB, COOP, ABSA}, BANKS.map(b => b.ticker)) as BankMetric[];
 export const bankEvidenceAsOf = evidence.as_of;
 export const bankEvidenceBasis = evidence.basis;
 export const bankIncome = evidence.income as Record<string, string>;

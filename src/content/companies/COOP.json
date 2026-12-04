@@ -22,8 +22,8 @@
         "profit_attributable": null,
         "earnings_per_share": null,
         "revenue_growth_pct": null,
-        "earnings_growth_pct": 28.0,
-        "return_on_equity_pct": 22.02,
+        "earnings_growth_pct": 28,
+        "return_on_equity_pct": 22,
         "common_equity": 171011998000,
         "book_value_per_share": 29.1472,
         "tangible_book_value_per_share": 28.2533,
@@ -40,7 +40,7 @@
         "impairment_charges": 3727871000,
         "impairment_charges_growth_pct": -17.5,
         "net_interest_income": 33186962000,
-        "net_interest_income_growth_pct": 13.0,
+        "net_interest_income_growth_pct": 13,
         "profit_before_tax": 23057396000,
         "profit_before_tax_growth_pct": 17.3,
         "liquidity_ratio_pct": 57.3,
@@ -64,6 +64,44 @@
             "url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
           }
         ]
+      },
+      "metric_metadata": {
+        "return_on_equity_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "gross_npl_ratio_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "capital_adequacy_total_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "customer_deposits": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf",
+          "unit": "KES",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        }
       }
     },
     "quality_assessment": [
@@ -119,16 +157,16 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-    "label": "Candidate range — assumptions pending",
+      "label": "Candidate range — assumptions pending",
       "method": "justified_ptbv",
-    "valuation_date": "2026-10-07",
+      "valuation_date": "2026-10-07",
       "currency": "KES",
-    "scenario": {
-      "low": 35.2,
-      "base": 46.01,
-      "high": 64.53
-    },
-    "limitations": "Candidate justified P/TBV range using verified H1 tangible book value per share of KES 28.2533. Normalized ROE, cost of equity, beta, ERP, risk-free-rate duration and terminal growth remain unapproved. This is not approved fair value; market price and upside are withheld.",
+      "scenario": {
+        "low": 35.2,
+        "base": 46.01,
+        "high": 64.53
+      },
+      "limitations": "Candidate justified P/TBV range using verified H1 tangible book value per share of KES 28.2533. Normalized ROE, cost of equity, beta, ERP, risk-free-rate duration and terminal growth remain unapproved. This is not approved fair value; market price and upside are withheld.",
       "market_price_withheld": true
     },
     "decision_layer": {
@@ -235,7 +273,7 @@
         },
         {
           "title": "Valuation remains pending",
-      "finding": "A KES 35.20–64.53 justified P/TBV candidate range is visible, with a KES 46.01 base. H1 TBVPS is verified at KES 28.2533, but normalized-return and market assumptions remain under review.",
+          "finding": "A KES 35.20–64.53 justified P/TBV candidate range is visible, with a KES 46.01 base. H1 TBVPS is verified at KES 28.2533, but normalized-return and market assumptions remain under review.",
           "claim_type": "model_assessment",
           "evidence_state": "candidate_pending",
           "source_refs": [
@@ -272,7 +310,7 @@
       "investor_lenses": {
         "quality": "H1 2026 ROAE of 22.02%, total capital adequacy of 22.9% and liquidity of 57.3% are issuer-sourced. Peer ranking still needs matched periods and risk definitions.",
         "income": "Dividend-event coverage is not complete and no historical total-return claim is enabled.",
-    "valuation": "H1 TBVPS of KES 28.2533 is source-verified. The KES 35.20–64.53 P/TBV range is candidate-only and remains pending normalized ROE and reviewed market assumptions."
+        "valuation": "H1 TBVPS of KES 28.2533 is source-verified. The KES 35.20–64.53 P/TBV range is candidate-only and remains pending normalized ROE and reviewed market assumptions."
       },
       "judgement_prompt": {
         "question": "What would best establish that Co-op’s H1 growth can continue safely?",

@@ -4,7 +4,9 @@
   "companies": [
     "NCBA",
     "EQTY",
-    "KCB"
+    "KCB",
+    "COOP",
+    "ABSA"
   ],
   "metrics": [
     {
@@ -13,43 +15,7 @@
       "unit": "%",
       "comparison_state": "limited",
       "limitation": "Banks may calculate annualised profit and shareholder equity differently. These are reported rates, not investor returns.",
-      "cells": {
-        "NCBA": {
-          "value": 19,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
-        },
-        "EQTY": {
-          "value": 26.5,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
-        },
-        "KCB": {
-          "value": 21.1,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.kcbgroup.com/investor-presentations"
-        },
-        "COOP": {
-          "value": 22.0,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
-        },
-        "ABSA": {
-          "value": 21.7,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
-        }
-      }
+      "period_end": "2026-06-30"
     },
     {
       "key": "gross_npl_ratio_pct",
@@ -57,43 +23,7 @@
       "unit": "%",
       "comparison_state": "limited",
       "limitation": "The groups lend in different markets. Loan classifications and the protection against losses need to be compared on the same basis.",
-      "cells": {
-        "NCBA": {
-          "value": 10.5,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
-        },
-        "EQTY": {
-          "value": 9.5,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
-        },
-        "KCB": {
-          "value": 15.1,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.kcbgroup.com/investor-presentations"
-        },
-        "COOP": {
-          "value": 13.9,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
-        },
-        "ABSA": {
-          "value": 10.1,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
-        }
-      }
+      "period_end": "2026-06-30"
     },
     {
       "key": "capital_adequacy_total_pct",
@@ -101,43 +31,7 @@
       "unit": "%",
       "comparison_state": "incomplete",
       "limitation": "These are reported group ratios. Regulatory definitions and the mix of risks can differ; this is not a safety ranking.",
-      "cells": {
-        "NCBA": {
-          "value": 21.7,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
-        },
-        "EQTY": {
-          "value": 18.7,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
-        },
-        "KCB": {
-          "value": 21,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://kcbgroup.com/download/eyJpdiI6Inl2SVlFUWpyMW5QU1JzWnFqQkRMWVE9PSIsInZhbHVlIjoiRjlMWU8rREhZNTZVa1lyLzI0V2ZBUG5ONVBoYUpSOWxKMTZkY0dHejBHbjBOV2dJU2sxa3NzQ05UY3VKYkdEUXhWc2RSMk5waWw0RHdwZThkVkhLTUE9PSIsIm1hYyI6ImI5ZTFmNTMwNDgzNmEzMjY2YjcxY2RjNGJiZTJmMzg2NTM3YzgxODVkMmMyZmMxMjBlZTllNDA4ODdkZThlOWQiLCJ0YWciOiIifQ%3D%3D?signature=663c5e68e4b0f4be273f7499de98c8439526761792266bf55dfd56df23787d0c"
-        },
-        "COOP": {
-          "value": 22.9,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
-        },
-        "ABSA": {
-          "value": null,
-          "state": "missing",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
-        }
-      }
+      "period_end": "2026-06-30"
     },
     {
       "key": "customer_deposits",
@@ -145,43 +39,7 @@
       "unit": "KES",
       "comparison_state": "incomplete",
       "limitation": "Larger deposits show the scale of funding, not how stable or inexpensive it is.",
-      "cells": {
-        "NCBA": {
-          "value": 551000000000,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
-        },
-        "EQTY": {
-          "value": 1589419802000,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
-        },
-        "KCB": {
-          "value": 1710800000000,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.kcbgroup.com/investor-presentations"
-        },
-        "COOP": {
-          "value": 621271969000,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.co-opbank.co.ke/wp-content/uploads/2026/08/H1-2026-Investor-Presentation.pdf"
-        },
-        "ABSA": {
-          "value": 380700000000,
-          "state": "reported_definition_check",
-          "period": "first half of 2026",
-          "period_end": "2026-06-30",
-          "source_url": "https://www.absabank.co.ke/content/dam/kenya/absa/pdf/Investor-Relations/Financial-Results/abk-investor-briefing-2026.pdf"
-        }
-      }
+      "period_end": "2026-06-30"
     }
   ],
   "income": {

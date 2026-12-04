@@ -23,7 +23,7 @@
         "operating_expenses": 19500000000,
         "impairment_charges": 5200000000,
         "earnings_growth_pct": 12.2,
-        "return_on_equity_pct": 19.0,
+        "return_on_equity_pct": 19,
         "gross_npl_ratio_pct": 10.5,
         "capital_adequacy_total_pct": 21.7,
         "customer_deposits": 551000000000,
@@ -40,16 +40,54 @@
             "url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
           }
         ]
+      },
+      "metric_metadata": {
+        "return_on_equity_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "gross_npl_ratio_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "capital_adequacy_total_pct": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+          "unit": "%",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        },
+        "customer_deposits": {
+          "state": "reported_definition_check",
+          "period": "first half of 2026",
+          "period_end": "2026-06-30",
+          "source_url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/",
+          "unit": "KES",
+          "scope": "issuer-reported; see comparison limitation",
+          "publication_basis": "Existing public comparison migrated; not newly verified"
+        }
       }
     },
     "quality_assessment": [
       {
         "characteristic": "Return on capital",
-        "value": 19.0,
+        "value": 19,
         "unit": "%",
         "state": "pass",
         "sector_equivalent": "H1 return on equity / average equity",
-        "explanation": "Reviewed H1 ROE is 19.0% against the platform\u2019s 15% banking guide. Reporting basis and period must be matched before ranking."
+        "explanation": "Reviewed H1 ROE is 19.0% against the platform’s 15% banking guide. Reporting basis and period must be matched before ranking."
       },
       {
         "characteristic": "Asset quality",
@@ -87,7 +125,7 @@
     "valuation": {
       "publication_state": "publish_with_warning",
       "state": "candidate_pending",
-      "label": "BVPS sensitivity \u00b7 beta pending",
+      "label": "BVPS sensitivity · beta pending",
       "method": "justified_pb",
       "valuation_date": "2026-11-26",
       "currency": "KES",
@@ -106,17 +144,17 @@
         "risk_free_rate_pct": 12.4,
         "equity_premium_pct": 6.5,
         "required_return_pct": 18.25,
-        "terminal_growth_pct": 12.0,
+        "terminal_growth_pct": 12,
         "roe_scenarios_pct": [
-          17.0,
+          17,
           19.35,
-          22.0
+          22
         ]
       },
       "previous_model": {
         "publication_state": "publish_with_warning",
         "state": "candidate_pending",
-        "label": "Candidate range \u2014 assumptions pending",
+        "label": "Candidate range — assumptions pending",
         "method": "justified_ptbv",
         "valuation_date": "2026-10-07",
         "currency": "KES",
@@ -136,7 +174,7 @@
       "current_view": {
         "label": "Strong operating update; transaction and credit risk matter",
         "confidence": "medium_low",
-        "conclusion": "NCBA\u2019s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the effects of the completed Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
+        "conclusion": "NCBA’s H1 2026 issuer update reports KES 12.4bn profit after tax, 19.0% return on average equity, and a 10.5% non-performing-loan ratio. Higher impairment charges and the effects of the completed Nedbank transaction are material follow-ups; the transaction must remain separate from the standalone bank case."
       },
       "evidence_for": [
         {
@@ -206,7 +244,7 @@
       "investor_lenses": {
         "Income": "Check whether earnings and cash distributions are supported by recurring interest and non-interest income.",
         "Risk": "Match NPL, coverage, capital, liquidity and funding measures before comparing banks.",
-        "Value": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
+        "Value": "BVPS sensitivity: KES 63.87–127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
       },
       "judgement_prompt": {
         "question": "Which evidence would you need before treating this first-pass bank profile as decision-ready?",
@@ -217,7 +255,7 @@
           },
           {
             "label": "Earnings persistence",
-            "response": "Prioritize the next period\u2019s income mix and provisioning trend."
+            "response": "Prioritize the next period’s income mix and provisioning trend."
           },
           {
             "label": "Valuation clearance",
@@ -263,7 +301,7 @@
         {
           "financial_year": 2023,
           "dividend_per_share": 4.75,
-          "reported_eps": 13.0,
+          "reported_eps": 13,
           "calculated_payout_pct": 36.5,
           "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
           "status": "reported_annual_amounts; not payment-date verification"
@@ -280,13 +318,13 @@
           "financial_year": 2025,
           "dividend_per_share": 7.1,
           "reported_eps": 14.2,
-          "calculated_payout_pct": 50.0,
+          "calculated_payout_pct": 50,
           "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
           "status": "reported_annual_amounts; not payment-date verification"
         }
       ],
       "basis": "Based on reported profit, which can include one-off gains.",
-      "summary": "NCBA\u2019s reported payout rose from about 37% in FY2023 to 41% in FY2024 and 50% in FY2025. More earnings were distributed, making future earnings and capital needs a closer watch item.",
+      "summary": "NCBA’s reported payout rose from about 37% in FY2023 to 41% in FY2024 and 50% in FY2025. More earnings were distributed, making future earnings and capital needs a closer watch item.",
       "payment_confirmation": {
         "amount": 2.5,
         "financial_year": 2025,
@@ -320,7 +358,7 @@
   },
   "warnings": [
     "H1 2026 results are unaudited.",
-    "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
+    "BVPS sensitivity: KES 63.87–127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
     "Dividend-history and structural-action coverage have not been assessed.",
     "Historical dividend and structural-action coverage is not assessed; no total-return claim is made.",
     "Market-price history, technical signals and upside are withheld pending publication-rights clearance."
@@ -339,7 +377,7 @@
       {
         "area": "Dividends",
         "status": "usable_with_caveats",
-        "finding": "FY2023\u201325 annual amounts matched to reported EPS; FY2022 and full event dates remain open.",
+        "finding": "FY2023–25 annual amounts matched to reported EPS; FY2022 and full event dates remain open.",
         "next": "Verify payment status separately from declared annual amounts."
       },
       {
@@ -357,8 +395,8 @@
       {
         "area": "Valuation",
         "status": "open",
-        "finding": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
-        "next": "BVPS sensitivity: KES 63.87\u2013127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
+        "finding": "BVPS sensitivity: KES 63.87–127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast.",
+        "next": "BVPS sensitivity: KES 63.87–127.75, base 93.90. Beta remains pending; this is illustrative, not a price forecast."
       },
       {
         "area": "Material developments",
