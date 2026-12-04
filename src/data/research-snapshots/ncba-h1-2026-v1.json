@@ -1,0 +1,62 @@
+{
+  "id": "ncba-h1-2026-v1",
+  "ticker": "NCBA",
+  "article": "ncba-h1-2026",
+  "period": "H1 2026",
+  "period_end": "2026-06-30",
+  "captured_at": "2026-12-04",
+  "source_revision": "c1e28b0075f46a11be6bdd7c592ad22c1912021a",
+  "profile_as_of": "2026-11-26",
+  "publication": "illustrative",
+  "scenario": {
+    "low": 63.87,
+    "base": 93.9,
+    "high": 127.75
+  },
+  "book_value_per_share": 79.8433,
+  "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+  "source": {
+    "title": "NCBA Group PLC H1 2026 results release",
+    "url": "https://ncbagroup.com/blog/newsroom-article/ncba-group-plc-profit-after-tax-rises-to-kes-12-4-billion-in-h1-2026-results/"
+  },
+  "payout_review": {
+    "as_of": "2026-11-26",
+    "records": [
+      {
+        "financial_year": 2023,
+        "dividend_per_share": 4.75,
+        "reported_eps": 13,
+        "calculated_payout_pct": 36.5,
+        "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      },
+      {
+        "financial_year": 2024,
+        "dividend_per_share": 5.5,
+        "reported_eps": 13.28,
+        "calculated_payout_pct": 41.4,
+        "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      },
+      {
+        "financial_year": 2025,
+        "dividend_per_share": 7.1,
+        "reported_eps": 14.2,
+        "calculated_payout_pct": 50,
+        "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      }
+    ],
+    "basis": "Based on reported profit, which can include one-off gains.",
+    "summary": "NCBA’s reported payout rose from about 37% in FY2023 to 41% in FY2024 and 50% in FY2025. More earnings were distributed, making future earnings and capital needs a closer watch item.",
+    "payment_confirmation": {
+      "amount": 2.5,
+      "financial_year": 2025,
+      "type": "interim",
+      "payment_date": "2025-10-02",
+      "state": "issuer_reports_paid",
+      "source_url": "https://ncbagroup.com/wp-content/uploads/2026/05/NCBA-Group-Plc-Annual-2025-Integrated-Report.pdf",
+      "note": "Annual-report AGM notice. This single confirmation does not complete the event history or establish individual eligibility."
+    }
+  }
+}

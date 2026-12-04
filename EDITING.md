@@ -79,8 +79,8 @@ Write normally here. A blank line starts a new paragraph.
 | Good news / worry | Green and red panels side by side | `<Balance good="…" worry="…" />` |
 | Note | A highlighted box | `<Callout title="Optional title" tone="info">…</Callout>`. `tone` can be `info`, `warning` or `caution`. |
 | Read more | A section that opens when clicked | `<More title="Words used here">…</More>`. Add `open` to show it expanded. |
-| Valuation chart | Low, base and high bars | `<Scenarios ticker="NCBA" />`. The figures come from the research profile, so they always match it. |
-| Dividend table | Dividends compared with earnings | `<PayoutReview ticker="NCBA" />` |
+| Valuation chart | Low, base and high bars | `<Scenarios ticker="NCBA" snapshot="ncba-h1-2026-v1" />`. The figures come from the named article snapshot, so later profile updates do not rewrite the article. |
+| Dividend table | Dividends compared with earnings | `<PayoutReview ticker="NCBA" snapshot="ncba-h1-2026-v1" />` |
 | Reader questions | Focus and horizon dropdowns | Copy the `ReadingGuide` block, including its `import` line, from an existing post and change the questions. |
 
 Keep one blank line before and after each block.
@@ -91,3 +91,6 @@ Keep one blank line before and after each block.
 - **Company research profiles** in `src/content/companies/`. These hold working figures that are not all approved for publication.
 - **The banking comparison figures** in `src/data/banking-evidence.json`.
 - **Colours and fonts**, in `src/styles/global.css`.
+
+## Historical research
+Valuation and payout components require a registered snapshot matching the article and ticker. For a new reporting period, ask the research workflow to create a new snapshot; do not reuse the NCBA example for a different company or period. Corrections use a new revision and a visible correction note. See docs/ARTICLE-SNAPSHOTS.md.

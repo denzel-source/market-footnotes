@@ -1,0 +1,23 @@
+{
+  "id": "kcb-h1-2026-v1",
+  "ticker": "KCB",
+  "article": "kcb-h1-2026",
+  "period": "H1 2026",
+  "period_end": "2026-06-30",
+  "captured_at": "2026-12-04",
+  "source_revision": "c1e28b0075f46a11be6bdd7c592ad22c1912021a",
+  "profile_as_of": "2026-11-26",
+  "publication": "illustrative",
+  "scenario": {
+    "low": 142.18,
+    "base": 148.52,
+    "high": 158.13
+  },
+  "book_value_per_share": null,
+  "limitations": "Illustrative BVPS-based sensitivity: H1 2026 BVPS KES 111.08. ROE 21.1%; growth 6%, 8%, 10%; risk-free assumption 12.7338%; equity premium 4.2%; provisional proxy beta 1.205623 remains pending. Growth sensitivity is not a probability interval and differs from the ROE sensitivity used for Equity and NCBA. Market price and implied upside remain withheld. Extracted H1 statement totals differ by KES 2 million; visual source confirmation remains open. BVPS uses the explicitly reported shareholders funds line, excluding separately reported minority interests.",
+  "source": {
+    "title": "KCB Group Plc H1 2026 unaudited investor presentation and financial statements",
+    "url": "https://www.kcbgroup.com/investor-presentations"
+  },
+  "payout_review": null
+}

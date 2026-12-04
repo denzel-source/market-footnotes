@@ -1,13 +1,13 @@
 ---
 /**
- * Dividends vs earnings table, read from the company profile's income_return.payout_review.
- *   <PayoutReview ticker="NCBA" />
+ * Historical dividend table pinned to the article research snapshot.
+ *   <PayoutReview ticker="NCBA" snapshot="ncba-h1-2026-v1" />
  */
-import { getEntry } from 'astro:content';
-interface Props { ticker: string; title?: string }
-const { ticker, title = 'Dividends in relation to earnings' } = Astro.props;
-const company = await getEntry('companies', ticker.toLowerCase());
-const review = company?.data.income_return.payout_review;
+import { getResearchSnapshot } from '@/lib/research-snapshots';
+interface Props { ticker: string; snapshot: string; title?: string }
+const { ticker, snapshot: snapshotId, title = 'Dividends in relation to earnings' } = Astro.props;
+const snapshot = getResearchSnapshot(snapshotId, ticker);
+const review = snapshot.payout_review;
 const paid = (review as any)?.payment_confirmation;
 ---
 {review && (

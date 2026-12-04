@@ -1,0 +1,61 @@
+{
+  "id": "equity-h1-2026-v1",
+  "ticker": "EQTY",
+  "article": "equity-h1-2026",
+  "period": "H1 2026",
+  "period_end": "2026-06-30",
+  "captured_at": "2026-12-04",
+  "source_revision": "c1e28b0075f46a11be6bdd7c592ad22c1912021a",
+  "profile_as_of": "2026-11-26",
+  "publication": "illustrative",
+  "scenario": {
+    "low": 77.96,
+    "base": 122.51,
+    "high": 172.62
+  },
+  "book_value_per_share": 87.9819,
+  "limitations": "Deterministic ROE sensitivity using H1 2026 BVPS. Beta, required-return and growth assumptions remain provisional. Low/base/high are selected assumptions, not probabilities or Monte Carlo percentiles. No current-price comparison.",
+  "source": {
+    "title": "Equity Group official H1 2026 financial statements/results release",
+    "url": "https://equitygroupholdings.com/wp-content/uploads/2026/08/Equity-Group-Holdings-PLC-Unaudited-Financial-Statements-and-other-Disclosures-for-the-Period-Ended-30th-June-2026.pdf"
+  },
+  "payout_review": {
+    "as_of": "2026-11-26",
+    "records": [
+      {
+        "financial_year": 2022,
+        "dividend_per_share": 4,
+        "reported_eps": 11.9,
+        "calculated_payout_pct": 33.6,
+        "source_url": "https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      },
+      {
+        "financial_year": 2023,
+        "dividend_per_share": 4,
+        "reported_eps": 11.12,
+        "calculated_payout_pct": 36,
+        "source_url": "https://equitygroupholdings.com/wp-content/uploads/2024/05/Equity-Group-Holdings-PLC-Annual-Report-and-Financial-Statements-for-the-Period-ended-31st-December-2023.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      },
+      {
+        "financial_year": 2024,
+        "dividend_per_share": 4.25,
+        "reported_eps": 12.34,
+        "calculated_payout_pct": 34.4,
+        "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      },
+      {
+        "financial_year": 2025,
+        "dividend_per_share": 5.75,
+        "reported_eps": 19.07,
+        "calculated_payout_pct": 30.2,
+        "source_url": "https://equitygroupholdings.com/wp-content/uploads/2026/06/Equity-Group-Holdings-PLC-2025-Integrated-Report-and-Financial-Statements.pdf",
+        "status": "reported_annual_amounts; not payment-date verification"
+      }
+    ],
+    "basis": "Based on reported profit, which can include one-off gains.",
+    "summary": "Equity’s reported payout was about 30% in FY2025, versus 34% in FY2024. Earnings per share grew faster than the dividend; this supports coverage on reported earnings, not a guarantee of future payments."
+  }
+}

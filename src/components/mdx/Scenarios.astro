@@ -1,29 +1,30 @@
 ---
 /**
- * Low/base/high valuation bar chart, drawn from a company profile so figures stay in sync.
- *   <Scenarios ticker="NCBA" />
+ * Low/base/high chart pinned to the article research revision, independent of current profiles.
+ *   <Scenarios ticker="NCBA" snapshot="ncba-h1-2026-v1" />
  * Add `showBookMultiple` to print "x× book value" under each bar.
  */
-import { getEntry } from 'astro:content';
+import { getResearchSnapshot } from '@/lib/research-snapshots';
 import { money } from '@/lib/format';
-import { canPublishScenarios } from '@/lib/valuation-publication';
+
 
 interface Props {
   ticker: string;
+  snapshot: string;
   caption?: string;
   showBookMultiple?: boolean;
 }
-const { ticker, caption = 'Draft valuation scenarios · KES per share', showBookMultiple = false } = Astro.props;
-const company = await getEntry('companies', ticker.toLowerCase());
-const scenario = company?.data.research.valuation.scenario;
-const book = company?.data.research.fundamentals.metrics.book_value_per_share ?? null;
+const { ticker, snapshot: snapshotId, caption = 'Draft valuation scenarios · KES per share', showBookMultiple = false } = Astro.props;
+const snapshot = getResearchSnapshot(snapshotId, ticker);
+const scenario = snapshot.scenario;
+const book = snapshot.book_value_per_share ?? null;
 const keys = ['low', 'base', 'high'] as const;
-const valid = canPublishScenarios(ticker, scenario) && scenario && keys.every((k) => Number.isFinite(scenario[k]) && scenario[k] > 0);
+const valid = !!scenario;
 const max = valid ? Math.max(...keys.map((k) => scenario![k])) : 1;
 ---
 {valid ? (
   <figure class="not-prose my-8 rounded-xl border bg-card p-5">
-    <figcaption class="mb-4 text-sm font-semibold text-muted-foreground">{caption}</figcaption>
+    <figcaption class="mb-4 text-sm font-semibold text-muted-foreground">{caption}<small class="block font-normal">Research period: {snapshot.period} · article snapshot</small></figcaption>
     <div class="space-y-3">
       {keys.map((k) => (
         <div class="grid grid-cols-[3.5rem_1fr_auto] items-center gap-3">
